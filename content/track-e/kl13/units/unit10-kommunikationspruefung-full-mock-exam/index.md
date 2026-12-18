@@ -37,25 +37,32 @@ curriculum:
 paper and has no overall mark. After checking your work, identify a
 specific example that supports your answer and one change for a second attempt.
 
-### Comprehension
+### Preparation · 5 minutes outside the speaking time
 
-**Stimulus card** (sample): *A 2025 photograph of three school students in Mumbai working at an open-air computer cluster powered by a single solar panel. Caption: 'After school, before tutorial.' Speak for five minutes on what the image suggests about contemporary education and infrastructure. Then expect 8 minutes of examiner dialogue.*
+Work in pairs. One person speaks, the other asks questions and takes brief notes for feedback. Swap roles for a second round. You need only the following fictional situation.
 
-### Analysis
+> Three students in Mumbai share an outdoor computer after school. A single solar panel powers the computer. Their library is considering a second computer or a longer opening period with someone on hand to help. The budget covers only one option.
 
-**Self-assessment prompt:** *In 250 words, self-assess your Komm-Prüfung performance against the official Bewertungsraster. Identify one Textgestaltung strength and one Sprache weakness.*
+Read the card and jot down keywords. Separate details given in the card from your assumptions. Think of one reason to question your preferred option.
 
-### Composition / Mediation / Reflection
+### Speaking · 15 minutes per person
 
-**Performance recording (in class).** Each candidate's 15-minute mock is recorded for self-review. Recording is destroyed after the debrief.
+1. **Present your proposal (5 minutes).** Address the library committee. Explain the problem, weigh both options and make a recommendation. Use one idea from another unit to support your reasoning.
+2. **Discuss it (8 minutes).** The partner asks follow-up questions. Who might still be left out? What would change if power were unreliable? What evidence would change your mind? Ask for clarification, respond to a challenge and develop an idea together.
+3. **Close (2 minutes).** Sum up your position. Identify one change prompted by the discussion. Ask the committee a question that would help it decide.
 
-### Additional task
+### Feedback after the timed task
 
-**(No written Mediation in this Unit.)**
+Compare notes. Quote one phrase that helped the conversation and reformulate a response that was unclear. No recording is needed. Try the response again with a different objection.
 
-{{< callout role="key" type="tip" title="Expected-answer profile (Erwartungshorizont) — sample" collapse="true" >}}
-**Comprehension.** Open. Reward structure + register + addressee-awareness + conversation-management.
-**Analysis.** Open. Reward Sprache range + idiomaticity + register-sensitivity.
-**Composition.** Open.
-**Mediation.** Open (in this case: self-assessment).
+{{< callout role="key" type="tip" title="Observation guide and possible response" collapse="true" >}}
+For each criterion, note an example of independent performance, performance after prompting or a missing opportunity. If a partner gave no opening for a response, provide a new prompt before giving feedback.
+
+- **Argument.** Links a recommendation to the details on the card, considers a cost and distinguishes a prediction from a fact.
+- **Interaction.** Responds to a specific objection and invites a further contribution instead of returning to a prepared speech.
+- **Language.** Uses intelligible speech, clarifies a point when needed and addresses the committee respectfully.
+
+**Possible exchange.** “Two computers would shorten the queue.” — “Only if the panel can power both. Could we check that before we spend the money? If it cannot, longer hours might help more people.”
+
+Either proposal can be defended. The example challenges an assumption, requests evidence and offers a conditional alternative. Ask the speaker to explain how longer hours might affect students who cannot stay late.
 {{< /callout >}}

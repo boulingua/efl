@@ -36,7 +36,7 @@ curriculum:
 
 ### Task 1 — Listening (8 BE)
 
-The teacher reads aloud. Tick the right answer.
+Listen twice. Circle one answer on each line. Each correct choice is worth two points.
 
 1. Her name is __________ . (Mia / Tia)
 2. She is __________ years old. (nine / ten)
@@ -54,33 +54,38 @@ read the text instead, record that attempt as reading practice.
 
 ### Task 2 — Reading (10 BE)
 
-Read the short text and complete the table.
+Read the short text. Fill in the five boxes. Each correct detail is worth two points.
 
 > "Hi, I'm Theo. I am eleven. My favourite colour is blue. I love
 > football. My best friend is Mia."
 
 | Name | Age | Colour | Hobby | Friend |
 |------|-----|--------|-------|--------|
-| Theo |  ?  |   ?    |   ?   |   ?    |
+|  ?   |  ?  |   ?    |   ?   |   ?    |
 
 ### Task 3 — Use of English (6 BE)
 
-Fill in the right form of *to be*.
+Fill in the right form of *to be*. Each correct verb is worth two points.
 
 1. I __________ ten.
 2. She __________ my friend.
-3. We __________ in Klasse 5.
+3. We __________ in Year 5.
 
 ### Task 4 — Writing (6 BE)
 
-Write 4 sentences about yourself: name, age, town, one thing you
-like.
+Write four sentences about yourself or an invented person. Give a name, an age, a town and one thing the person likes. You can earn four points for the details and two for the verbs.
 
 {{< callout type="tip" title="Answer key" collapse="true" >}}
 1. Mia, 2. ten, 3. Stuttgart, 4. Theo.\
 **Task 2.** Theo / 11 / blue / football / Mia.\
 **Task 3.** am, is, are.\
-**Task 4.** Open. 1 BE per correct sentence + 2 BE language.
+**Task 4.** Give one point for each clear detail. Count the sentences with a correctly formed verb that fits the subject. Award two extra points for four such sentences, one for two or three, and zero otherwise. Accept contractions. A verb error does not cancel a clear detail.
+
+**Example (6/6).** My name is Alex. I am ten. I live in Bonn. I like football.
+
+**Example (5/6).** I am Jo. I am eleven. I live in Ulm. I likes music.
+
+All four details are clear. Three verbs fit. Ask the writer to compare “I like” with “Jo likes” and try the last sentence again.
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}

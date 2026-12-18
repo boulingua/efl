@@ -66,7 +66,7 @@ anchor_aliases:
 exam:
   page: track-e/kl13/units/unit10-kommunikationspruefung-full-mock-exam
   format: existing-assessment
-  duration_minutes: 8
+  duration_minutes: 15
   points:
   skills:
   - speaking
