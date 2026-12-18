@@ -66,7 +66,7 @@ anchor_aliases:
 exam:
   page: track-e/kl12/units/unit05-political-discourse-exam
   format: existing-assessment
-  duration_minutes: 20
+  duration_minutes: 240
   points: 90
   skills:
   - reading

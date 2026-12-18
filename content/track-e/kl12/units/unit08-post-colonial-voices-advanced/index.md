@@ -67,7 +67,7 @@ anchor_aliases:
 exam:
   page: track-e/kl12/units/unit08-post-colonial-voices-advanced-exam
   format: existing-assessment
-  duration_minutes: 20
+  duration_minutes: 240
   points: 90
   skills:
   - reading

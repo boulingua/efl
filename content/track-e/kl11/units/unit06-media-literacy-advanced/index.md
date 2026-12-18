@@ -66,7 +66,7 @@ anchor_aliases:
 exam:
   page: track-e/kl11/units/unit06-media-literacy-advanced-exam
   format: existing-assessment
-  duration_minutes: 20
+  duration_minutes: 240
   points: 90
   skills:
   - reading

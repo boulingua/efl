@@ -66,7 +66,7 @@ anchor_aliases:
 exam:
   page: track-e/kl12/units/unit07-mediation-academic-text-exam
   format: existing-assessment
-  duration_minutes: 20
+  duration_minutes: 240
   points: 90
   skills:
   - mediation
