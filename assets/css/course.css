@@ -673,3 +673,52 @@ body{
 }
 
 .network-card-tags code { font: inherit; background: transparent; padding: 0; }
+
+/* English worksheet palette, edition 1.1. The bright stripe is decorative. */
+:root {
+  /* a7-allow: English print accent, link ink and paper from website/data/worksheets.yml */
+  --efl-stripe: #3DBC74;
+  --efl-ink: #177641;
+  --efl-paper: #E8F7EE;
+  /* a7-allow: paired dark surfaces and link ink from the same worksheet palette */
+  --efl-night: #17362C;
+  --efl-bright: #7FE2AC;
+}
+
+body[class*="colorscheme-"] {
+  --boulingua-accent: var(--efl-ink);
+  --boulingua-accent-hover: var(--boulingua-fg);
+  --efl-panel: var(--efl-paper);
+}
+
+body[class].colorscheme-dark {
+  --boulingua-accent: var(--efl-bright);
+  --efl-panel: var(--efl-night);
+}
+
+@media (prefers-color-scheme: dark) {
+  body[class].colorscheme-auto {
+    --boulingua-accent: var(--efl-bright);
+    --efl-panel: var(--efl-night);
+  }
+}
+
+.navigation {
+  border-block-end: 2px solid var(--efl-stripe);
+}
+
+body[class] .navigation .navigation-title,
+body[class] .content a:where(:not([class])),
+.hero .kicker,
+.card .kicker {
+  color: var(--boulingua-accent);
+}
+
+.content :is(.card, .callout-note, .practice-notice) {
+  background-color: var(--efl-panel);
+  border-inline-start: 4px solid var(--efl-stripe);
+}
+
+.content .card:is(:hover, :focus-within) {
+  border-color: var(--boulingua-accent);
+}
