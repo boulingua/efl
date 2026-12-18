@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 8: Erste Mediation: A German E-mail"
 subtitle: "Track G+M · Klasse 7 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"

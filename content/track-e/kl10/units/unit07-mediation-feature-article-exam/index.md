@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 7: Mediation: A German Feature Article'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Bürgermeisterin Vogel rebuilt her town's library with a near-zero budget. She organised Sunday workshops in which residents sorted books and built shelves. She admitted she hadn't expected it to work. Critics argue the model is not scalable."
-
 1. Project: ___ . 2. Method: ___ . 3. Vogel admitted: ___ . 4. Critics' view: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Bürgermeisterin Vogel rebuilt her town's library with a near-zero budget. She organised Sunday workshops in which residents sorted books and built shelves. She admitted she hadn't expected it to work. Critics argue the model is not scalable."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the German source above.
+Read the German source in the [companion unit](../unit07-mediation-feature-article/#input).
 
 1. Mayor's name: ___ . 2. Project length: ___ . 3. Vogel's quoted line: ___ . 4. Critics' line: ___ .
 
@@ -66,6 +73,12 @@ Mediate: write 8 English sentences from the source for a public-administration s
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

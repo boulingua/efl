@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 10: A Novella in Class"
 subtitle: "Track E · Klasse 8 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "After Chapter 1, the teacher said that June had lost two things. He explained that the umbrella was the smallest of her losses. He asked the class if they could remember the last thing they had lost."
-
 1. Said: ___ . 2. Explained: ___ . 3. Asked: ___ . 4. Form of reported question: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "After Chapter 1, the teacher said that June had lost two things. He explained that the umbrella was the smallest of her losses. He asked the class if they could remember the last thing they had lost."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Chapter 1, opening* extract above.
+Read the *Chapter 1, opening* extract in the [companion unit](../unit10-a-novella-in-class/#input).
 
 1. Two losses: ___ . 2. Why is the umbrella small *by comparison*? ___ . 3. What is on the handle? ___ . 4. How long has she looked? ___ .
 
@@ -66,6 +73,12 @@ Write 150 words: a reading-journal entry on Chapter 1 (quote, question, predicti
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

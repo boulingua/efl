@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 4: Food Around the World"
 subtitle: "Track E · Klasse 6 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "At our food day we tried sushi from Japan, samosa from India, falafel from the Middle East, and pierogi from Poland. The most popular dish was the falafel wrap, partly because it was the warmest."
-
 1. Number of dishes: ___ . 2. From Japan: ___ . 3. From Poland: ___ . 4. Most popular + reason: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "At our food day we tried sushi from Japan, samosa from India, falafel from the Middle East, and pierogi from Poland. The most popular dish was the falafel wrap, partly because it was the warmest."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -68,6 +75,12 @@ Write 6 sentences about a dish you love (country, ingredients, occasion, one sen
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

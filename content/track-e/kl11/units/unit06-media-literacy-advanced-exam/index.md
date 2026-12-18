@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 6: Media Literacy, Advanced"
 subtitle: "Track E · Klasse 11 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -38,13 +39,19 @@ Leistungsfach (advanced course): 40/60.
 
 Listen twice.
 
-> "Long-form journalism is mostly framing and verbs. *Said* is neutral; *claimed* signals doubt; *insisted* signals stubbornness. The reader who counts the attribution verbs already knows half the writer's argument."
-
 1. Two key elements: ___ . 2. *Claimed* signals: ___ . 3. *Insisted* signals: ___ . 4. The reader's advantage: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Long-form journalism is mostly framing and verbs. *Said* is neutral; *claimed* signals doubt; *insisted* signals stubbornness. The reader who counts the attribution verbs already knows half the writer's argument."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
-Read the *Verbs of Attribution* extract above.
+Read the *Verbs of Attribution* extract in the [companion unit](../unit06-media-literacy-advanced/#input).
 
 1. Where the frame work happens: ___ . 2. Said: ___ . 3. Claimed: ___ . 4. Added: ___ .
 
@@ -69,9 +76,20 @@ Write 300 words: a media-criticism essay on a long-form article. Use 5 advanced 
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

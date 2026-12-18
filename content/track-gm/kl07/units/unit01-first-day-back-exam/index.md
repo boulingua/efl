@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 1: First Day Back"
 subtitle: "Track G+M · Klasse 7 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,16 +36,33 @@ curriculum:
 
 ### Task 1 — Listening (12 BE)
 
-The teacher reads the dialogue *Welcome back, Year 7* (printed in
-the Unit article for revision; learners will hear a version with
-two extra exchanges in the actual class test ("Klassenarbeit")). Answer in full
-sentences.
+Listen twice to the dialogue *Welcome back, Year 7*. Answer in full sentences.
 
 1. Where did Aisha spend two weeks of her summer? (2)
 2. What did she and her grandmother do every morning? (2)
 3. What did Ben build? (2)
 4. What happened to the thing Ben built? (2)
 5. Why does Ms. Reyes say "Twice is enough for a story"? (4)
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> **Ms. Reyes.** Welcome back, Year 7. Aisha, you go first. One
+> good thing about your summer — go.\
+> **Aisha.** I went to my grandmother's village for two weeks. We
+> made bread every morning.\
+> **Ms. Reyes.** Bread every morning? That sounds like work. Did
+> you enjoy it?\
+> **Aisha.** Yes, but my arms got tired.\
+> **Ms. Reyes.** Ben?\
+> **Ben.** I, um — I built a bike ramp in the garden. With my
+> cousin.\
+> **Ms. Reyes.** And did it work?\
+> **Ben.** It worked twice. Then it broke.\
+> **Ms. Reyes.** Twice is enough for a story.
+{{< /details >}}
 
 ### Task 2 — Reading (10 BE)
 

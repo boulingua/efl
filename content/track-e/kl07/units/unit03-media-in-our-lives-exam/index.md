@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 3: Media in Our Lives"
 subtitle: "Track E · Klasse 7 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -38,6 +39,17 @@ curriculum:
 The teacher reads the dialogue *Three Screens* aloud twice. Answer
 in full sentences.
 
+1. What did Aisha decide not to do for one week? (2)
+2. How long was it hard? (2)
+3. Why did her room get louder? (3)
+4. What three things did Aisha do with her free time? (4)
+5. Which of the changes was the biggest, and why might that be? (4)
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
 > **Aisha.** I tried something this week. No phone after dinner.
 > Just for one week.\
 > **Ben.** Just for one week? That sounds impossible.\
@@ -51,12 +63,7 @@ in full sentences.
 > spent on the phone?\
 > **Aisha.** I made dinner once. I drew badly. I went to bed
 > earlier. The earlier bed was the biggest change.
-
-1. What did Aisha decide not to do for one week? (2)
-2. How long was it hard? (2)
-3. Why did her room get louder? (3)
-4. What three things did Aisha do with her free time? (4)
-5. Which of the changes was the biggest, and why might that be? (4)
+{{< /details >}}
 
 ### Task 2 — Use of English (15 BE)
 

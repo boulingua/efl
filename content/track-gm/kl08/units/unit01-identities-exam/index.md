@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 1: Identities"
 subtitle: "Track G+M · Klasse 8 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "Both my parents grew up in different countries. Neither of them speaks the other's first language well. They communicate in English. I grew up with three languages, but only one of them — German — is the one I dream in."
-
 1. Parents: ___ . 2. Common language: ___ . 3. Speaker's languages: ___ . 4. Dream language: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Both my parents grew up in different countries. Neither of them speaks the other's first language well. They communicate in English. I grew up with three languages, but only one of them — German — is the one I dream in."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
@@ -68,6 +75,12 @@ Write 120 words: a self-portrait beyond surface labels.
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

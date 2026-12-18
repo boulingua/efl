@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 # A rehearsal for the Kommunikationsprüfung, not a full paper: it drills
 # one section of the 90-BE Klausur and states no total of its own. Gate
 # A13 checks arithmetic that a full paper must have and a rehearsal does
@@ -32,25 +33,27 @@ curriculum:
 
 **Track E · Klasse 13 · Niveau E · Abitur-prep**
 
-{{< callout type="warning" title="Klausur (assessment) — Niveau E (Abitur-grade)" icon="false" >}}
-**This Unit's exam example follows the Abitur task pattern named
-in the Unit. Some Units focus on a single Abitur-task type
-(Comprehension / Analysis / Composition / Mediation /
-Kommunikationsprüfung); the full 90-BE Klausur is rehearsed in
-Klasse 12 Units 11-12 and continues in Klasse 13 Units 7-9.**\
-**Inhalt / Sprache split.** Basisfach (basic course): 50/50.
-Leistungsfach (advanced course): 40/60.
-{{< /callout >}}
+**Section rehearsal.** Practise the selected skills. This is not a full
+paper and has no overall mark. After checking your work, identify a
+specific example that supports your answer and one change for a second attempt.
 
 ### Comprehension
 
-Listen / read twice the Speaker-1-in-favour sample above.
+Listen twice. Take notes on the speaker’s choices.
 
 1. Frame: ___ . 2. Two arguments: ___ . 3. Anticipated rebuttal: ___ . 4. Final urge: ___ .
 
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> Madam Chair, I'd like to argue in favour of the motion. Firstly, the available evidence suggests that platform algorithms — like electricity grids before them — produce systematic externalities (privacy erosion, attention rents, civic-discourse distortion) that the market has consistently under-priced. Accordingly, the structural comparison to public utilities is not metaphor; it is policy. Secondly, the regulatory experience of energy and telecoms shows that mandatory transparency (capacity reporting, allocation reporting, tariff publication) is a precondition of competition rather than its enemy. Speaker 1 of the opposition will, I anticipate, claim that transparency requirements would expose trade secrets. I accept that some transparency designs would; the OFT-style compromise of the 1990s energy privatisation showed that *commercial-in-confidence aggregation* permits both transparency and competition. By contrast with the opposition's expected framing, the motion does not require open-source algorithms; it requires aggregate amplification reporting. In response to the anticipated *innovation* counter-argument, I would point out, more specifically, that the regulated-utility comparison has not historically killed innovation — it has redirected it toward infrastructure improvement. To summarise: the motion is moderate, the comparison is structural, and the precedent exists. I urge this house to support the motion.
+{{< /details >}}
+
 ### Analysis
 
-Read the sample speech above.
+Read the sample speech in the [companion unit](../unit11-issue-framed-debate/#apply).
 
 1. Structural comparison: ___ . 2. Specific rebuttal: ___ . 3. Concession + qualifying move: ___ . 4. Closing summary: ___ .
 
@@ -67,15 +70,4 @@ Read the sample speech above.
 **Analysis.** 1. platform algorithms as public utilities (energy / telecoms parallel); 2. *commercial-in-confidence aggregation* OFT-style compromise; 3. *some designs would expose trade secrets, but…*; 4. *the motion is moderate, the comparison is structural, and the precedent exists*.
 **Composition.** Open.
 **Reflection.** Open.
-{{< /callout >}}
-
-{{< callout type="tip" title="grading scale (Notenschlüssel) — Abitur-grade Klausuren" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
-
-(Single-section Klausuren in this year scale to the proportional
-BE-weight of the section in the full Klausur.)
 {{< /callout >}}

@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 7: An Adventure Story"
 subtitle: "Track G+M · Klasse 6 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice to the start of a short story.
 
-> "Sam was reading in the library when the lights suddenly went out. While he was waiting in the dark, he heard a quiet sound. Someone was opening the door very slowly."
-
 1. Where was Sam: ___ . 2. What happened: ___ . 3. While he was waiting: ___ . 4. Who was at the door: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Sam was reading in the library when the lights suddenly went out. While he was waiting in the dark, he heard a quiet sound. Someone was opening the door very slowly."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -68,6 +75,12 @@ Write 80–100 words continuing the story 'Lina's key'. Use *while* and *when* o
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

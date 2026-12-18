@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 4: Australia and New Zealand'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "In New Zealand, te reo Māori is widely audible — kia ora is the everyday hello. About 5.2 million people live there. In Australia, hundreds of Aboriginal languages survive, often more locally audible than nationally. Wagga Wagga is a Wiradjuri place name."
-
 1. NZ greeting: ___ . 2. NZ population: ___ . 3. AU languages: ___ . 4. Wagga Wagga origin: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "In New Zealand, te reo Māori is widely audible — kia ora is the everyday hello. About 5.2 million people live there. In Australia, hundreds of Aboriginal languages survive, often more locally audible than nationally. Wagga Wagga is a Wiradjuri place name."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Two Pen-Pals* extract above.
+Read the *Two Pen-Pals* extract in the [companion unit](../unit04-australia-and-new-zealand/#input).
 
 1. Population gap: ___ . 2. Shared history: ___ . 3. te reo visibility: ___ . 4. AU language visibility: ___ .
 
@@ -63,6 +70,12 @@ Write 200 words: a comparative AU / NZ portrait. Use 2 comparatives + 1 Māori o
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

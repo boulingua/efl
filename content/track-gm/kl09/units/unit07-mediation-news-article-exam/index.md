@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 7: Mediation: A German News Article"
 subtitle: "Track G+M · Klasse 9 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Die Stadtverwaltung hat angekündigt, dass die Linie 42 ab dem 1. September einen neuen Fahrplan haben wird. Die Fahrtzeit verlängert sich um etwa fünf Minuten."
-
 1. Topic: ___ . 2. Date: ___ . 3. Time change: ___ . 4. Source-language: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Die Stadtverwaltung hat angekündigt, dass die Linie 42 ab dem 1. September einen neuen Fahrplan haben wird. Die Fahrtzeit verlängert sich um etwa fünf Minuten."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the German source above. Answer in English.
+Read the German source in the [companion unit](../unit07-mediation-news-article/#input). Answer in English.
 
 1. Authority: ___ . 2. Date of change: ___ . 3. Two extra stops in: ___ . 4. Action requested: ___ .
 
@@ -66,6 +73,12 @@ Mediate: write 6 English sentences from the German source for a friend abroad. U
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

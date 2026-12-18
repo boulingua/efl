@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 6: Contemporary Short Fiction'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Walking home, she heard the bus pull away two minutes early. The shelter was empty except for an old man with a paper cup. Having noticed her, he slid the cup toward her without speaking. The cup was full of warm tea."
-
 1. When was the bus: ___ . 2. Other person: ___ . 3. His action: ___ . 4. Cup's contents: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Walking home, she heard the bus pull away two minutes early. The shelter was empty except for an old man with a paper cup. Having noticed her, he slid the cup toward her without speaking. The cup was full of warm tea."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Late Bus, Cold Bench* extract above.
+Read the *Late Bus, Cold Bench* extract in the [companion unit](../unit06-contemporary-short-fiction/#input).
 
 1. Setting: ___ . 2. The narrator's silent admission: ___ . 3. What the man does: ___ . 4. What he does NOT do: ___ .
 
@@ -66,6 +73,12 @@ Write 250 words: a literary essay on the *Late Bus, Cold Bench* extract. Use 3 p
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

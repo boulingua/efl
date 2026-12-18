@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 3: Digital Lives'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "For most readers under 30, the digital and the offline are no longer alternating modes. While this can be a problem for attention, it is rarely a catastrophe. Even though the harms — for instance on sleep — are real, the picture is more local than 'a generation ruined by phones'."
-
 1. Audience: ___ . 2. Concession: ___ . 3. Specific harm: ___ . 4. Stance against: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "For most readers under 30, the digital and the offline are no longer alternating modes. While this can be a problem for attention, it is rarely a catastrophe. Even though the harms — for instance on sleep — are real, the picture is more local than 'a generation ruined by phones'."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Digital, Honestly* extract above.
+Read the *Digital, Honestly* extract in the [companion unit](../unit03-digital-lives/#input).
 
 1. Claim: ___ . 2. For whom: ___ . 3. One real harm: ___ . 4. What the picture is NOT: ___ .
 
@@ -66,6 +73,12 @@ Write 200 words: a position paragraph on a digital-life topic. Use 4 subordinato
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

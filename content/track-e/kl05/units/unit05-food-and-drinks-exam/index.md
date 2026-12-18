@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 5: Food and Drinks"
 subtitle: "Track E · Klasse 5 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "At the cafe Mia orders a hot chocolate and a slice of carrot cake. Theo orders a glass of water and a sandwich. The total is £6."
-
 1. Mia drink: ___ . 2. Mia food: ___ . 3. Theo drink: ___ . 4. Total: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "At the cafe Mia orders a hot chocolate and a slice of carrot cake. Theo orders a glass of water and a sandwich. The total is £6."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -65,6 +72,12 @@ Write a 6-line cafe dialogue with two items ordered and polite phrases.
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

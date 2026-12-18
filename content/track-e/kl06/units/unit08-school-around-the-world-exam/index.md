@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 8: School Around the World"
 subtitle: "Track E · Klasse 6 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "In Tokyo, lessons start at 8:30. The day is longer than ours. Students clean their classrooms every day. The break is shorter, but lunch is served at school. The school year is also longer than ours."
-
 1. Tokyo start: ___ . 2. Day length: ___ . 3. Daily task: ___ . 4. Lunch: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "In Tokyo, lessons start at 8:30. The day is longer than ours. Students clean their classrooms every day. The break is shorter, but lunch is served at school. The school year is also longer than ours."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -68,6 +75,12 @@ Write 120 words to a pen-pal comparing your school day with theirs. Use 4 compar
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

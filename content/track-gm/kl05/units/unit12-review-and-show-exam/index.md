@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 12: Review and Show"
 subtitle: "Track G+M · Klasse 5 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice to Theo's 60-second talk.
 
-> "My name is Theo. I am eleven. I have got one sister, Mia. I can play football very well. I can't swim 100 metres yet. Next year I want to learn the guitar."
-
 1. Age: ___ . 2. Sister's name: ___ . 3. One thing he can do: ___ . 4. One plan: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "My name is Theo. I am eleven. I have got one sister, Mia. I can play football very well. I can't swim 100 metres yet. Next year I want to learn the guitar."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -68,6 +75,12 @@ Write your own 60-second talk text (8–12 sentences). Use *Then / Now / Forward
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 9: Rural and Urban Lives"
 subtitle: "Track E · Klasse 8 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "My grandmother lives in a small village. The internet is not as reliable as in the city. The local shop sells almost everything but is not as cheap as a big supermarket. The night is as quiet as a library."
-
 1. Internet: ___ . 2. Shop: ___ . 3. Night: ___ . 4. Compared with city / supermarket / library: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "My grandmother lives in a small village. The internet is not as reliable as in the city. The local shop sells almost everything but is not as cheap as a big supermarket. The night is as quiet as a library."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *A week on a farm* extract above.
+Read the *A week on a farm* extract in the [companion unit](../unit09-rural-and-urban/#input).
 
 1. Cows: ___ . 2. Internet: ___ . 3. Night: ___ . 4. Phone: ___ .
 
@@ -66,6 +73,12 @@ Write 120 words: a balanced comparison of one rural place and one urban place yo
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

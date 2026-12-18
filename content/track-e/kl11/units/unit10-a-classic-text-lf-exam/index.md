@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 10: A Classic Text (Leistungsfach focus)"
 subtitle: "Track E · Klasse 11 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -38,13 +39,19 @@ Leistungsfach (advanced course): 40/60.
 
 Listen twice.
 
-> "In 1.7, Macbeth approaches the murder as completion: *if it were done when 'tis done, then 'twere well / it were done quickly*. In 2.1, he steps into the perceptual present: *is this a dagger?* In 5.5, the future collapses: *tomorrow, and tomorrow, and tomorrow*."
-
 1. 1.7 mode: ___ . 2. 2.1 mode: ___ . 3. 5.5 mode: ___ . 4. Verb-system arc: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "In 1.7, Macbeth approaches the murder as completion: *if it were done when 'tis done, then 'twere well / it were done quickly*. In 2.1, he steps into the perceptual present: *is this a dagger?* In 5.5, the future collapses: *tomorrow, and tomorrow, and tomorrow*."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
-Read the three soliloquy extracts above.
+Read the three soliloquy extracts in the [companion unit](../unit10-a-classic-text-lf/#input).
 
 1. 1.7 — Macbeth's tense / mood: ___ . 2. 2.1 — what compels: ___ . 3. 5.5 — the future as: ___ . 4. The arc, in one sentence: ___ .
 
@@ -69,9 +76,20 @@ Write 450 words: a Leistungsfach literary essay tracing Macbeth's relationship t
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 12: Year Review: Toward Oberstufe'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice to a portfolio talk.
 
-> "At the start of Klasse 10 I wrote in three modes: translated, formal, and imitating others. By Christmas I had started a fourth mode I'd call *paying attention*. The piece I'm proudest of is *Late Bus, Cold Bench*. By the end of Oberstufe I will have written 30 to 50 longer essays. I am taking Englisch as a Leistungsfach."
-
 1. Three September modes: ___ . 2. Christmas: ___ . 3. Proudest piece: ___ . 4. Decision: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "At the start of Klasse 10 I wrote in three modes: translated, formal, and imitating others. By Christmas I had started a fourth mode I'd call *paying attention*. The piece I'm proudest of is *Late Bus, Cold Bench*. By the end of Oberstufe I will have written 30 to 50 longer essays. I am taking Englisch as a Leistungsfach."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the reflection sample above.
+Read the reflection sample in the [companion unit](../unit12-year-review-toward-oberstufe/#apply).
 
 1. Four writing modes: ___ . 2. Most surprising piece + reason: ___ . 3. Lesson learnt: ___ . 4. Decision: ___ .
 
@@ -66,6 +73,12 @@ Write 300 words: an Oberstufe-readiness reflection. Use 6 grammar points from Kl
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

@@ -46,3 +46,4 @@ templates:
   - _default/discovery.html
   - _default/discovery.network.json
   - _partials/list.html
+  - _default/practice.html

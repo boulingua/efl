@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 10: A Day in London"
 subtitle: "Track G+M · Klasse 5 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,12 +36,18 @@ curriculum:
 
 Listen twice.
 
-> "Excuse me, where is Trafalgar Square? Go straight on for two minutes. Then turn left. The square is on your right."
-
 1. The visitor asks about ___ .
 2. First, go ___ .
 3. Then turn ___ .
 4. The square is on the ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Excuse me, where is Trafalgar Square? Go straight on for two minutes. Then turn left. The square is on your right."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -68,6 +75,12 @@ Write 4–6 sentences about a city trip you would like to take. Include 3 places
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

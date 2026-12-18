@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 7: Mediation: A Teen Magazine"
 subtitle: "Track G+M · Klasse 8 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Studien zeigen, dass Jugendliche, die ihr Handy nachts neben dem Bett liegen haben, weniger schlafen. Experten empfehlen, das Gerät außerhalb des Schlafzimmers zu laden."
-
 1. Topic: ___ . 2. Effect: ___ . 3. Expert advice: ___ . 4. Source-language: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Studien zeigen, dass Jugendliche, die ihr Handy nachts neben dem Bett liegen haben, weniger schlafen. Experten empfehlen, das Gerät außerhalb des Schlafzimmers zu laden."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the German source above. Answer in English.
+Read the German source in the [companion unit](../unit07-teen-magazine-mediation/#input). Answer in English.
 
 1. The study finding (one sentence). 2. The expert recommendation. 3. The role of parents. 4. The addressee of the article.
 
@@ -66,6 +73,12 @@ Mediate: write 5 English sentences from the German source for a peer. Use 3 repo
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

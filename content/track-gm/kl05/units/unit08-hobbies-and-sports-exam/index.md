@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 8: Hobbies and Sports"
 subtitle: "Track G+M · Klasse 5 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "I can swim and I can ride a bike, but I can't play the guitar. My brother can play the guitar very well, but he can't swim."
-
 T or F: 1. I can swim. 2. I can play the guitar. 3. My brother can swim. 4. My brother plays the guitar well.
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "I can swim and I can ride a bike, but I can't play the guitar. My brother can play the guitar very well, but he can't swim."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -67,6 +74,12 @@ Write 4 sentences about your hobbies: two things you can do, one you can't, one 
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

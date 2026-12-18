@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 3: Home and My Room"
 subtitle: "Track G+M · Klasse 5 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,12 +36,18 @@ curriculum:
 
 The teacher reads about Mia's room twice. Tick the right answers.
 
-> "In my room there is a bed and a desk. There are two windows. The cat is under the bed. There is a green plant on the desk."
-
 1. There is a __________ . (bed / sofa)
 2. There are __________ windows. (one / two)
 3. The cat is __________ the bed. (on / under)
 4. The plant is __________ . (red / green)
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "In my room there is a bed and a desk. There are two windows. The cat is under the bed. There is a green plant on the desk."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -74,6 +81,12 @@ Draw your room and write 4 sentences. Use *there is / there are* and one preposi
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

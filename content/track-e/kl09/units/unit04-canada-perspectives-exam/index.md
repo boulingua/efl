@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 4: Canada: Perspectives'
 subtitle: "Track E · Klasse 9 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Whitehorse was named after the white-foam rapids of the Yukon River. The town was founded during the gold rush. Indigenous languages were spoken in the area for thousands of years before Europeans arrived. Today they are taught in schools."
-
 1. Named after: ___ . 2. Founded during: ___ . 3. Indigenous languages: ___ . 4. Today: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Whitehorse was named after the white-foam rapids of the Yukon River. The town was founded during the gold rush. Indigenous languages were spoken in the area for thousands of years before Europeans arrived. Today they are taught in schools."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Whitehorse, Yukon* text above. Answer.
+Read the *Whitehorse, Yukon* text in the [companion unit](../unit04-canada-perspectives/#input). Answer.
 
 1. River: ___ . 2. Why founded: ___ . 3. Two First Nations: ___ . 4. Languages today: ___ .
 
@@ -66,6 +73,12 @@ Write 120 words about an English-speaking region's history. Use 4 past-passive s
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

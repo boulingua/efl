@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 4: A Trip to Scotland"
 subtitle: "Track G+M · Klasse 7 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -38,6 +39,17 @@ curriculum:
 The teacher reads aloud the announcement *Welcome to Edinburgh
 Waverley*. Answer in full sentences.
 
+1. Where is the train arriving? (2)
+2. Where is the exit for the city centre? (2)
+3. Where is the exit for the bus station? (2)
+4. What should travellers to the Highlands do? (3)
+5. Where and when does the Inverness train leave? (3)
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
 > "Ladies and gentlemen, this is the train manager. We are now
 > arriving at Edinburgh Waverley, our final stop. Please take all
 > your belongings with you. The exit for the city centre is on
@@ -45,12 +57,7 @@ Waverley*. Answer in full sentences.
 > Travellers heading to the Highlands should change here for the
 > 14:05 to Inverness, platform four. Thank you for travelling
 > with ScotRail."
-
-1. Where is the train arriving? (2)
-2. Where is the exit for the city centre? (2)
-3. Where is the exit for the bus station? (2)
-4. What should travellers to the Highlands do? (3)
-5. Where and when does the Inverness train leave? (3)
+{{< /details >}}
 
 ### Task 2 — Reading (15 BE)
 

@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 9: Short Fiction in the Classroom'
 subtitle: "Track E · Klasse 9 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "By the time June found the letter, her grandmother had been dead for six years. The letter had been written before her grandmother had stopped writing entirely. June read it three times before she put it back."
-
 1. June found: ___ . 2. Years: ___ . 3. Before stopping: ___ . 4. Reread: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "By the time June found the letter, her grandmother had been dead for six years. The letter had been written before her grandmother had stopped writing entirely. June read it three times before she put it back."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Found Letter* extract above.
+Read the *Found Letter* extract in the [companion unit](../unit09-short-fiction/#input).
 
 1. Time gap: ___ . 2. Letter address: ___ . 3. Detail that surprises: ___ . 4. Decision day: ___ .
 
@@ -65,6 +72,12 @@ Write 180 words: a literary response to the *Found Letter* extract. Identify pro
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

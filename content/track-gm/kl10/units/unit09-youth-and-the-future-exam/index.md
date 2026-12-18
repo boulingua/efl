@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 9: Youth and the Future'
 subtitle: "Track G+M · Klasse 10 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "By 2030, the Glasgow Garden Project will have trained over 200 young volunteers. Next year, the team will be running workshops for primary-school groups. The founder says the most useful skill is small repeated public asking."
-
 1. By 2030: ___ . 2. Next year: ___ . 3. Founder's key skill: ___ . 4. Definition: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "By 2030, the Glasgow Garden Project will have trained over 200 young volunteers. Next year, the team will be running workshops for primary-school groups. The founder says the most useful skill is small repeated public asking."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Glasgow Garden Project* extract above.
+Read the *Glasgow Garden Project* extract in the [companion unit](../unit09-youth-and-the-future/#input).
 
 1. Start year: ___ . 2. Site: ___ . 3. Founder's age at start: ___ . 4. Most useful skill: ___ .
 
@@ -66,6 +73,12 @@ Write 200 words on a youth-led initiative. Use 3 future perfect + 2 future conti
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

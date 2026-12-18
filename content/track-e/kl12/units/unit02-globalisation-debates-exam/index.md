@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 2: Globalisation Debates"
 subtitle: "Track E · Klasse 12 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -34,13 +35,21 @@ minutes). **Total.** 90 BE.\
 Leistungsfach (advanced course): 40/60.
 {{< /callout >}}
 
+**Class material required.** Some prompts need an additional source from your teacher. Skip those prompts if you do not have the source. Do not assign a total for an incomplete paper.
+
 ### Part A — Comprehension (~24 BE)
 
-Listen / read twice.
-
-> "World trade as a share of GDP rose from 39 % in 1990 to 60 % by 2008. It has plateaued since. About one billion people were lifted out of extreme poverty in the same period, predominantly in East and South Asia. Intra-country inequality grew in advanced economies. Supply-chain fragility was under-priced."
+Listen twice. For reading practice instead, open the script below.
 
 1. Trade %: ___ . 2. Plateau: ___ . 3. Poverty reduction: ___ . 4. Hidden cost: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "World trade as a share of GDP rose from 39 % in 1990 to 60 % by 2008. It has plateaued since. About one billion people were lifted out of extreme poverty in the same period, predominantly in East and South Asia. Intra-country inequality grew in advanced economies. Supply-chain fragility was under-priced."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
@@ -64,9 +73,20 @@ Read the *Twenty Years of Globalisation* extract.
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

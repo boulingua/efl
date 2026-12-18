@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 7: Mediation: A Workplace Text'
 subtitle: "Track G+M · Klasse 10 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Ab dem 1. Juli gilt eine neue Regelung. Mitarbeitende dürfen bis zu drei Tage pro Woche im Homeoffice arbeiten, sofern dies abgestimmt wurde. Ein fester Bürotag pro Woche wird vorausgesetzt."
-
 1. Date: ___ . 2. Permission: ___ . 3. Condition: ___ . 4. Required: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Ab dem 1. Juli gilt eine neue Regelung. Mitarbeitende dürfen bis zu drei Tage pro Woche im Homeoffice arbeiten, sofern dies abgestimmt wurde. Ein fester Bürotag pro Woche wird vorausgesetzt."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the German source above.
+Read the German source in the [companion unit](../unit07-mediation-workplace-text/#input).
 
 1. New policy starts: ___ . 2. Maximum home-office days: ___ . 3. Pre-condition: ___ . 4. Sanctions: ___ .
 
@@ -66,6 +73,12 @@ Mediate: write 7 English sentences from the source for a colleague abroad. Use 4
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

@@ -1,0 +1,15 @@
+{{ define "title" }}{{ .Title }} · {{ .Site.Title }}{{ end }}
+{{ define "content" }}
+  <div style="width:100%;min-width:0">
+  {{ if eq .Params.page_type "exam" }}
+  <aside class="container practice-notice" aria-label="Open practice" data-pagefind-ignore="all">
+    <strong>Open practice</strong>
+    <p>Try the tasks before opening the keys. Scripts and solutions are public. Teachers should check the sources, timing and marking criteria before use. These examples cannot serve as confidential tests.</p>
+  </aside>
+  {{ end }}
+  {{/* Exclude answer text even from search result excerpts. */}}
+  {{ $page := partial "page.html" . }}
+  {{ replace $page `data-role="key"` `data-role="key" data-pagefind-ignore="all"` | safeHTML }}
+  {{ partial "posts/math.html" . }}
+  </div>
+{{ end }}

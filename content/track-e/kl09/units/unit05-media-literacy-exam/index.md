@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 5: Media Literacy'
 subtitle: "Track E · Klasse 9 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "The post seems to claim that a new fruit improves sleep, mood, and maths grades. The article appears to cite a study, but the link is broken. Several experts claim to have tested the fruit and found no such effect."
-
 1. The post claims: ___ . 2. The link: ___ . 3. Experts: ___ . 4. Effect found: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "The post seems to claim that a new fruit improves sleep, mood, and maths grades. The article appears to cite a study, but the link is broken. Several experts claim to have tested the fruit and found no such effect."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
@@ -68,6 +75,12 @@ Write 120 words: a media-literacy review of a viral post. Use 3 hedged claims.
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

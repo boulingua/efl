@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 8: Science and Society'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "A two-year trial of a four-day school week in a small Belgian district found test scores unchanged, well-being higher, and modest cost savings. The trial included 14 schools with a matched control group. The study notes one limitation: families struggled with Friday childcare."
-
 1. Length: ___ . 2. Three findings: ___ . 3. Sample: ___ . 4. Limitation: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "A two-year trial of a four-day school week in a small Belgian district found test scores unchanged, well-being higher, and modest cost savings. The trial included 14 schools with a matched control group. The study notes one limitation: families struggled with Friday childcare."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Four Days, Five Lessons* extract above.
+Read the *Four Days, Five Lessons* extract in the [companion unit](../unit08-science-and-society/#input).
 
 1. Three findings: ___ . 2. Sample size: ___ . 3. Year of publication: ___ . 4. Authors' warning: ___ .
 
@@ -66,6 +73,12 @@ Write 220 words: a science-and-society reflection on the trial. Use 4 scientific
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

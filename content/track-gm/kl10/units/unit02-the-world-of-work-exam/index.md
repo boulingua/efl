@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 2: The World of Work'
 subtitle: "Track G+M · Klasse 10 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "Mrs Dahl has been running the bakery for 32 years. She has been kneading dough by hand for most of that time. Her three apprentices have been showing up at five every morning, six days a week."
-
 1. Years running: ___ . 2. Method: ___ . 3. Apprentices: ___ . 4. Days per week: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Mrs Dahl has been running the bakery for 32 years. She has been kneading dough by hand for most of that time. Her three apprentices have been showing up at five every morning, six days a week."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
@@ -68,6 +75,12 @@ Write 150 words about a workplace you would like to shadow for a day. Use 3 pres
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

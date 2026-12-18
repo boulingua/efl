@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 10: A Short Novel'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "By the third week, the bus stop had become a small kingdom. The same six people, every weekday morning. Anya had stopped predicting each arrival; the predictability itself had become the comfort. Nevertheless, on Wednesday, one was missing."
-
 1. Time: ___ . 2. Number of regulars: ___ . 3. Anya's shift: ___ . 4. Wednesday event: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "By the third week, the bus stop had become a small kingdom. The same six people, every weekday morning. Anya had stopped predicting each arrival; the predictability itself had become the comfort. Nevertheless, on Wednesday, one was missing."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Slow Hour* ch. 3 extract above.
+Read the *Slow Hour* ch. 3 extract in the [companion unit](../unit10-a-short-novel/#input).
 
 1. Setting: ___ . 2. Anya's relationship to the rhythm: ___ . 3. The absent person's hidden role: ___ . 4. The chapter's reveal: ___ .
 
@@ -66,6 +73,12 @@ Write 300 words: a literary essay on the *Slow Hour* extract. Use 2 quotes + 1 c
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

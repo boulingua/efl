@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 12: Year Review: Portfolio'
 subtitle: "Track E · Klasse 9 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice to a portfolio talk.
 
-> "At the start of Klasse 9 I wrote short, repetitive sentences. By December I had started to vary them. The piece I am proudest of is the application letter. The piece that didn't work was my Canada reflection. If I rewrote it now, I would pick one detail."
-
 1. September: ___ . 2. December: ___ . 3. Proud piece: ___ . 4. Didn't work: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "At the start of Klasse 9 I wrote short, repetitive sentences. By December I had started to vary them. The piece I am proudest of is the application letter. The piece that didn't work was my Canada reflection. If I rewrote it now, I would pick one detail."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the reflection sample above. Answer.
+Read the reflection sample in the [companion unit](../unit12-year-review-portfolio/#apply). Answer.
 
 1. September writing: ___ . 2. December change: ___ . 3. Proud piece + reason: ___ . 4. Lesson: ___ .
 
@@ -66,6 +73,12 @@ Write a 200-word year-review reflection. Use 4 grammar points from the year.
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 11: Plans for the Summer"
 subtitle: "Track G+M · Klasse 7 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -38,6 +39,16 @@ curriculum:
 The teacher reads aloud the dialogue *Three Plans*. Answer in full
 sentences.
 
+1. What is Ben doing this summer? (3)
+2. Where is Marius going? (2)
+3. What does Marius plan to do at home? (3)
+4. Why does Aisha think Marius's plan is "special"? (4)
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
 > **Aisha.** What are you doing this summer?\
 > **Ben.** I'm spending two weeks at my grandma's farm. We're
 > going to fix her old greenhouse.\
@@ -46,11 +57,7 @@ sentences.
 > ride a skateboard.\
 > **Aisha.** That counts as something special, Marius. Most
 > people only plan trips. You're planning a skill.
-
-1. What is Ben doing this summer? (3)
-2. Where is Marius going? (2)
-3. What does Marius plan to do at home? (3)
-4. Why does Aisha think Marius's plan is "special"? (4)
+{{< /details >}}
 
 ### Task 2 — Use of English (15 BE)
 

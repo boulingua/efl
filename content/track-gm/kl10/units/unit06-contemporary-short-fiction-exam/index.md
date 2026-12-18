@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 6: Contemporary Short Fiction'
 subtitle: "Track G+M · Klasse 10 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "The note, which someone had pushed under the door at 3 a.m., was written in pencil on a small piece of card. The card said: 'I'm sorry about the cat.' We do not have a cat."
-
 1. When pushed: ___ . 2. Material: ___ . 3. Apology for: ___ . 4. Twist: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "The note, which someone had pushed under the door at 3 a.m., was written in pencil on a small piece of card. The card said: 'I'm sorry about the cat.' We do not have a cat."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Note Under the Door* extract above.
+Read the *Note Under the Door* extract in the [companion unit](../unit06-contemporary-short-fiction/#input).
 
 1. The note's path: ___ . 2. Narrator's reaction (times read): ___ . 3. Realisation: ___ . 4. The story's key sentence: ___ .
 
@@ -66,6 +73,12 @@ Write 200 words: a literary response to the extract. Use 2 defining + 1 non-defi
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

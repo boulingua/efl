@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 10: Writing an Application Letter"
 subtitle: "Track G+M · Klasse 9 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "The Old Cottage Hotel is looking for a summer helper for three weeks in July. Duties include helping at breakfast, cleaning rooms, and simple admin. The person should be 16 or older, enthusiastic, and an English speaker. Applications by 15 May."
-
 1. Length: ___ . 2. Three duties: ___ . 3. Age: ___ . 4. Deadline: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "The Old Cottage Hotel is looking for a summer helper for three weeks in July. Duties include helping at breakfast, cleaning rooms, and simple admin. The person should be 16 or older, enthusiastic, and an English speaker. Applications by 15 May."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the sample application letter above. Answer.
+Read the sample application letter in the [companion unit](../unit10-application-letter/#apply). Answer.
 
 1. Position: ___ . 2. Age: ___ . 3. One previous experience: ___ . 4. Sign-off: ___ .
 
@@ -66,6 +73,12 @@ Write a 150-word application letter for a summer job (any). Use formal register 
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

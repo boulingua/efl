@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 5: Media and Truth'
 subtitle: "Track G+M · Klasse 10 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "The post claims that one cup of green tea per day reduces dementia risk by 40 %. The study sampled only 70 participants over six months. Critics argue the study has not been replicated. The post itself uses a round number and no named researcher."
-
 1. Claim: ___ . 2. Sample: ___ . 3. Critics' point: ___ . 4. Two warning signs: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "The post claims that one cup of green tea per day reduces dementia risk by 40 %. The study sampled only 70 participants over six months. Critics argue the study has not been replicated. The post itself uses a round number and no named researcher."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Five-Minute Fact-Check* extract above.
+Read the *Five-Minute Fact-Check* extract in the [companion unit](../unit05-media-and-truth/#input).
 
 1. Three questions: ___ . 2. What viral claims exploit: ___ . 3. Fact-checker job: ___ . 4. Conclusion: ___ .
 
@@ -66,6 +73,12 @@ Write 180 words: a media-literacy review of a viral claim. Use 4 cautious-claim 
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

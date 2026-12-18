@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 9: A Novel in Full"
 subtitle: "Track E · Klasse 12 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -34,6 +35,8 @@ minutes). **Total.** 90 BE.\
 Leistungsfach (advanced course): 40/60.
 {{< /callout >}}
 
+**Class material required.** Some prompts need an additional source from your teacher. Skip those prompts if you do not have the source. Do not assign a total for an incomplete paper.
+
 ### Part A — Comprehension (~24 BE)
 
 Read twice.
@@ -64,9 +67,20 @@ Read your set text. Identify three chapters where the *language-as-control* moti
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

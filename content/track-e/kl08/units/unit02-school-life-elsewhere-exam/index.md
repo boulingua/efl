@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 2: School Life Elsewhere"
 subtitle: "Track E · Klasse 8 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "In Finland, lunch is provided free for every student. Homework is given lightly. Children go outside every hour, even in cold weather. Tests are fewer than in many other countries."
-
 1. Lunch: ___ . 2. Homework: ___ . 3. Outside: ___ . 4. Tests: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "In Finland, lunch is provided free for every student. Homework is given lightly. Children go outside every hour, even in cold weather. Tests are fewer than in many other countries."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
@@ -68,6 +75,12 @@ Write 100 words comparing your school with one of the three pen-pal schools. Use
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 11: A Short Novel'
 subtitle: "Track G+M · Klasse 10 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Running, like reading, is a way of staying still while you move. By the third week, the narrator had discovered that the slow kilometres were doing the work. Whereas fast intervals felt like proof, the slow lanes felt like the actual training."
-
 1. Comparison: ___ . 2. Discovery: ___ . 3. Fast: ___ . 4. Slow: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Running, like reading, is a way of staying still while you move. By the third week, the narrator had discovered that the slow kilometres were doing the work. Whereas fast intervals felt like proof, the slow lanes felt like the actual training."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Slow Lane* extract above.
+Read the *Slow Lane* extract in the [companion unit](../unit11-a-short-novel/#input).
 
 1. Three-week discovery: ___ . 2. Fast intervals described as: ___ . 3. Slow lanes described as: ___ . 4. The pattern faster runners share: ___ .
 
@@ -66,6 +73,12 @@ Write 250 words: a literary essay on the *Slow Lane* extract. Use 1 *whereas* + 
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

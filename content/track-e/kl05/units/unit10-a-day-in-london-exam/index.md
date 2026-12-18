@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 10: A Day in London"
 subtitle: "Track E · Klasse 5 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "Excuse me, where is the National Gallery? Walk straight on for two minutes. At the lights, turn right. The gallery is on your left, opposite a small cafe."
-
 1. Place asked about: ___ . 2. First, walk ___ . 3. At the lights, turn ___ . 4. The gallery is opposite ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Excuse me, where is the National Gallery? Walk straight on for two minutes. At the lights, turn right. The gallery is on your left, opposite a small cafe."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -65,6 +72,12 @@ Write 6 sentences about a city trip you would like to take. Include 3 places + 1
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

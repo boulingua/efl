@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 5: Media and Democracy'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "More than 200 local UK papers have closed. The evidence suggests this is linked to lower voter turnout and less scrutiny of councils. The link is not necessarily causal — affected districts also tend to be under economic stress. The link is, however, consistent across studies."
-
 1. Number closed: ___ . 2. Two effects: ___ . 3. Caveat: ___ . 4. Reliability: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "More than 200 local UK papers have closed. The evidence suggests this is linked to lower voter turnout and less scrutiny of councils. The link is not necessarily causal — affected districts also tend to be under economic stress. The link is, however, consistent across studies."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Local Papers, Local Voters* extract above.
+Read the *Local Papers, Local Voters* extract in the [companion unit](../unit05-media-and-democracy/#input).
 
 1. Three linked effects: ___ . 2. Caveat about causality: ___ . 3. Replacement examples: ___ . 4. Whether replacements work: ___ .
 
@@ -66,6 +73,12 @@ Write 220 words: an op-ed on a media-democracy topic. Use 4 academic hedges.
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

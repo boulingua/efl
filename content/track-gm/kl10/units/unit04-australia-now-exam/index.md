@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 4: Australia Now'
 subtitle: "Track G+M · Klasse 10 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "About 86 % of Australians live in cities. Brisbane is home to large Vietnamese and Lebanese communities. First Nations languages are taught in some primary schools. The bushfire season has lengthened."
-
 1. Urban %: ___ . 2. Two communities: ___ . 3. School languages: ___ . 4. Climate trend: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "About 86 % of Australians live in cities. Brisbane is home to large Vietnamese and Lebanese communities. First Nations languages are taught in some primary schools. The bushfire season has lengthened."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
@@ -63,6 +70,12 @@ Write 150 words on contemporary Australia past stereotypes. Use 1 AusE word + 2 
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

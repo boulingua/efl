@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 12: Klausur Prep: Exam Rehearsal"
 subtitle: "Track E · Klasse 11 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -38,13 +39,19 @@ Leistungsfach (advanced course): 40/60.
 
 Listen twice.
 
-> "The Klausur is 90 BE. Comprehension is 24, Analysis 18, Composition 18, Mediation 30. The total is 4 hours including 20 min of breaks. The Inhalt / Sprache split is 50/50 in Basisfach and 40/60 in Leistungsfach."
-
 1. Total BE: ___ . 2. Highest-BE part: ___ . 3. Total time: ___ . 4. LF Sprache weighting: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "The Klausur is 90 BE. Comprehension is 24, Analysis 18, Composition 18, Mediation 30. The total is 4 hours including 20 min of breaks. The Inhalt / Sprache split is 50/50 in Basisfach and 40/60 in Leistungsfach."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
-Read the *Klausur structure* and *Time-management* blocks above.
+Read the *Klausur structure* and *Time-management* blocks in the [companion unit](../unit12-klausur-prep-exam-rehearsal/#input).
 
 1. Comprehension BE: ___ . 2. Mediation BE: ___ . 3. Mediation suggested time: ___ . 4. The half-finished-vs.-perfect rule: ___ .
 
@@ -69,9 +76,20 @@ Complete a full 90-BE Klausur rehearsal under timed conditions. Submit with a 20
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

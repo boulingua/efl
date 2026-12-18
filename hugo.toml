@@ -308,3 +308,9 @@ publishDir = "public"
   [[module.imports]]
     path = "github.com/luizdepra/hugo-coder"
 
+# Keep the practice notice outside the assessed text and the search index.
+[[cascade]]
+  layout = "practice"
+  [cascade.target]
+    kind = "page"
+    path = "/**/units/*exam"

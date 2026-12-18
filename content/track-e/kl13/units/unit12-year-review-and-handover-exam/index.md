@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 # A rehearsal for the Kommunikationsprüfung, not a full paper: it drills
 # one section of the 90-BE Klausur and states no total of its own. Gate
 # A13 checks arithmetic that a full paper must have and a rehearsal does
@@ -32,25 +33,27 @@ curriculum:
 
 **Track E · Klasse 13 · Niveau E · Abitur-prep**
 
-{{< callout type="warning" title="Klausur (assessment) — Niveau E (Abitur-grade)" icon="false" >}}
-**This Unit's exam example follows the Abitur task pattern named
-in the Unit. Some Units focus on a single Abitur-task type
-(Comprehension / Analysis / Composition / Mediation /
-Kommunikationsprüfung); the full 90-BE Klausur is rehearsed in
-Klasse 12 Units 11-12 and continues in Klasse 13 Units 7-9.**\
-**Inhalt / Sprache split.** Basisfach (basic course): 50/50.
-Leistungsfach (advanced course): 40/60.
-{{< /callout >}}
+**Section rehearsal.** Practise the selected skills. This is not a full
+paper and has no overall mark. After checking your work, identify a
+specific example that supports your answer and one change for a second attempt.
 
 ### Comprehension
 
-Listen twice to the sample reflection above.
+Listen twice. Take notes on the speaker’s choices.
 
 1. Three Klasse-11 modes: ___ . 2. Klasse-12 shift: ___ . 3. Klasse-10 piece named: ___ . 4. Final commit: ___ .
 
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> At the start of Klasse 11 I wrote in three modes: translated, formal, and quietly imitating other people. By the end of Klasse 12 I had begun to write in a fourth mode that I would call *paying attention*. The piece that surprised me most is the *Late Bus, Cold Bench* essay from Klasse 10; it taught me that the smallest stylistic moves often do the most analytical work. By contrast, the piece that didn't work was my first *Macbeth* close reading; I summarised the rhetorical moves rather than analysing them. If I had written that essay six months later, I would have noticed the verse-rhythm collapse in 5.5 — what I now think is the heart of the soliloquy. By the end of the Oberstufe, I will have written somewhere between 35 and 45 essays longer than this one. The thread I want to keep going is *naming the limitation* — both in writing and in speaking. I have decided to study English literature alongside political science. Whichever way the next three years go, the most useful skill from Klasse 11-13, in my reading, is the small repeated discipline of writing one careful paragraph rather than three confident ones. I owe that, mostly, to the slow lanes of Klasse 10. The Abitur is in two months. I am, on reflection, more nervous than I was a year ago — because I now have a better sense of what I would like to be able to do, and a clearer view of what I cannot yet do. That asymmetry is, I think, the right amount of nervousness.
+{{< /details >}}
+
 ### Analysis
 
-Read the sample reflection above.
+Read the sample reflection in the [companion unit](../unit12-year-review-and-handover/#apply).
 
 1. Four writing modes across three years: ___ . 2. Most surprising piece + reason: ___ . 3. Lesson learnt: ___ . 4. Decision: ___ .
 
@@ -72,15 +75,4 @@ Write 400 words: a year-review reflection across Klasse 11-13. Use 6 grammar poi
 **Analysis.** 1. translated, formal, imitating, paying attention; 2. *Late Bus, Cold Bench* — smallest stylistic moves do the most analytical work; 3. naming the limitation; 4. study English literature + political science.
 **Composition.** had begun / had written-would have noticed / will have written / the right amount of nervousness.
 **Reflection.** Open.
-{{< /callout >}}
-
-{{< callout type="tip" title="grading scale (Notenschlüssel) — Abitur-grade Klausuren" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
-
-(Single-section Klausuren in this year scale to the proportional
-BE-weight of the section in the full Klausur.)
 {{< /callout >}}

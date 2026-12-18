@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 2: Money and Choices'
 subtitle: "Track E · Klasse 9 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "You should keep a record of every purchase. You shouldn't lend more than you can afford to lose. You'd better start small — three months of pocket money is enough to learn the habit."
-
 1. Should keep: ___ . 2. Shouldn't lend: ___ . 3. Had better: ___ . 4. Length: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "You should keep a record of every purchase. You shouldn't lend more than you can afford to lose. You'd better start small — three months of pocket money is enough to learn the habit."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
@@ -68,6 +75,12 @@ Write 120 words about a money decision. Use *should / shouldn't / had better* (3
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

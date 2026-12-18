@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 9: A Modern Novel (Basisfach focus)"
 subtitle: "Track E · Klasse 11 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -38,13 +39,19 @@ Leistungsfach (advanced course): 40/60.
 
 Listen twice.
 
-> "By chapter four, Klara has been established as a narrator whose limitation is also her reliability. Her reports are literal-minded and quietly devastating. The deceptive plainness — *the Sun would always come into the store, no matter the weather* — is the novel's signature register."
-
 1. Klara's central pair: ___ . 2. Tone of reports: ___ . 3. Plainness — what kind: ___ . 4. Register: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "By chapter four, Klara has been established as a narrator whose limitation is also her reliability. Her reports are literal-minded and quietly devastating. The deceptive plainness — *the Sun would always come into the store, no matter the weather* — is the novel's signature register."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
-Read the *Klara* ch. 4 extract above.
+Read the *Klara* ch. 4 extract in the [companion unit](../unit09-a-modern-novel-bf/#input).
 
 1. The shop's defining detail: ___ . 2. Klara's best customers: ___ . 3. Lesson she draws: ___ . 4. Implied thesis: ___ .
 
@@ -69,9 +76,20 @@ Write 350 words: a Basisfach literary essay on *Klara and the Sun* ch. 1-4. Use 
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

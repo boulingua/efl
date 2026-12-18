@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 10: Travelling by Train"
 subtitle: "Track G+M · Klasse 6 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "This is the announcement for the 09:14 to Karlsruhe. The train will leave from Platform 5. Please mind the gap between the train and the platform. The next train to Frankfurt is delayed by ten minutes."
-
 1. To Karlsruhe — time: ___ . 2. Platform: ___ . 3. Watch out for: ___ . 4. Frankfurt train: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "This is the announcement for the 09:14 to Karlsruhe. The train will leave from Platform 5. Please mind the gap between the train and the platform. The next train to Frankfurt is delayed by ten minutes."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
-Read the timetable above. Answer.
+Read the timetable in the [companion unit](../unit10-travelling-by-train/#input). Answer.
 
 1. Platform for Karlsruhe: ___ .
 2. Departure to Strasbourg: ___ .
@@ -69,6 +76,12 @@ Write a 6-line dialogue at the ticket office: passenger + clerk.
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

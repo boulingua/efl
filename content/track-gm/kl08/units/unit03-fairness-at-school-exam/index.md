@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 3: Fairness at School"
 subtitle: "Track G+M · Klasse 8 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "If I were the headteacher, I would replace the no-phones rule with a no-loud-phones rule. I think it would be fairer. Although some students would still break it, most wouldn't. On the other hand, enforcing it would still be tricky."
-
 1. Speaker would replace: ___ . 2. With: ___ . 3. Most students would: ___ . 4. Tricky part: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "If I were the headteacher, I would replace the no-phones rule with a no-loud-phones rule. I think it would be fairer. Although some students would still break it, most wouldn't. On the other hand, enforcing it would still be tricky."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
@@ -68,6 +75,12 @@ Write 120 words: one school rule you would change. Use 2 second conditionals + 2
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

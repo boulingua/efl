@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 3: Post-Colonial Voices: An Introduction"
 subtitle: "Track E · Klasse 11 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -38,13 +39,19 @@ Leistungsfach (advanced course): 40/60.
 
 Listen twice.
 
-> "Achebe's 1958 opening lays claim, with the calm of a history book, to a village world. Adichie's 2003 opening alludes to Achebe's title from inside a domestic frame. Naipaul's 1979 narrator distances himself with the line *the world is what it is*."
-
 1. Achebe year: ___ . 2. Achebe move: ___ . 3. Adichie move: ___ . 4. Naipaul stance: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Achebe's 1958 opening lays claim, with the calm of a history book, to a village world. Adichie's 2003 opening alludes to Achebe's title from inside a domestic frame. Naipaul's 1979 narrator distances himself with the line *the world is what it is*."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
-Read the three openings above.
+Read the three openings in the [companion unit](../unit03-post-colonial-voices-intro/#input).
 
 1. Achebe — what is foregrounded: ___ . 2. Adichie — what does the opening allude to: ___ . 3. Naipaul — describe the tone in 5 words: ___ . 4. The étagère image — its argumentative role: ___ .
 
@@ -69,9 +76,20 @@ Write 280 words: a literary essay engaging the three post-colonial openings. Use
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

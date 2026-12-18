@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 4: A School Day"
 subtitle: "Track G+M · Klasse 5 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,12 +36,18 @@ curriculum:
 
 The teacher reads aloud Mia's Monday twice.
 
-> "On Monday I start at eight. First I have maths. Then I have English. At ten o'clock we have a break. After the break we have sport."
-
 1. School starts at __________ . (eight / nine)
 2. The first lesson is __________ . (maths / German)
 3. The break is at __________ . (10:00 / 10:30)
 4. After the break: __________ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "On Monday I start at eight. First I have maths. Then I have English. At ten o'clock we have a break. After the break we have sport."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -73,6 +80,12 @@ Write 4 sentences about your Monday: subjects, times, one thing you like.
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 5: Poetry from the Anthology"
 subtitle: "Track E · Klasse 11 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -38,13 +39,19 @@ Leistungsfach (advanced course): 40/60.
 
 Listen twice.
 
-> "The poem is fourteen lines in two stanzas. Line-breaks fall before strong stresses. There are three half-rhymes — *light / late, door / floor, gone / alone* — at the close of the second stanza. The pronoun shifts from *they* to *we* in the final couplet."
-
 1. Length / stanzas: ___ . 2. Line-break rule: ___ . 3. Half-rhymes: ___ . 4. Pronoun shift: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "The poem is fourteen lines in two stanzas. Line-breaks fall before strong stresses. There are three half-rhymes — *light / late, door / floor, gone / alone* — at the close of the second stanza. The pronoun shifts from *they* to *we* in the final couplet."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
-Read the *sample poem* description above.
+Read the *sample poem* description in the [companion unit](../unit05-poetry-from-the-anthology/#input).
 
 1. Form: ___ . 2. Persona: ___ . 3. Three half-rhymes: ___ . 4. The decisive shift: ___ .
 
@@ -69,9 +76,20 @@ Write 280 words: a poetic-analysis essay on a poem of your choice. Use 6 terms +
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

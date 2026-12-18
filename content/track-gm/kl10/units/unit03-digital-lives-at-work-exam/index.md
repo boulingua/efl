@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 3: Digital Lives at Work'
 subtitle: "Track G+M · Klasse 10 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Many workers enjoy working from home because of the quiet. Most also admit missing the bump-into conversations. Hybrid wins as a weak compromise — minimising the downsides rather than maximising the upsides."
-
 1. Pro of remote: ___ . 2. Con: ___ . 3. Hybrid as: ___ . 4. Why: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Many workers enjoy working from home because of the quiet. Most also admit missing the bump-into conversations. Hybrid wins as a weak compromise — minimising the downsides rather than maximising the upsides."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Hybrid, Honestly* extract above.
+Read the *Hybrid, Honestly* extract in the [companion unit](../unit03-digital-lives-at-work/#input).
 
 1. Two reasons workers like remote: ___ . 2. What they miss: ___ . 3. Hybrid is defended: ___ . 4. Why most prefer it: ___ .
 
@@ -66,6 +73,12 @@ Write 150 words: an opinion piece on remote vs. office work. Use 2 gerunds + 2 t
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

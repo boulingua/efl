@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 6: Interview and Portrait"
 subtitle: "Track G+M · Klasse 9 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Tell me about your first year here, Mrs. Brock. — It was a strange year. The boiler broke twice, but the children were calm. — What do you remember most? — The day the heating failed in February — we wore coats in lessons."
-
 1. Open question 1: ___ . 2. First-year fact: ___ . 3. Open question 2: ___ . 4. Memorable day: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Tell me about your first year here, Mrs. Brock. — It was a strange year. The boiler broke twice, but the children were calm. — What do you remember most? — The day the heating failed in February — we wore coats in lessons."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the portrait sample above. Answer.
+Read the portrait sample in the [companion unit](../unit06-interview-and-portrait/#apply). Answer.
 
 1. Years at school: ___ . 2. One direct quote: ___ . 3. How she came to the school: ___ . 4. Favourite minutes: ___ .
 
@@ -66,6 +73,12 @@ Write a 150-word portrait of a real person you can imagine interviewing. Include
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

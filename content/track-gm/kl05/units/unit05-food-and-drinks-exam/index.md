@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 5: Food and Drinks"
 subtitle: "Track G+M · Klasse 5 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,10 +36,16 @@ curriculum:
 
 The teacher reads twice.
 
-> "At the cafe, Mia orders an apple juice and a sandwich. Theo has a glass of milk and a banana. The fox just sips water from a small cup."
-
 1. Mia drinks __________ . 2. Theo eats __________ .
 3. The fox drinks __________ . 4. Mia eats __________ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "At the cafe, Mia orders an apple juice and a sandwich. Theo has a glass of milk and a banana. The fox just sips water from a small cup."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -66,6 +73,12 @@ Write a short cafe dialogue (4 lines). One customer, one waiter, two items order
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

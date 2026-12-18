@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 7: Being a Friend"
 subtitle: "Track E · Klasse 7 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -38,6 +39,17 @@ curriculum:
 The teacher reads aloud the dialogue *Two Best Friends*. Answer in
 full sentences.
 
+1. What does Ben think Marius did? (2)
+2. Did Ben ask Marius why? (2)
+3. What does Aisha advise him to do? (3)
+4. What does Aisha mean when she calls herself "annoyingly
+   sensible"? (5)
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
 > **Ben.** Aisha, can I tell you something without you laughing?\
 > **Aisha.** Probably not. But I'll try.\
 > **Ben.** I think Marius is mad at me. He didn't talk to me at
@@ -50,12 +62,7 @@ full sentences.
 > **Ben.** That sounds annoyingly sensible.\
 > **Aisha.** I am annoyingly sensible. That's why you tell me
 > things.
-
-1. What does Ben think Marius did? (2)
-2. Did Ben ask Marius why? (2)
-3. What does Aisha advise him to do? (3)
-4. What does Aisha mean when she calls herself "annoyingly
-   sensible"? (5)
+{{< /details >}}
 
 ### Task 2 — Use of English (15 BE)
 

@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 11: Clothes and Colours"
 subtitle: "Track G+M · Klasse 5 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,9 +36,15 @@ curriculum:
 
 Listen twice.
 
-> "Mia is wearing a yellow jumper, blue jeans, and white trainers. Theo is wearing a green T-shirt, black shorts, and brown sandals."
-
 1. Mia: jumper colour ___ , 2. Mia: shoes ___ , 3. Theo: T-shirt colour ___ , 4. Theo: shoes ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Mia is wearing a yellow jumper, blue jeans, and white trainers. Theo is wearing a green T-shirt, black shorts, and brown sandals."
+{{< /details >}}
 
 ### Task 2 — Reading (8 BE)
 
@@ -67,6 +74,12 @@ Describe what three classmates are wearing today (3–4 sentences each — total
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 30)" collapse="true" >}}
-| 28–30 | 1 | 24–27 | 2 | 20–23 | 3 |
-| 15–19 | 4 |  9–14 | 5 |  0–8  | 6 |
+| Points | Grade |
+|---:|:---|
+| 28–30 | 1 |
+| 24–27 | 2 |
+| 20–23 | 3 |
+| 15–19 | 4 |
+| 9–14 | 5 |
+| 0–8 | 6 |
 {{< /callout >}}

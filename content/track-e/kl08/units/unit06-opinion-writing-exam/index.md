@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 6: Writing an Opinion"
 subtitle: "Track E · Klasse 8 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "In my view, school should start later. Firstly, teenagers' biological clocks are different from adults'. Secondly, students who sleep more do better in school. On the other hand, many parents leave for work early. In conclusion, a thirty-minute later start would help most."
-
 1. Claim: ___ . 2. First reason: ___ . 3. Counter: ___ . 4. Conclusion: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "In my view, school should start later. Firstly, teenagers' biological clocks are different from adults'. Secondly, students who sleep more do better in school. On the other hand, many parents leave for work early. In conclusion, a thirty-minute later start would help most."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the model text above. Answer.
+Read the model text in the [companion unit](../unit06-opinion-writing/#input). Answer.
 
 1. Main claim: ___ . 2. Two reasons: ___ . 3. Counter: ___ . 4. Final position: ___ .
 
@@ -66,6 +73,12 @@ Write 120 words: an opinion paragraph on a school topic. Use the four-move struc
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

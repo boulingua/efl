@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 9: Youth Protest Movements'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "The school-strike movement drew millions across more than 130 countries. Its demand — that governments listen to climate scientists — was clear and its tactic, visible absence, was easily understood. The Lisbon housing movement used building occupations and detailed policy papers; its demands were narrower."
-
 1. School-strike scale: ___ . 2. School-strike demand: ___ . 3. Lisbon tactic: ___ . 4. Lisbon demands: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "The school-strike movement drew millions across more than 130 countries. Its demand — that governments listen to climate scientists — was clear and its tactic, visible absence, was easily understood. The Lisbon housing movement used building occupations and detailed policy papers; its demands were narrower."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Two Youth Movements* extract above.
+Read the *Two Youth Movements* extract in the [companion unit](../unit09-youth-protest-movements/#input).
 
 1. Years of school-strike: ___ . 2. School-strike tactic: ___ . 3. Lisbon years + tactic: ___ . 4. The argument about legibility vs. specificity: ___ .
 
@@ -66,6 +73,12 @@ Write 220 words: a comparison of two youth movements with one cleft + 2 hedges.
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 12: Year Review: A Class Podcast"
 subtitle: "Track G+M · Klasse 7 · Niveau M · 45 Minuten"
 author: "S. Le Boulanger"
@@ -43,6 +44,16 @@ task that the teacher records as part of the year-review podcast.
 The teacher reads aloud the dialogue *Looking Back, Looking
 Forward*. Answer in full sentences.
 
+1. What is Ben proudest of? (3)
+2. How has Marius changed? (3)
+3. What is Aisha's "small" achievement, and why is it not actually
+   small? (4)
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
 > **Aisha.** What's the one thing you're proudest of this year?\
 > **Ben.** I learned to read a short story without being annoyed.
 > Last year I would have given up by page two.\
@@ -50,11 +61,7 @@ Forward*. Answer in full sentences.
 > of anyone. I still get nervous, but I can do it now.\
 > **Aisha.** Mine is small. I asked a question in class without
 > writing it down first.
-
-1. What is Ben proudest of? (3)
-2. How has Marius changed? (3)
-3. What is Aisha's "small" achievement, and why is it not actually
-   small? (4)
+{{< /details >}}
 
 ### Task 2 — Use of English (15 BE)
 

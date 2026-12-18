@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 11: Public Speaking: Toward the Komm-Prüfung"
 subtitle: "Track E · Klasse 11 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -38,13 +39,19 @@ Leistungsfach (advanced course): 40/60.
 
 Listen twice.
 
-> "I would argue that the *future of work is hybrid* claim is half-right. The available evidence suggests hybrid is real for white-collar sectors but frontline jobs — care, retail, manufacturing — have been substantially less affected. The honest stimulus is: the future of *office work* is hybrid by 2030."
-
 1. Stance: ___ . 2. Generalisation problem: ___ . 3. Frontline examples: ___ . 4. The corrected stimulus: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "I would argue that the *future of work is hybrid* claim is half-right. The available evidence suggests hybrid is real for white-collar sectors but frontline jobs — care, retail, manufacturing — have been substantially less affected. The honest stimulus is: the future of *office work* is hybrid by 2030."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
-Read the sample monologue above.
+Read the sample monologue in the [companion unit](../unit11-public-speaking-prep/#apply).
 
 1. Two main arguments: ___ . 2. Concession + specifics: ___ . 3. *What I am not saying / what I am saying* contrast: ___ . 4. Final commit: ___ .
 
@@ -69,9 +76,20 @@ Write a 4-minute Komm-Prüfung-style monologue script (~300 words) on a stimulus
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

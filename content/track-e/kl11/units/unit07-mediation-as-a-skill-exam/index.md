@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 7: Mediation as a Skill"
 subtitle: "Track E · Klasse 11 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -44,13 +45,19 @@ Listen twice to a live reading by the teacher. No approved recording is
 attached to this paper. If the text is read silently, report a reading task,
 not a listening result.
 
-> "Die Mietpreisbremse wurde 2015 eingeführt. Befürworter sagen, dass die Mieten weniger schnell steigen. Kritikerinnen entgegnen, dass die Bremse Investitionen bremst. Die Bundesregierung hat im Mai 2027 die Verlängerung um sechs Jahre beschlossen."
-
 1. Year introduced: ___ . 2. Supporters' claim: ___ . 3. Critics' counter: ___ . 4. May-2027 decision: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Die Mietpreisbremse wurde 2015 eingeführt. Befürworter sagen, dass die Mieten weniger schnell steigen. Kritikerinnen entgegnen, dass die Bremse Investitionen bremst. Die Bundesregierung hat im Mai 2027 die Verlängerung um sechs Jahre beschlossen."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
-Read the German source above.
+Read the German source in the [companion unit](../unit07-mediation-as-a-skill/#input).
 
 1. Year introduced: ___ . 2. Supporters' claim: ___ . 3. Critics' counter: ___ . 4. Federal decision date and length: ___ .
 
@@ -75,9 +82,20 @@ terms. Add no statistics, comparisons or political claims absent from the text.
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

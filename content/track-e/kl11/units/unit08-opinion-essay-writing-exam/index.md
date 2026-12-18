@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klausur (assessment) — Unit 8: Opinion Essay Writing"
 subtitle: "Track E · Klasse 11 · Niveau E · 4 Stunden"
 author: "S. Le Boulanger"
@@ -38,9 +39,15 @@ Leistungsfach (advanced course): 40/60.
 
 Listen twice.
 
-> "The 300-word op-ed forces the writer to choose a single best sentence. The 700-word column permits one well-developed counter, but only one. The 1,400-word essay can support a fully-articulated counter, a partial concession, and a more subtle conclusion. Length is not merely cosmetic."
-
 1. 300-word demand: ___ . 2. 700-word permission: ___ . 3. 1,400-word capacity: ___ . 4. Length is: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "The 300-word op-ed forces the writer to choose a single best sentence. The 700-word column permits one well-developed counter, but only one. The 1,400-word essay can support a fully-articulated counter, a partial concession, and a more subtle conclusion. Length is not merely cosmetic."
+{{< /details >}}
 
 ### Part B — Analysis (~18 BE)
 
@@ -69,9 +76,20 @@ Write 350 words: a five-paragraph opinion essay. Use lexical chain + 4 conjuncti
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 90 BE)" collapse="true" >}}
-| 86–90 | 1+ | 81–85 | 1   | 76–80 | 1- |
-| 71–75 | 2+ | 66–70 | 2   | 61–65 | 2- |
-| 56–60 | 3+ | 51–55 | 3   | 46–50 | 3- |
-| 41–45 | 4+ | 36–40 | 4   | 30–35 | 4- |
-| 22–29 | 5  |  0–21 | 6   |       |    |
+| Points | Grade |
+|---:|:---|
+| 86–90 | 1+ |
+| 81–85 | 1 |
+| 76–80 | 1- |
+| 71–75 | 2+ |
+| 66–70 | 2 |
+| 61–65 | 2- |
+| 56–60 | 3+ |
+| 51–55 | 3 |
+| 46–50 | 3- |
+| 41–45 | 4+ |
+| 36–40 | 4 |
+| 30–35 | 4- |
+| 22–29 | 5 |
+| 0–21 | 6 |
 {{< /callout >}}

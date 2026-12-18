@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 12: Class Magazine Issue"
 subtitle: "Track E · Klasse 8 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice to a short editorial meeting.
 
-> "Hawa's article on the canteen is clear, but the lead is too long. If she shortened it, the piece would feel tighter. Jonas's piece on the lost-property cupboard, which is genuinely funny, needs one more quote. Both pieces should run on the same page."
-
 1. Hawa's issue: ___ . 2. Editor's advice: ___ . 3. Jonas's strength: ___ . 4. Layout: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Hawa's article on the canteen is clear, but the lead is too long. If she shortened it, the piece would feel tighter. Jonas's piece on the lost-property cupboard, which is genuinely funny, needs one more quote. Both pieces should run on the same page."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Canteen That Almost Worked* article above. Answer.
+Read the *Canteen That Almost Worked* article in the [companion unit](../unit12-school-magazine-issue/#apply). Answer.
 
 1. When did the rules start? 2. Two changes. 3. The complaint. 4. The headteacher's response.
 
@@ -66,6 +73,12 @@ Write a 150-word class-magazine article on a topic of your choice. Use 4 grammar
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

@@ -13,34 +13,25 @@ EFL · TWO-TRACK CURRICULUM
 {{< /kicker >}}
 
 {{< lead >}}
-A two-track English curriculum for comprehensive school —
-G+M from Grade 5 to 10, and E from Grade 5 through the school-leaving
-examination ("Abitur") in Grade 13. Aligned to a regional curriculum
-framework for Sekundarstufe I and to the curriculum framework for
-the gymnasiale Oberstufe (see [References](/references/)).
-Authored by S. Le Boulanger.
+English for comprehensive schools, with G+M materials for Grades 5–10
+and E materials for Grades 5–13. The [regional frameworks](/references/)
+guide the selection of topics. Individual links to learning outcomes
+still need review.
 {{< /lead >}}
 {{< /hero >}}
 
-## What this is
+## How to practise
 
-Fifteen courses, one per year group per track, each with twelve Units.
-Every Unit ships as both an HTML article and a Reveal.js slide deck,
-written from a single Quarto source. Every Unit closes with a worked
-exam example — a class test ("Klassenarbeit") at the appropriate Niveau
-in Grades 5–10, and an Abitur-style Prüfungsaufgabe in Grades 11–13.
-The site is authored, not aggregated: every text, transcript, exercise,
-and exam stimulus is original to S. Le Boulanger.
+Each of the 15 courses contains 12 units. Choose a unit, work through the
+activities and try its practice paper before opening the key. Pick one
+answer to improve and explain the change to a partner.
 
-## Who this is for
+## For teachers
 
-Teachers on either track at a comprehensive school who want a
-ready-to-teach curriculum-aligned skeleton — both for grundlegend
-and mittleres Niveau (G+M, leading to Hauptschul- and intermediate
-secondary certificate) and for the erweitertes Niveau heading toward
-Abitur (Basisfach and Leistungsfach). The materials are designed to
-be used as-is in class, adapted for differentiated groups, or remixed
-under CC-BY 4.0.
+The papers, scripts and solutions are public. Check the reading sources,
+time, permitted aids and marking criteria for your group. Use fresh items
+for a graded test. The original course materials can be adapted under
+CC BY-SA 4.0, subject to the separate terms of third-party resources.
 
 ## The two tracks
 
@@ -153,21 +144,16 @@ Model → Strategy → Attempt → Feedback**. The shared shape lets
 learners predict what comes next while teachers can drop in
 differentiated material at any step.
 
-## One source, two formats
+## Teaching materials
 
-A single `.qmd` file becomes the Unit's HTML article *and* the slide
-deck. The article is for self-study, homework catch-up, and parent
-read-along. The slide deck drives the lesson itself, with speaker
-notes that cover timing, transitions, and Niveau-aware
-differentiation in mixed classrooms.
+Use the online lesson alongside the PDF slides and worksheets. Give the
+learner sheet to the class and keep the teacher version for feedback.
 
 ## Exam preparation
 
-Every Unit closes with a worked exam example at the right Niveau.
-Grades 5–10 end with a kompetenzorientierte class test ("Klassenarbeit").
-Grades 11–13 end with an Abitur-style task — schriftliche Prüfung
-(Comprehension + Analysis + Composition + Mediation) or
-Kommunikationsprüfung — labelled Basisfach or Leistungsfach.
+Grades 5–10 include class-test practice. Grades 11–13 explore written
+and spoken tasks. Grade 13 rehearsals focus on selected sections and
+do not establish a mark for a full paper.
 
 ## Further along
 

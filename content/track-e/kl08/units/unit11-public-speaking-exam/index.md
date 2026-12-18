@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: "Klassenarbeit — Unit 11: Public Speaking: A Short Talk"
 subtitle: "Track E · Klasse 8 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Today I'd like to talk about break time. Firstly, break time is when most school friendships actually happen. Secondly, it is when teachers see what kind of class they really have. Lastly, it is the only time that doesn't have a goal. So in short, break time matters more than the timetable suggests. Thank you for listening."
-
 1. Topic: ___ . 2. Three points: ___ . 3. Closing: ___ . 4. Sign-off: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Today I'd like to talk about break time. Firstly, break time is when most school friendships actually happen. Secondly, it is when teachers see what kind of class they really have. Lastly, it is the only time that doesn't have a goal. So in short, break time matters more than the timetable suggests. Thank you for listening."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the sample monologue above. Answer.
+Read the sample monologue in the [companion unit](../unit11-public-speaking/#apply). Answer.
 
 1. Hook: ___ . 2. Three points: ___ . 3. Object: ___ . 4. Closing: ___ .
 
@@ -66,6 +73,12 @@ Write a 2-minute talk script (~150 words) using the three movements + one object
 {{< /callout >}}
 
 {{< callout type="tip" title="Notenschlüssel (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

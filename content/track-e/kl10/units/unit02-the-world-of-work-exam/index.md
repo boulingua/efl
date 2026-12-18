@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 2: The World of Work'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "The senior architect founded the firm at 31. The biggest professional change of her career has been the shift from drawing on paper to building on screen. The biggest skill, she adds, has not changed: listening to a brief twice before answering once."
-
 1. Founded at age: ___ . 2. Biggest change: ___ . 3. Biggest skill: ___ . 4. The skill specifically: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "The senior architect founded the firm at 31. The biggest professional change of her career has been the shift from drawing on paper to building on screen. The biggest skill, she adds, has not changed: listening to a brief twice before answering once."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Inside an Architecture Firm* extract above.
+Read the *Inside an Architecture Firm* extract in the [companion unit](../unit02-the-world-of-work/#input).
 
 1. Building types: ___ . 2. Years on small-scale work: ___ . 3. Founder's age at start: ___ . 4. Constant skill: ___ .
 
@@ -66,6 +73,12 @@ Write 200 words: a career reflection. Use 2 perfect continuous + 1 third conditi
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}

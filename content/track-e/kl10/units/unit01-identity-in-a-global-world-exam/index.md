@@ -1,5 +1,6 @@
 ---
 page_type: exam
+assessment_review: pending
 title: 'class test ("Klassenarbeit") — Unit 1: Identity in a Global World'
 subtitle: "Track E · Klasse 10 · Niveau E · 45 Minuten"
 author: "S. Le Boulanger"
@@ -35,13 +36,19 @@ curriculum:
 
 Listen twice.
 
-> "Identity is no longer a single sticker on a passport. It is closer to a set of overlapping memberships, some of which contradict each other without being false. If my parents had not moved when they did, I would not be living between two cities now."
-
 1. Identity now: ___ . 2. Memberships: ___ . 3. Counterfactual: ___ . 4. Result: ___ .
+
+{{< details role="key" title="Listening script · teacher or review after the task" >}}
+Read aloud twice, with a pause for notes. Keep the text out of view
+until learners have finished and set their answers aside. If learners
+read the text instead, record that attempt as reading practice.
+
+> "Identity is no longer a single sticker on a passport. It is closer to a set of overlapping memberships, some of which contradict each other without being false. If my parents had not moved when they did, I would not be living between two cities now."
+{{< /details >}}
 
 ### Task 2 — Reading (12 BE)
 
-Read the *Where Are You From, Really?* extract above.
+Read the *Where Are You From, Really?* extract in the [companion unit](../unit01-identity-in-a-global-world/#input).
 
 1. Common assumption about the question: ___ . 2. Honest answer: ___ . 3. Identity has stopped being: ___ . 4. Better question: ___ .
 
@@ -66,6 +73,12 @@ Write 200 words: an identity reflection past flag-and-passport thinking. Use 2 m
 {{< /callout >}}
 
 {{< callout type="tip" title="grading scale (Notenschlüssel) (von 45)" collapse="true" >}}
-| 42–45 | 1 | 36–41 | 2 | 30–35 | 3 |
-| 22–29 | 4 | 13–21 | 5 |  0–12 | 6 |
+| Points | Grade |
+|---:|:---|
+| 42–45 | 1 |
+| 36–41 | 2 |
+| 30–35 | 3 |
+| 22–29 | 4 |
+| 13–21 | 5 |
+| 0–12 | 6 |
 {{< /callout >}}
