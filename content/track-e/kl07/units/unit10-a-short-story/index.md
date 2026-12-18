@@ -213,6 +213,12 @@ B. 1–b, 2–a, 3–c.
 8–10. Open; reward concrete sensory detail.
 {{< /callout >}}
 
+### Niveau E — At the other end of the bench
+
+Retell the bus stop scene in 45–60 words from the older man’s viewpoint. Turn one line of speech into reported speech, use an adverb of manner and give a sensory detail. Let the reader infer how Salim feels from his actions.
+
+**Self-check.** Have you avoided claiming to know Salim’s thoughts while keeping the sequence of events clear?
+
 ## 4. Produce {#apply}
 **Writing task — *Salim's Walk*.** Write 100–120 words continuing
 *The Last Bus*. What does Salim do next? Where does he go? Whom

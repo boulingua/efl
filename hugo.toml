@@ -38,9 +38,9 @@ publishDir = "public"
     "fonts/jetbrains-mono-v24-latin_latin-ext-regular.woff2",
   ]
   author = "S. Le Boulanger"
-  description = "A two-track English curriculum for comprehensive school, grades 5 to 13, aligned to a regional curriculum framework."
+  description = "English from A1 to C1 and school courses for grades 5 to 13, with illustrated worksheets and practice papers."
   keywords = "EFL,English,curriculum,Bildungsplan,Baden-Württemberg,OER,CEFR,Gesamtschule"
-  info = ["EFL", "Two-track English curriculum", "Klassen 5–13"]
+  info = ["EFL", "English A1–C1", "Grades 5–13"]
   # avatarURL intentionally unset until a real avatar lands under
   # static/images/. Coder skips the home-page avatar block when this
   # param is empty, avoiding a 404 reference on /index.html.
@@ -79,8 +79,8 @@ publishDir = "public"
   weight = 1
   url = "https://github.com/boulingua/efl"
 
-# ----- Main menu — five top-level entries -----
-# Home / About / Track G+M / Track E / Materials.
+# ----- Main menu — six top-level entries -----
+# Home / About / Track G+M / Track E / A1–C1 / Materials.
 # Curriculum, Schedule, and the legal pages nest under About; grade
 # pages nest under their respective tracks; Presentations + Worksheets
 # nest under Materials.
@@ -277,9 +277,50 @@ publishDir = "public"
 
 # Materials — Phase 3 hub with Presentations + Worksheets sub-listings.
 [[menu.main]]
+  identifier = "cefr"
+  name = "A1–C1"
+  weight = 5
+  url = "/cefr/"
+
+[[menu.main]]
+  identifier = "kurs-a1"
+  name = "A1"
+  weight = 1
+  parent = "cefr"
+  url = "/kurs-a1/"
+
+[[menu.main]]
+  identifier = "kurs-a2"
+  name = "A2"
+  weight = 2
+  parent = "cefr"
+  url = "/kurs-a2/"
+
+[[menu.main]]
+  identifier = "kurs-b1"
+  name = "B1"
+  weight = 3
+  parent = "cefr"
+  url = "/kurs-b1/"
+
+[[menu.main]]
+  identifier = "kurs-b2"
+  name = "B2"
+  weight = 4
+  parent = "cefr"
+  url = "/kurs-b2/"
+
+[[menu.main]]
+  identifier = "kurs-c1"
+  name = "C1"
+  weight = 5
+  parent = "cefr"
+  url = "/kurs-c1/"
+
+[[menu.main]]
   identifier = "materials"
   name = "Materials"
-  weight = 5
+  weight = 6
   url = "/materials/"
 
 [[menu.main]]

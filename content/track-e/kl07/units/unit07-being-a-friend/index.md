@@ -220,6 +220,12 @@ will survive.*\
 D. Open answers; check the right preposition.
 {{< /callout >}}
 
+### Niveau E — An alternative explanation
+
+Ben thinks Marius is angry because he stayed silent at lunch. Write a four-turn exchange for the next morning. Start with an observation, offer a different possible reason and agree on a next step using the first conditional.
+
+**Self-check.** Does Ben ask a question before treating his guess as a fact?
+
 ## 4. Produce {#apply}
 **Pair speaking — *The Wise One.*** Each pair takes one of these
 prompts and runs a 2-minute conversation. One person describes a

@@ -1,4 +1,364 @@
 {
+  "static/materials/presentations/kurs-a1_unit01-the-green-badge.pdf": {
+    "pdf_sha256": "f484ed7891a975eea3461da6783eecfd90afb31bd8a58bfa2e72e147cdae08f6",
+    "png_sha256": "fae6f687a474abda29889603d12fb8d00dbfc2c9443d252aa475f5910db75fd4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit02-four-on-the-stairs.pdf": {
+    "pdf_sha256": "abe778dcdf2562724fe02980c43985ee129af34b7ddbf6e02745305d138da7cd",
+    "png_sha256": "aaef09312ee21d335a55344f65f0a7f775321353d85de8e7a3707cfa987df36f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit03-a-room-for-jo.pdf": {
+    "pdf_sha256": "e43cba6c739e37169271840d5ab6db7cc98c366e1eb2e793f67be866cbeebdd7",
+    "png_sha256": "987abc1730e9b20adb804b6dcdea1e00f164ccb9a82a11b22d8817b79c6c3cc7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit04-before-the-first-bus.pdf": {
+    "pdf_sha256": "0f9f850fc5be5b7266c6fdb38a3587172cccd5cfc1e2c4f3d104711d74443a80",
+    "png_sha256": "833cac9479a208cb6957037f33bfcfed2f59fa5833751ff73bca6b5064a220f8",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit05-two-trays-for-lunch.pdf": {
+    "pdf_sha256": "87898eb016137d6985c2cdeb1005b8d0748c908d97d1a6ed6ff3480d5d533c98",
+    "png_sha256": "481d53c13dbbc371bbd9157e874cac2ba4a1215d37c8b72dbafa98efc614fab4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit06-the-last-three-pounds.pdf": {
+    "pdf_sha256": "b886f21ca7295d544cbf2c18ed40f9ac272a19045a7bc161a1f01d7899ca3716",
+    "png_sha256": "9912654aff19fff16e6a6ba3cfb34664230b3ae2db61b0eb307cba43fe57d3e9",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit07-whose-coat-is-this.pdf": {
+    "pdf_sha256": "09aab0017dc539f69eca624f0c52f7c98e8b4d071d2af1b7230847392754d98f",
+    "png_sha256": "c7fb9bc9568f15248301a43c8d29a2098ff5eafe4ac1eb628752afa3d4d7a610",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit08-turn-after-the-bakery.pdf": {
+    "pdf_sha256": "4df952f056efee5d63670aea01ae68eba0cc615a5dbce0dbe6ab3833bc345449",
+    "png_sha256": "98daeeaf8d8acfa4450678b993ff306454ca26f102e76b74fb32079b29a86d61",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit09-the-spare-racket.pdf": {
+    "pdf_sha256": "0e7ccb85fc9c7e0fb2eb87488715ce4ed49f4ca584beeb8bbd099ec8362ccbcc",
+    "png_sha256": "be83ffa9ae431b2c07b1902806965db2b8546d7c96c8372810a00ad90cf3376b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit10-rain-on-market-day.pdf": {
+    "pdf_sha256": "fa17937d8894194f92d2ca3076f9c027126d7ce4fab73aacb08bf6be077f8351",
+    "png_sha256": "08579719fc203fe8ef08b3d18a400df234db36a89ece14081f471f9dd3d145b9",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit11-a-cake-for-ten.pdf": {
+    "pdf_sha256": "b1c7e9010ce6a0e7ef4da2e90436023a0968ee3564f660d8f9bb30e5432c8011",
+    "png_sha256": "423cc78329ae96022e1e698cdf0e5d26c9a6754a5721cdd1b69bdfbf7dbbd9b4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a1_unit12-see-you-on-platform-two.pdf": {
+    "pdf_sha256": "e3a82ca3ee2d29d5e933e258cf78413d49532044f56101ef5c81a604afea47e5",
+    "png_sha256": "bf79890fdd5fa28a184a82184dece16dd0b81a5b9870800b6258baff8704ffde",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit01-a-ticket-for-saturday.pdf": {
+    "pdf_sha256": "c0d26292b71caeb297c0c0db8d0fec422c7dc1f8cf8e9003d58b27ea37bba01a",
+    "png_sha256": "672445df087f3419fae21b6b2f94c7480d9c7f5151b08e38c8e0c7fa953cee84",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit02-the-borrowed-flat.pdf": {
+    "pdf_sha256": "dceba7f119d737f08cb86eda7e86193099212bab90ca6ed8fa1c1600eb990464",
+    "png_sha256": "b5b1cf8a0973f0ce7183fb66baf66f89e4c8c7aad6fed360e9e4b7031ce99d22",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit03-the-moving-shift.pdf": {
+    "pdf_sha256": "6928739edc58ef8079dfa3d3791526305b7d912b15c0300d6910f486f516204b",
+    "png_sha256": "b360fcbaf86417fa29be0642c10e9d1f04341a37a5ab36eae7060273246b133f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit04-the-extra-bowl.pdf": {
+    "pdf_sha256": "537d321f5903854cea36d17838f157e0531d81912646d9f56f74a801c57c7b1f",
+    "png_sha256": "2602ab1e16a68c2ebe8dbf4de53be0a46eabd4b7dd9ebb6fd78614a2101a1f53",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit05-the-photo-in-the-drawer.pdf": {
+    "pdf_sha256": "bb53945605faf9aa06c8bcc306bae03f990b4730cf710bd2e5cddb2e45bb1ebc",
+    "png_sha256": "6771d5496f8bb57bc6d32828236c1a928e0668f11d4e346cb0d3b6bdb558cd24",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit06-enough-for-soup.pdf": {
+    "pdf_sha256": "d4991a364b6fa14155191a48c0f00ea5bd2ba3bc23cbf2e6e5600f712b3ae27f",
+    "png_sha256": "15e7e15d25aad42c473d73bcbc9bfb017b9f3fe996d2d2488d6d3e3517e2e6fc",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit07-a-call-across-two-clocks.pdf": {
+    "pdf_sha256": "33b37849582faad750e05f631bde910e5388baf49017c7f80b132a995d358544",
+    "png_sha256": "bd1b993edbdfeb5dde8deb737fd8d606fc8ecee32fc84e48ac6861b469beafd0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit08-a-wet-weekend-away.pdf": {
+    "pdf_sha256": "7f44b077019a0767654ff69f36319820886d3aea9c15bba601f59ea841f251cd",
+    "png_sha256": "717e14398a202b967532d09b43dabea8a213b36236436c819e329d97f85ad68a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit09-another-way-to-ask.pdf": {
+    "pdf_sha256": "e49e07158a2c8c707c30f19b821a1bc436145d32c06a2190774fb652cc215bbc",
+    "png_sha256": "b1edab04bf7310409ad1680da89da743949f3c62ea0df224fe5fd96b7a270bb4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit10-two-days-at-the-bookshop.pdf": {
+    "pdf_sha256": "64b6e65c5f776fba88f3ad84b0c889d4f0305ce73b41248c966e2ffce8d35149",
+    "png_sha256": "3e59e4341531ff99f25badbc1b61f8d6446158a1411f6aeeb8a61e455d24e50d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit11-a-club-with-a-quieter-room.pdf": {
+    "pdf_sha256": "532fae916383284c42ffe491262a544954620e1af5d07e5046b903c8bdf0b15a",
+    "png_sha256": "cbf52b07ec766ddae128303c2a6227612abefd38843f9230fc11d25ec2a23ed7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-a2_unit12-the-shared-supper.pdf": {
+    "pdf_sha256": "4bb44be1734da2d67f7a5a2fe82f486cb927579a801eb1bcebd5f949af1426d0",
+    "png_sha256": "cc34202fab04839451c5c82753a434e88a3daeb4c40e398f24634a462a351cd4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit01-the-empty-plot.pdf": {
+    "pdf_sha256": "a07ba542f2f13c5b29279b3092d1416d05a20346fecd2d55844e4fde0363b6cb",
+    "png_sha256": "88d1d01ed7bffb2e12129afec606463f38e53f5be258ed4255f34ab58cd004bc",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit02-a-fair-rota.pdf": {
+    "pdf_sha256": "b5477bfb2faaad56d963eb24f70831127e6f705f9e85e21722bf0bb09689d65e",
+    "png_sha256": "eec2bebcd14c0e53b9423d3661d69de74b9839789027bc1e90c2c32aeac75fe0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit03-the-misleading-invitation.pdf": {
+    "pdf_sha256": "cbbb29ea582be6a4579bb5f23e23079ab6470c4b529da7f4232a2dde24d1ab97",
+    "png_sha256": "6a63189eefc73cbaba81451d7aed071e55fc676547372375ed1b6df75f43c6e1",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit04-an-inbox-after-the-flood.pdf": {
+    "pdf_sha256": "6f31c6cc1d1bc0fe805b6bfae939019933d2d84f5c9831643f5a86ca7e895c30",
+    "png_sha256": "c26b6f882cbd538328d2af2896e6b5281064832c05556751b948c552a30ad154",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit05-a-ferry-with-no-return.pdf": {
+    "pdf_sha256": "0d7d1031baf68a2f4de297a72c57d346320a332a840ada528ca777b8093bc4b3",
+    "png_sha256": "9511c53003afbf07d765bd8fa5bed6a6e438698be296b10ff706ad22090860bb",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit06-a-minute-on-the-air.pdf": {
+    "pdf_sha256": "d8615c4451afa38c0c31fd650ee0cc8505d6af06c1d1f1af012177d2465d7d30",
+    "png_sha256": "9f9f1198e5f1a40d6c712750e590d812cde891a796bf657aefeded73ffe5cdb0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit07-the-quiet-hour.pdf": {
+    "pdf_sha256": "bbcd6bec620465d839c1a1c6d8f0ad5d90689f55238175aee053b438961f36eb",
+    "png_sha256": "369f37d0b7fcf815ac891e8494fc71e6245b1f1cfd720bc0f709585c887a7ad4",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit08-the-tool-fund.pdf": {
+    "pdf_sha256": "aca2f639ec9b45928cdb480d4cff5e0e984d8bd5a1c27e7883b14bdf3053043f",
+    "png_sha256": "a49438316bc694bb8565fe955dd32c5a799f1eb5d5bb4567c76a8c680fd49425",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit09-routes-back-home.pdf": {
+    "pdf_sha256": "b4f960d344e17ff790cd95e6d83a76bc2d268898d3ce83e800c6c3fd4f22457f",
+    "png_sha256": "ce958971ba73e5ccd7cf60cf916e58083ae7025c184f0c31008e584d57bb3537",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit10-a-name-in-print.pdf": {
+    "pdf_sha256": "9c6ac9cc7b86483068e53d400681455aeaf4cb0c3011764d795989832869a827",
+    "png_sha256": "b4d50f0cf2eb3692f7b842917f7201c26ad5bbe143695a0b6a6be25452561db8",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit11-three-minutes-at-the-meeting.pdf": {
+    "pdf_sha256": "e46e7712007553b0df42c238a9cec381ff19f2f795f87f52c4fea4154af3240a",
+    "png_sha256": "ad153ac08726ac637862edf2ffc705e32d4e5f96c5c6d7a73c17663f66b0c4b8",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b1_unit12-a-trial-worth-keeping.pdf": {
+    "pdf_sha256": "f70cad58ef6a948d518a0e645743557744680c6a22982baffbd54e4c81421872",
+    "png_sha256": "57e470ffaec8156e2521225c3ca7ccebe66f05761d3ec758975a0efe57be2345",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit01-a-headline-outpaces-the-facts.pdf": {
+    "pdf_sha256": "274c06905c240283a76c2b7ac8911560ff2bf3d0fd7e4b3ed2d22c33d1e2c071",
+    "png_sha256": "22cb8cd8ff219e23a4f95cf16360a3d7556a308682fa5fcf64fb219f2dab310f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit02-whose-answers-count.pdf": {
+    "pdf_sha256": "46fb303ad0a4a7e56cd17eea872862a6dac3f4e594cf1c444f088982889cc07d",
+    "png_sha256": "7e3c1a5d1961cf2a000519010c65df786f9165b5a1fea2045f0ee8d968cced6e",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit03-wind-above-the-ridge.pdf": {
+    "pdf_sha256": "9b0795a7c2019a42d9d7ac2cb3544f586a777fd7e99f94f372d3c47ded693a66",
+    "png_sha256": "c284517f0fa95ea7f6f510c15aecb1e8d8e08d62b28154501685f6bf5a49211f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit04-the-second-batch.pdf": {
+    "pdf_sha256": "ac62e566a6a13799b22072e6ec6c2aec3c25b4a96f0388cb6d570020282b5d42",
+    "png_sha256": "ca5a35e8d06dcf5d70c0b7310a6b92b94dc7d0a322e7651f4c9b413ae5afad33",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit05-the-letter-behind-the-quote.pdf": {
+    "pdf_sha256": "eabdc2966a254aff32a42d354b14adc91e0a6d320356e35fa4bbbd09a0c6d321",
+    "png_sha256": "63a84ac55c66e577cd709b320dc20e2cbfd0bd2cee97dc6d9f786739997ac080",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit06-a-camera-at-the-gate.pdf": {
+    "pdf_sha256": "f55ffded4a96a6f47b8451f62d646b2200d812f11c4ec7297b79c549936b9f16",
+    "png_sha256": "108535f871829c0bfb3fb9400fafaaeb9242434b23a60f0fcd9d04a3477fce44",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit07-feedback-that-changes-a-draft.pdf": {
+    "pdf_sha256": "3b0a3940931580aeaf1ae80ee3afd4f6b330144c181870248113312d478afa1f",
+    "png_sha256": "bf6a9fc3f32f81517d734f6dacd7d4ceee317405da7c6ac6408ae9463d2947ed",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit08-the-interview-in-two-voices.pdf": {
+    "pdf_sha256": "16935c60a0208e8ab774d9231c3c9f4d5d1d5c7351f1108ea077f04aba8d29cc",
+    "png_sha256": "bb4546a7cf11c1d7c968af79c9a9a2c976f60413b869d41995098b58cd43350b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit09-from-minutes-to-a-message.pdf": {
+    "pdf_sha256": "4c332ae33bfc07f8bf5bac4df8e33ba07bea1b6b8f31967027482e976bfb4b4f",
+    "png_sha256": "fce6621fda54ae21980a68586ccf72e10266149a9b65907bea701733695e6abd",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit10-two-reviews-of-one-room.pdf": {
+    "pdf_sha256": "336e9a5030b520360bac4891143e0be973ef8413a19d4e2711dc0a81ff18e505",
+    "png_sha256": "853ddb7a47bd1df8f443d4a1ba7837ea8e71c672ff0ac6445fa45fdac34dcdbe",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit11-the-strongest-objection.pdf": {
+    "pdf_sha256": "f40fd4dfba884fea89cd58c1ef63b81576d8c2545c82e6d397cc47c5c8b22ab5",
+    "png_sha256": "29e6f89d23c5d94f0f8a49f074adc92df18c6f9e69ac32c687301d7d9f614519",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-b2_unit12-a-decision-with-a-review-date.pdf": {
+    "pdf_sha256": "354c3c9eacc4c18fcb6aebb5484a518ccb2b01f879068bfb512da092a7d8b5d2",
+    "png_sha256": "d3fe802a07475a5e3c3dde4b28a1078c2e5a118645faf653fc19c25861f0ebaa",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit01-the-grammar-of-an-apology.pdf": {
+    "pdf_sha256": "9a4ec78a7b3f3b03284240ab7d62f73a4a6e80a3e56cbcfab7a688f0498c8936",
+    "png_sha256": "34ce5b5c51bc4bd46c59b1a0cef9eb2a9972e7e547e8051a962e8eec721351a8",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit02-a-photograph-without-a-date.pdf": {
+    "pdf_sha256": "75f786e0b983f1d5a321aa3a86ef0016d80f01dabab3a5da0b71cd64969bb11c",
+    "png_sha256": "3c88b48098e6895ec5789961bd521a439b340fb7a41b9dca55c04c6d0e3d5ac2",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit03-a-city-measured-in-windows.pdf": {
+    "pdf_sha256": "73742ab04f4e7106ba7839cdf96923e61bea31e866f85947ce2b5f169b82becf",
+    "png_sha256": "8f2ab9884a9005352a04aa33af7e8513c7e9b4c7286d3bcb20d14fe351217718",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit04-the-missing-line-break.pdf": {
+    "pdf_sha256": "58b4c31600ae19fdd242c84abb13762bd63796514859501bc31fdce3c685ad8b",
+    "png_sha256": "eb4a2c8807a6165474e737f575b0b64bb60a4ae9baf02189c04285535fc4a1d9",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit05-who-speaks-for-the-harbour.pdf": {
+    "pdf_sha256": "503284c6bfcec2e4f1fe2b5d59918619e87984854ee6e3feaaa144779acdd149",
+    "png_sha256": "35b4341cb56616f66ad5187e726e2249052d14877339098cb9fb4daae70aec78",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit06-two-sources-or-one.pdf": {
+    "pdf_sha256": "6185229d968aa88de12fe10b048dd3fd503889681e55c4d6b99660cea92de63e",
+    "png_sha256": "5fd4a1d377c8664dba5f1b2fb72fba94b38f31bcc59f54abf810805a3bfe105a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit07-an-answer-to-a-different-question.pdf": {
+    "pdf_sha256": "2afb1cae7f6ac156e55f6482be41dea8903266585b010dde93b6b9ed2356a527",
+    "png_sha256": "04e30f4c134cc4c82c35a5c89c29675c204d2bd096f1a3b890660cc4def4376d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit08-what-a-summary-can-afford-to-lose.pdf": {
+    "pdf_sha256": "16e99a4cc6786d8d7b11fd42bde4add7c15d4499b11506a3beea6281240e29da",
+    "png_sha256": "d2ca913266b81839c12abbaaa7bbc19a2f4c34d81034ce7c2c252cc89a8362c6",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit09-the-interpreter-s-dilemma.pdf": {
+    "pdf_sha256": "6ae3e1a153308cf997169dc9ad509b526740ad9f0e5e64199703f4adabfc67ac",
+    "png_sha256": "8875b64753ac04e4f553f2801d7e11143921a2b712379f414bbfd031b76db645",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit10-when-simplification-changes-the-finding.pdf": {
+    "pdf_sha256": "170fd72fda1a28b882593d8043170cc42b8debaec82e5662266c022655ce2454",
+    "png_sha256": "49ac61206ba23e28c457b139095d2e2d30c9b893cf94a1980d9df7b5f5300d97",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit11-the-exception-that-tests-a-rule.pdf": {
+    "pdf_sha256": "632d8837337cc322ed415667c595746f03bd8c5cad0f9237925e3263f7f8dadd",
+    "png_sha256": "082cfd88bdf3d0973de8b3f170a0cf963d0ee6bdf3a6b73b6183feb1f37954a5",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/presentations/kurs-c1_unit12-the-archive-of-tomorrow.pdf": {
+    "pdf_sha256": "13ba0f77c1a50dbe7967a385a848efdb39af02908a5b6811ea1e0852ccfa7c8e",
+    "png_sha256": "91058362b5ab7b0d9b372b4c7b6820f4b65781a3f065459e0d2261933504e31a",
+    "standard": "1000px",
+    "width": 1000
+  },
   "static/materials/presentations/track-e_kl05_unit01-hello-world.pdf": {
     "pdf_sha256": "71f6e0e6388f04771e89013d944f1a5ac2da9780c890dedd4c842e0eb4ef9a1b",
     "png_sha256": "ef34739e059d1c77c93c017db020a13537bee11b69b9955a3c0564cf0be7a1f5",
@@ -144,73 +504,73 @@
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit01-first-day-back.pdf": {
-    "pdf_sha256": "c26678b4b28d902014fa30d19633c76b6f6d10cdc8fea7c696061d2e8e9888a2",
+    "pdf_sha256": "777423c9ec353b7efdd02a73c346903f1b9f121d4ea66d26c33530cc5efa8c75",
     "png_sha256": "be484d8d3c38b47e3e067524ef6f02dc4c63069e5306d6d1bb36bf43783b5c84",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit02-growing-up.pdf": {
-    "pdf_sha256": "85988904dd5ef2e289ef3732c7e64a90b70e1e2cf557c43ab6737d6d11906966",
+    "pdf_sha256": "197b2f3d7f1a1fc9567df24c6f1826ffc8c3d74d327c0f3830921facb5ab8694",
     "png_sha256": "41056c041a808f0b059e2ba86a382d467ddfb17cd82c86b4a2bf6c159bd3cf8e",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit03-media-in-our-lives.pdf": {
-    "pdf_sha256": "807eab1180830ff88bf67492a78eaa0c3cba5edb418b77304b92e0cf5a4ba219",
+    "pdf_sha256": "299f1ac0c9fe1956e49c3a57ac951e6e92a1ebd87d3757e1ebe8a4b7e37f9344",
     "png_sha256": "96536bbcc66e3972524f2d4054a8361f2e37258faec39d679e89502145c0c175",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit04-a-trip-to-scotland.pdf": {
-    "pdf_sha256": "1ad72ec005b679a96cb1a25f94a8eeb9ebc59e6c84a81469f4d2a5224463ef49",
+    "pdf_sha256": "b11f83fadd5c1bcc05940c780ae56ec3625ca737445716581f9db9e457b35603",
     "png_sha256": "9782197959dc68c2117f2d1d73bc41b412556a9bc480de61fe4107fc23ef67ce",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit05-the-united-states-today.pdf": {
-    "pdf_sha256": "bdc33ac4badedfc7cdff9435be3f2f7c7d8b46bf074f6a2d993264fd79693b7d",
+    "pdf_sha256": "4f775d8cf819b3c3d5991604a8ac8f803b37f381b20384c84b4c34564c75faca",
     "png_sha256": "67e700da0e8fc7bc08268787592839956bbb19c5dc672ea3b5cdc3de6c9f058c",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit06-food-cultures.pdf": {
-    "pdf_sha256": "56c9132ded03e6f89af77733983fa2e404df36770040478c65ec6408f85fe9b2",
+    "pdf_sha256": "c5fb010ac89de5505560454c0fcac0b45a2b473dc0335813a8564c7637d67772",
     "png_sha256": "9937719832dbd9e7b2987d79408e9bb3794936a3252a5681be32d507b014a70b",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit07-being-a-friend.pdf": {
-    "pdf_sha256": "2c597384986a6c6be55d9f1e741b664fb3db29783b5d7cdc9ccd201717d28810",
+    "pdf_sha256": "e37b654d9ba4da3200926a10a65584927bafd22410bed9be395a8142a1887e7d",
     "png_sha256": "829cb7238174be5b1ba7004b0129a1451ba708f134b90d0564e5ba16b39ca987",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit08-first-mediation.pdf": {
-    "pdf_sha256": "edc80adaabf6399af7f548c234e0b315ef97bffff99db0fbff2cbe45b10b1496",
+    "pdf_sha256": "8ae2c67c85aaaea660b3952f1b51e4c1eb790f9af907c68f2cfdfe578837a713",
     "png_sha256": "ead80a69b3225c1d7406f70e5deb1f68faccff253c68e6c463442a16fe9b75a4",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit09-school-rules-and-rights.pdf": {
-    "pdf_sha256": "b4bf5f8ebe2b1df0b0e12ddf5ec6e1a6e8cd190b0ca668837e9578a9c78a604b",
+    "pdf_sha256": "a970ac886b51c812574182c7afa0562eef5ad1c24419f49ce52d16fa38e23175",
     "png_sha256": "e0244d2c66e07dd1f18b0d806e2ce2e7ce387c4582228d2b537b3ea548f8b4c4",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit10-a-short-story.pdf": {
-    "pdf_sha256": "c5ac998e0e2d0fb74d34abdf462e468e47b64cd1569c6e281ff8c9b5e84eac44",
+    "pdf_sha256": "43c1a6e5b3e4809cc51d4d96814edcf72b1d3b63e2ec93a26e1e3056f5167352",
     "png_sha256": "32a6e09bb874e8fbadbc8541f8f268ec5092e7fa44d87bb02c60f115656f52fe",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit11-plans-for-the-summer.pdf": {
-    "pdf_sha256": "acb9b519f4fb69c372b059438e6855348b47b69efdb0e89bf32c96fd905d30cc",
+    "pdf_sha256": "bd0dc09acbbafc23e9720c62ed070f0884b0f32d5273b477ebff1d7d89aa3d06",
     "png_sha256": "61cf6dc3f61d770b47527dad4d334f13f7cea3d1b34b9e4736681bfe73cdaba6",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl07_unit12-year-review-and-podcast.pdf": {
-    "pdf_sha256": "7b04430510e89bd1f89c6c7ba7cb73b886fcdde0318f62dba625e4c9f302a740",
+    "pdf_sha256": "657ddf46939bae82f054ee15522d3fe722ee9178d5fd7a31123f5645ebee50c7",
     "png_sha256": "4ed65bca3c4de79b9e830dd30ae223e3896cc3621b3df987e7eec401723a6449",
     "standard": "1000px",
     "width": 1000
@@ -1079,6 +1439,726 @@
     "standard": "1000px",
     "width": 1000
   },
+  "static/materials/worksheets/kurs-a1_unit01-the-green-badge-teacher.pdf": {
+    "pdf_sha256": "d9d09d4019e5c5aeebba932bb1fcfae5ee7c62c3e46dd01f8114a63468b36684",
+    "png_sha256": "64fb3d2a49a91fbbc32212ddced66ecb0d84b63b8febfc639355e652558b434c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit01-the-green-badge.pdf": {
+    "pdf_sha256": "3b968a68c211be43b34d5d13f0ab6ec43cd6a36db0972390a69cf270b990d617",
+    "png_sha256": "76a16c785432293ba8581a6344fc3937d5e9222045658ff3375a6e82c3d06b40",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit02-four-on-the-stairs-teacher.pdf": {
+    "pdf_sha256": "d0cd135479f98597b40d7a4fc038b3ec3dcd292b36ade1cfb5342d274ed06d4d",
+    "png_sha256": "4adcfc4000cb39e9877d093657f29d4f81be74a6dc6f592bbf3e054fe1f96193",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit02-four-on-the-stairs.pdf": {
+    "pdf_sha256": "ff4ca29772107d0f8a7b4317e7a119b70984fe6d2dac4ec01bb1dddd9a2585f4",
+    "png_sha256": "ca6783ba82b3f66554c2ed8634127c58f7b54418ab85d4bf3d673f07b5a350ca",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit03-a-room-for-jo-teacher.pdf": {
+    "pdf_sha256": "0a5c27ffd505834260f8ebbf2120b7e02882b3fb0dd998804db986abbe8bdbbc",
+    "png_sha256": "28656b53a765705e48bebed31c05d8157ac00beddc64dbeabe8bc7fadbed04aa",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit03-a-room-for-jo.pdf": {
+    "pdf_sha256": "b3a889ea54e245a59f1bbd9849ae94dce38bdb57c0af26cccf97e837d4d68417",
+    "png_sha256": "2642de18689935a3d01afbc5318eb772fb6e96ad2b79247c81ddc5f1e7cf1c4d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit04-before-the-first-bus-teacher.pdf": {
+    "pdf_sha256": "f4ba602049dfb4c5a1e5166b2bc2ee6cc30d3e791b8d22916a0ba8a764f1dd62",
+    "png_sha256": "846cb708bcd9ed4585cc092e213e4ead6a05940be216744660ed49c00d9ac994",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit04-before-the-first-bus.pdf": {
+    "pdf_sha256": "3fa944473fca5d90a431a4b0d2c99daf77a157bf76f27e3b15d6c2a4206ef76c",
+    "png_sha256": "10141a1e4d442245ff685c849fd224076eec9d9c02fed3dc5dd383446ae9725b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit05-two-trays-for-lunch-teacher.pdf": {
+    "pdf_sha256": "b3a40a30600e5e4d5651175043f254c54ae33d34db1661d7c07bb6a2912cb537",
+    "png_sha256": "537cefa3a7c4cc1049e2c5902e56aed9ef2a3c17349e4184cbdbdbe1b8d76a83",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit05-two-trays-for-lunch.pdf": {
+    "pdf_sha256": "795f8289add1221239f3945ae31f82e8fb3f78d7d78541c3940ecf2081b61b46",
+    "png_sha256": "eaa5046387292b54f59add73e12d996317fbcdaee24b1054dfc45bd93766313e",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit06-the-last-three-pounds-teacher.pdf": {
+    "pdf_sha256": "e7d0f175e5aae4df4b146907c5a9d5142a41f6e13b2f334190cfc5d0672573bb",
+    "png_sha256": "b584910121ab67ae8a05df99ec23f1dc6e977a1a66b931757c1ef99185f07879",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit06-the-last-three-pounds.pdf": {
+    "pdf_sha256": "1a2041dabb2d86d308bf0621235d3c81b04ed1e0e4ee2ce4a7607ea0003d2813",
+    "png_sha256": "7dde11c9d80690887f53e0eea52387726195f13c35e0981732974b31b832640e",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit07-whose-coat-is-this-teacher.pdf": {
+    "pdf_sha256": "a34618aa914521809beb350527968bd6ea7ee0445e16fbadfec189be291838dc",
+    "png_sha256": "c667239c35098acfe7546f7efae1676f736dab5ab7b91a330ad69a7a796290fd",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit07-whose-coat-is-this.pdf": {
+    "pdf_sha256": "aac3f4be3d14e37d0bf46fc9fc353ab02f90a0af1481f0816488e746bba62d1b",
+    "png_sha256": "123449129d39b34dddd65a153f2a9a45801a38b89fc86e1917882babe5ac55c7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit08-turn-after-the-bakery-teacher.pdf": {
+    "pdf_sha256": "442bbe81a23dd8f9469ef5a15b9696662cf6142dc78245cfb4620b942509873f",
+    "png_sha256": "ab17115f07998d9ae8e3be641f3ffe6d32f175fe03b28627fcaf41b7922e991c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit08-turn-after-the-bakery.pdf": {
+    "pdf_sha256": "06f92acd122950dfe66fff5a09c315b3923dec04b8e9b84d1c55d11ab9129b51",
+    "png_sha256": "c5c955572acea9157803b0947474404a02228968cd1affb9cda2d14c11607c0c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit09-the-spare-racket-teacher.pdf": {
+    "pdf_sha256": "8e84aac80aed9017eaed5690bd8d3144cbf8de9a0f7c460b0d2bc617a3e2ad10",
+    "png_sha256": "4dd2f447cb9c764c438bb8d9d96cb4f8ff6fd9a74cc5d96a9e81851293497ac8",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit09-the-spare-racket.pdf": {
+    "pdf_sha256": "5ce7e4974a266fbf7028be1f3c90f712a1bea7381c4024baeb53cb8540e3a1b7",
+    "png_sha256": "a33ed8f5c8c9da1358a38857d7cd53f5f63e05c4dca8d995995b464c331438ee",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit10-rain-on-market-day-teacher.pdf": {
+    "pdf_sha256": "527fe477ec3b049e334a0e23e122a280bfb5df8e71befed70ac43cd0580710b6",
+    "png_sha256": "dc55488a2dba4334ed55b8b11619185309bf1db6f93726e218a6523f156a8156",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit10-rain-on-market-day.pdf": {
+    "pdf_sha256": "24de6014885d27dac4a80ea342e15620af792634b9d3fbff2aa83ca1e7af445c",
+    "png_sha256": "f188916c9a35b96606d0f794279f0e5ae54d0d2caae2e30675b76158ea732423",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit11-a-cake-for-ten-teacher.pdf": {
+    "pdf_sha256": "2b7ab84bf7a0af01cb1f2f57ce76fef1264367b95ada67bb58aa9fdac9d0cba5",
+    "png_sha256": "d9ba65cd19694518dbcbda5e80ee8dcb8bd9accd586a5468f48ea737fb68d0ae",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit11-a-cake-for-ten.pdf": {
+    "pdf_sha256": "3c3253c81557b4197f2a0278af65d1b55f129a3d87bc6e9c7fbaca9b6b681206",
+    "png_sha256": "97580c25db28927ab376ca71c9cb139fd22f8ca923db2c2ca20fc3598449068f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit12-see-you-on-platform-two-teacher.pdf": {
+    "pdf_sha256": "6a1172e0363901ec9ef528b18a610c24da6892564770b5d8d7c41c136ba8aef2",
+    "png_sha256": "277240552ecff173f648f3e0a2f7475b7eed8c44fbcc5f264c31975dbe70ef30",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a1_unit12-see-you-on-platform-two.pdf": {
+    "pdf_sha256": "848356c0ca98bc7b9b06b9872acc3b504ec9ffdb7ddbcf8a1b1bc7a1cfb42a53",
+    "png_sha256": "020bc512229922a40d3458013f763369ecd21f578994e3235c1afb6b0dbd6a62",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit01-a-ticket-for-saturday-teacher.pdf": {
+    "pdf_sha256": "f626d982a35a3d48bc7288da628f7358c46293e92d734ca6a699cd38f7ca0e9c",
+    "png_sha256": "aa9d135423759f2bf91715ea17a5a8e35e33cfea41c1dc58b7f12228caea5bfe",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit01-a-ticket-for-saturday.pdf": {
+    "pdf_sha256": "821ee508cbecead549245b69c887ae8bd235cb10828953d60f9934271104abdf",
+    "png_sha256": "b25b40f9970766e359b1b8cfee7c067552caa6e9ee4db6b715d8666049cf7b1a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit02-the-borrowed-flat-teacher.pdf": {
+    "pdf_sha256": "ea4dfb3828735c3098b4e1c0c006bbd074c98b37de2f19f782fe05db94fef4ec",
+    "png_sha256": "8aec985d1f198afbccc8b28b4e775673d8a321b793d98d2d387c3f7640b01eaf",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit02-the-borrowed-flat.pdf": {
+    "pdf_sha256": "7057f13d5fd63c5afe78b7da9de29fa84bf13750db615f80a07ecf7f7e6b5a47",
+    "png_sha256": "aaa6cfb025fc8a27a15f7a09bc3f5cc0a8920cc56b689a96f9802f36cda67b76",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit03-the-moving-shift-teacher.pdf": {
+    "pdf_sha256": "5bf9c77d3e94e5b1d6d2d76bc6ff04748b0fc0275041553320738358ae4cd47c",
+    "png_sha256": "5bc6a151cd6de763880d8cd1e32e1e80e267151b0040849fcb2a1d95296b1889",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit03-the-moving-shift.pdf": {
+    "pdf_sha256": "cdd32fa59294720b17482f4112149d729a2b2d12efbb4eacb8b22ddeed204043",
+    "png_sha256": "8725340747cbe29e42c86f50d471f7f0ca7688ae3fc6441f7197b71388efad78",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit04-the-extra-bowl-teacher.pdf": {
+    "pdf_sha256": "b26cac497955066e6474b6eed65646e2dbc56c3eab837053632bf3cf6b117920",
+    "png_sha256": "c0a5eb814774bd044a8e3e1addb19f454f5a034516ca6d2d167f214afaa04373",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit04-the-extra-bowl.pdf": {
+    "pdf_sha256": "480442a433b49286fc93b25c59a4fa5322141399acb1a41f23e47efc7a70c376",
+    "png_sha256": "dd68ec7960e2824627a81f87a84e3b5c74ad0f93f6f087f35bb5b297fe0a0d08",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit05-the-photo-in-the-drawer-teacher.pdf": {
+    "pdf_sha256": "65fa20380abb2677fc24e9052d728ea6cda6e7c63bf6a790396beaec068d2a05",
+    "png_sha256": "b3b1c8277af47b6b570aafa54eec4bac656d27b2f0c80376cf245e330401d385",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit05-the-photo-in-the-drawer.pdf": {
+    "pdf_sha256": "8c76058d6a7f8d0ea0eef6d557c7d8ba2eeccdfc29a5ea832665da03cecd7245",
+    "png_sha256": "f89030e6f570ae51c52f060025f5b574b88c0cb0339a2a684213a2d0b2bebb98",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit06-enough-for-soup-teacher.pdf": {
+    "pdf_sha256": "2c6f893a3522253c424c8a02dcff18c8309562123207691133029e41b5e5dcab",
+    "png_sha256": "b9ec84f01997ae17d8365a7f497edd1263fc7cbf55677f2e26d94230cf7c182f",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit06-enough-for-soup.pdf": {
+    "pdf_sha256": "68064cfddc750775667455dddcc4c39cc5fd41a865b87dc9ee04798d8368bc70",
+    "png_sha256": "313f66c75df21d5689c200175211b45b6a5426a8cd8e595fdc3011fd425c44f5",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit07-a-call-across-two-clocks-teacher.pdf": {
+    "pdf_sha256": "7f001cc515f5ae13193308770f30c231c33cdc02393f90e9c338223c1885f9b5",
+    "png_sha256": "e1ea824b0db2b8cc246575bf217c0fe77cafa533cf25d9526e8462365ee978c6",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit07-a-call-across-two-clocks.pdf": {
+    "pdf_sha256": "adbf839261311d3c74bd943e0cc0490d77c1da053d7508c3dfe75b8084addaf5",
+    "png_sha256": "2e2e440c7835357fbec6d21fc1d7fd435fbb99e4980e0a33776692a14710ef4a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit08-a-wet-weekend-away-teacher.pdf": {
+    "pdf_sha256": "eb192c8066890ebd44c53110909234b685868e118ddef781c73aea1035c2cca2",
+    "png_sha256": "ab157f65d85e5c4304f5e9085b6375c61d246b6876155218030f650661bc9b4d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit08-a-wet-weekend-away.pdf": {
+    "pdf_sha256": "27e2f01092499671b25388f798c8ac30357e60c8011ed7ab241d58a27404b314",
+    "png_sha256": "657b14444953b12b567bc33b9a9f818ba65bf8a429b4ced0f24970eccdf2d64a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit09-another-way-to-ask-teacher.pdf": {
+    "pdf_sha256": "2565a3e8aa557d63db1d9ac89fa602f5305f289f080a46d141da2739fecec86b",
+    "png_sha256": "e97ba05c7b37ac3cd318ebc8be363350b27ede0064cb1d0a92e988b5e84e74e7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit09-another-way-to-ask.pdf": {
+    "pdf_sha256": "e4915d09d133ebcdd57bec92a0f4402705218203d590a05e48c4a8b1bb985015",
+    "png_sha256": "61e9bf9e495f061ab2403e22b198581d1289910c174ac3f5d317649ef118f08a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit10-two-days-at-the-bookshop-teacher.pdf": {
+    "pdf_sha256": "5fb0f6613e3a163f1b9f0b66e871330c26ad59e00735e40e96182f697139e20f",
+    "png_sha256": "b55ea2fe32b2a42779cccf2779baf08f0799c889b3a05bfa29e413564a95a2d2",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit10-two-days-at-the-bookshop.pdf": {
+    "pdf_sha256": "8042cba148942ab353aac76314b5aa74b2288046964bb029e855d9398a4fa1b0",
+    "png_sha256": "717a77d9850d77444b9666b8ce8c96c612ab31986319e73e7222f673298cf163",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit11-a-club-with-a-quieter-room-teacher.pdf": {
+    "pdf_sha256": "a5f6d2aa9b5f2b63b757dc38fc2381088df539456721f7cdf6af00c07338c75e",
+    "png_sha256": "6efb63a16e5ed8e4f6f3ce96e2449ae35e5994f95e0d78acad86a3a53c395817",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit11-a-club-with-a-quieter-room.pdf": {
+    "pdf_sha256": "b14c13e066b11e40ff2324ddc8f79c703f4ba702be4e734e95c662f2e9894e66",
+    "png_sha256": "e82523210c3d329a468e34f8a3cfe997d95ade24ebc9c0ccbe2804e081256a79",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit12-the-shared-supper-teacher.pdf": {
+    "pdf_sha256": "f974b0f21c8f9a4aabfff92ee7862d622f6981764618328829bff993f5fb3238",
+    "png_sha256": "1b179a0ddf38a740c06be92918a81208fc448577a132e97dd35719cd1d2f1e25",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-a2_unit12-the-shared-supper.pdf": {
+    "pdf_sha256": "5ed809497dc9d4077d8dd0d75a5ffb1aaceb54e732bdcd6c466f77125d8983e9",
+    "png_sha256": "ef263ea9da596d9843eb3bc6bc4d80712bb0d629cfd6c63aeb7f08e3e6679467",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit01-the-empty-plot-teacher.pdf": {
+    "pdf_sha256": "bef582299e65c56c7270821afb682059b66aac27bb8a190f78f194dd3b5a7a71",
+    "png_sha256": "c7c17ee158012c989af672e9090de25f45cf0154d61c72193b1185810c31384b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit01-the-empty-plot.pdf": {
+    "pdf_sha256": "5b940da348a61609ac00dfc82f253e498303ddae9ab87fe3d4d3effbdcf125fa",
+    "png_sha256": "4c73dd6dda05fda283dea8517db74305b206bb14d87ff74a29abbc465a81d333",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit02-a-fair-rota-teacher.pdf": {
+    "pdf_sha256": "d91b0eb945453863d82ae8570321eba8967815c2fff478ae96c25e44473ff703",
+    "png_sha256": "7365b61679eb962b219e3afc7a0cbffa5f548e924a741164a8d9c46974c49799",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit02-a-fair-rota.pdf": {
+    "pdf_sha256": "210c59a75c6c7301d9039e5d5d9ee4fb3e332a7c9d8aa9ef4a6ee46f4c0e773f",
+    "png_sha256": "ea4adf27a62b15580a191cd5e42343f670a0dfc7c0cf95a7c9ce2e7fc2474a12",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit03-the-misleading-invitation-teacher.pdf": {
+    "pdf_sha256": "34e5fe78335dcb8f84def4b129a06e5e5f1588a08fdf70ccf60bf5fea6e44158",
+    "png_sha256": "8c1ecd0c207d6b66e33ea3e39fdc9cebe3d91289162da619cd868fe8af83632c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit03-the-misleading-invitation.pdf": {
+    "pdf_sha256": "eb8e1b45ecbefa34a30f2667765097446973f666abde90bcbc03a91271a95f45",
+    "png_sha256": "49c77d1b192e94da2fcabb09d87b845f13ed9faba6f334ba17147e0e08943a5b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit04-an-inbox-after-the-flood-teacher.pdf": {
+    "pdf_sha256": "674fcae78ed505728dff3848a4b1a443c2f08604cf7a21a9038d8a9bd9685369",
+    "png_sha256": "d95ee019057014fff5b6ddf922cb808236edef63ba0a788c97c4b400be52d599",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit04-an-inbox-after-the-flood.pdf": {
+    "pdf_sha256": "3cf221ad7eac4cadd77a5321129bd0133ee1cce1a025dccdc4d081b87b388aa2",
+    "png_sha256": "f75b8a9f4989b3ec3c819d5cb976eb6ade1db1f0128e4f39c5bcb2bc0833f8ac",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit05-a-ferry-with-no-return-teacher.pdf": {
+    "pdf_sha256": "63c9820f2d13c7b586181e64bf3d6599a5c30bd63ba45763f8e490aff266fa29",
+    "png_sha256": "891e7c871eec580ab2cc54185055d4975f082fcaaa7705d26b3e89614693c219",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit05-a-ferry-with-no-return.pdf": {
+    "pdf_sha256": "d6585afa6682e3c6271ba674de2aeead5bf23e79acae63d83d4651c431a56542",
+    "png_sha256": "b7612d772a4b68631d50dde37e48ea6562b415b5562a31059ef15bfd8e800072",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit06-a-minute-on-the-air-teacher.pdf": {
+    "pdf_sha256": "ba959f9bcc0d2b1364133c0dbc6a5fdeb27c47ed0a3c45a31c30e742149a13f4",
+    "png_sha256": "d4f89b343ac106e0f2d9bece7f8b22958ff3f12cfe5d6e68feae530b74db782e",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit06-a-minute-on-the-air.pdf": {
+    "pdf_sha256": "0022cc5661bf52aecab10f9c1fd5cc3eaff2debf60b260c630cfe75a28ae6e85",
+    "png_sha256": "eefe9232b59a08547dd4e47bff0d0b0ac18f155c74ca8e4233a10da83406e2ff",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit07-the-quiet-hour-teacher.pdf": {
+    "pdf_sha256": "f816570319a299eea779e85bf7cd4c1f7b389066108acd8bd67874e6b141efad",
+    "png_sha256": "8562882789a6baa41ed8564d886aa0d81955705101a283a5944788505865acf5",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit07-the-quiet-hour.pdf": {
+    "pdf_sha256": "c365b3ed16c8e9e3f39138e94bbd5e0ef1db0b1dbd2ca2c7eb6777553d585805",
+    "png_sha256": "664ba0cd4afe0962f57858e0dba76c62f1d8241cf1506e9ff76c4b0723e9f963",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit08-the-tool-fund-teacher.pdf": {
+    "pdf_sha256": "063c9a65b754b743b62887f8a11d800142dbee7f097f6955706bea469505749a",
+    "png_sha256": "b1de69c81211a1942917d3d3f32d797118eeaf4ae46c2678984cc53546ee206b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit08-the-tool-fund.pdf": {
+    "pdf_sha256": "f4e7ce2e468bdc35a48cc85622301175d1d3fa329d5a947250e1bad9d40011bc",
+    "png_sha256": "70b86f5ecbf1e513c6c7e177bc7e501d69b521a61bd57462af75576f3ad7a137",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit09-routes-back-home-teacher.pdf": {
+    "pdf_sha256": "895677173e4a1719ff8ed659fa10939e105cd606f36ed8af685735010e66f9d0",
+    "png_sha256": "01e5814d69dc58707637fcb25b3a18dc1fe5d5cb8652b3038a14a64a237b9bb1",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit09-routes-back-home.pdf": {
+    "pdf_sha256": "131752be9cc313a9d6c7921e5edd4e7e5c9abfa5bfde02390b6c6fe414194333",
+    "png_sha256": "da1f472030c39c8f6d2cf54b77f90fe6d5f7adbfbf2809fdb917bd12f5270df0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit10-a-name-in-print-teacher.pdf": {
+    "pdf_sha256": "ff5de77e78b0250a14b600782de274a074debded8994991dfb0a2c8237dcd8be",
+    "png_sha256": "b99f72633ae65fa436dafbb83e4834d265cace1e794be80aec7ab6694f2f44c7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit10-a-name-in-print.pdf": {
+    "pdf_sha256": "3240922c08f665692b5c5a5a6ba78444eba731dfc783916d3f32c4844ae12507",
+    "png_sha256": "49b9fa2bbeb3a855ed983cdd0f56e4895a32a5744c82b079d91a349f60dc8947",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit11-three-minutes-at-the-meeting-teacher.pdf": {
+    "pdf_sha256": "43d68cc61c08f5a86ad3f1880b20e520cfd80cac93cbbe5ee51e3a682e5b78ea",
+    "png_sha256": "45b582d2a1b614ecf5b8a1d4b619c524dadd34977805b25b9abfb67dcd0d688b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit11-three-minutes-at-the-meeting.pdf": {
+    "pdf_sha256": "b4cf9df29f6b2c9bb0e0bbc73e0b40a543839cc565768e7eb1943c78e9757cb9",
+    "png_sha256": "be1da835dbcd4145a1e61d70273c0a127893023700fba4360d29380a2296d0c0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit12-a-trial-worth-keeping-teacher.pdf": {
+    "pdf_sha256": "9ab14b6f699244acd76a98ded4d604271b47e1749fe9eeaf22496422fb7520ff",
+    "png_sha256": "111eaebc5c94c303bc95e1585103fed049903dbc8bc539ea95ae7b081b2d119b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b1_unit12-a-trial-worth-keeping.pdf": {
+    "pdf_sha256": "94c59f5d89e9277638cdeeb7b1ca8c4575432f32b4e3c623aad282d2cd4f7c17",
+    "png_sha256": "de8a0b6c513a128b1e161e608da9a290a3b3ed61588e9f85aa06c5d4437f4f75",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit01-a-headline-outpaces-the-facts-teacher.pdf": {
+    "pdf_sha256": "f8a2eea1a0b4429e2aebb6ddedf969eaa709b6bd8560e7703b6cfc94fb871afb",
+    "png_sha256": "4eb577bdb33abc846020ffa3066b745bef1ff2b395a540a4aa948fb45d54b977",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit01-a-headline-outpaces-the-facts.pdf": {
+    "pdf_sha256": "8184692b172ad2418bf44bb09427d9ef6ee73de52f8117aee74d3244397370ae",
+    "png_sha256": "99ca433230b6e3747ad4936e9707c4957c34a223e406a0dfa6de074327a62720",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit02-whose-answers-count-teacher.pdf": {
+    "pdf_sha256": "d218c92e5b6ea512c3775e7df7cdf2a01c966b25d13da6e840982932c15484ae",
+    "png_sha256": "6395529c41350e6fe2c85710cd501638b6eb4b2d6a6b7bc0b8d2993c227e2933",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit02-whose-answers-count.pdf": {
+    "pdf_sha256": "4a5cc4fc8b128d07e678d6dd6806ac104f5e3defd4045eb96f32c2791ba9a774",
+    "png_sha256": "375471a68dfc9f15a1b18b474754fa69624d4fa80e40ec5c1a5c8ad039498c56",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit03-wind-above-the-ridge-teacher.pdf": {
+    "pdf_sha256": "4f7d84203b24e1ed1a8763c936fc0c2dd9584f3a3446db51fcabfe3b8ac9bb5e",
+    "png_sha256": "b801138b8388911f843334b282933f86bf26791fda2716f85828693e74d26b17",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit03-wind-above-the-ridge.pdf": {
+    "pdf_sha256": "b05329ea9009fa14d5fa32fc7ac7d41cb0833fe2e42a6c4c5e0a33d3b05cf178",
+    "png_sha256": "329c93cc0e57f45c7f83922ae1c7235c929a41bcb3e6db1852817d57ead84a11",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit04-the-second-batch-teacher.pdf": {
+    "pdf_sha256": "6ca3f4c35a39b1aa21f500de6dc522f2332b2f0e150e904eb243e468dd0cb8f4",
+    "png_sha256": "ada847a2d88ff1c8752d95d8953e27330a99a473238bb00c599f487419f232e5",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit04-the-second-batch.pdf": {
+    "pdf_sha256": "e14e981e3855397d2e2f28cbcde93c0d318ab2569f56eb8057be87d34490233b",
+    "png_sha256": "bc330d1fd0fe333c23efb297f084a4fa23655849cee97ee1997c715ee1ac47a1",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit05-the-letter-behind-the-quote-teacher.pdf": {
+    "pdf_sha256": "3cd145d9152ee6ad5dae8bc36f2607c1fea9ef537ebdc9101d8ff181d35eb3e2",
+    "png_sha256": "d8cec1575e8089f9976ccf931016092aabb29f33aa05d293c8643e4c8e224419",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit05-the-letter-behind-the-quote.pdf": {
+    "pdf_sha256": "3ba3d7c1bca831f927d5a7c28897956bd4e2906a8a2a560eed8dd5808aa6cbc3",
+    "png_sha256": "ef2975144a37539ebc42f13f1aedf7b49c63977d3f7e6e1e6798f183dedbe7e7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit06-a-camera-at-the-gate-teacher.pdf": {
+    "pdf_sha256": "13e48466510f673077a7853d88cc5b26dbc78bcc8bdd408c9ab35faa1820c8cb",
+    "png_sha256": "9142ceafbe827043cc0c4669388b794091f3d4de00931d3983ee5d505207b090",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit06-a-camera-at-the-gate.pdf": {
+    "pdf_sha256": "f1a757fe35fe54a2e4316e013ddfa1aca72e5b5b3c22e7f9479e3e66a19f6099",
+    "png_sha256": "2faba5f3e4acad5b9b9b2887921cccf1298bfef118026fd1d5b68fb806a3398a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit07-feedback-that-changes-a-draft-teacher.pdf": {
+    "pdf_sha256": "22524635c60c00f0ced7a9fe249a7e33cb16bf52b8721b3ed1042c5e68f24b8c",
+    "png_sha256": "a44e62ac8d1d0e2ef43880b74c83502540a9db3f7735756d63a2bcd9c2815bb2",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit07-feedback-that-changes-a-draft.pdf": {
+    "pdf_sha256": "a1212d09558b5cea22132dc643710e3963018c765e1402aea7197e7a192eab0c",
+    "png_sha256": "c227c9de28d17bf2e631891912289bf48437ff185d977daab8be30ef0cea97a9",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit08-the-interview-in-two-voices-teacher.pdf": {
+    "pdf_sha256": "1e2cf16d1ba35f2c88eb71b23bc406f32aa5c7045ce28f82054d54b3a867351c",
+    "png_sha256": "2a1d8d5c74c46e2c185932fb1e1b198aad02c62fddef2ae87f12d6fc056e9e8b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit08-the-interview-in-two-voices.pdf": {
+    "pdf_sha256": "2c68a5cd42c31085bb56de13ec309d04feda7cdd5b81a1578241e9a613ddf64f",
+    "png_sha256": "7050f9be10cd802312e9a91f7a44dcd9280e2a79a864938ee24f5746f7d43848",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit09-from-minutes-to-a-message-teacher.pdf": {
+    "pdf_sha256": "8a085c4a8ca2dd0c2471d2df89231b7d045fd0abd792fb762d7f21d7cf86ee78",
+    "png_sha256": "83684594f196c98c91c48bb69a2c59f4ed4b92e820fe06e2b4f4b732df960a26",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit09-from-minutes-to-a-message.pdf": {
+    "pdf_sha256": "d9f75136444753921f2974dcefb4bc95a721eb4e4d4c5e33fffcf41473f71613",
+    "png_sha256": "341e98fa8496d1ac6f1b7f4ba145c067ef98710417bac361ae6a81ce3a2190b7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit10-two-reviews-of-one-room-teacher.pdf": {
+    "pdf_sha256": "9e4da457df74a18fecae0ff12b78ac0326ef181fbaad417888f39ee9406a4ac8",
+    "png_sha256": "f6d22f29f69180f166d76afc79d8d663d94def50c4a76a411559c9331df79511",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit10-two-reviews-of-one-room.pdf": {
+    "pdf_sha256": "3566c2648712577cba098a40afe97ef33413d81e18f22e9a919f69cc63fa7b21",
+    "png_sha256": "0c472eb32d0d8109ccb3b9f10f79771e9efb9d2d9bde84edaa4c3fb0922eaf08",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit11-the-strongest-objection-teacher.pdf": {
+    "pdf_sha256": "baf5e73305ca7d704a42ba0d841aad293bfeef8fc8bad2dfea0f1f2d679697f8",
+    "png_sha256": "1b877b56291fabf751fcb21e86a60956a22971be6f2c3c0dbc57b246202698f6",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit11-the-strongest-objection.pdf": {
+    "pdf_sha256": "93c2123c9294602e185eac0e0c51012443c965ff7bd7956b0782534362e2cb51",
+    "png_sha256": "0ba3f2f3f69ad7bbe5f776d0e9da7b6a70be8822ec26935a1d025c5978013c78",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit12-a-decision-with-a-review-date-teacher.pdf": {
+    "pdf_sha256": "6b50af07264a75eabdeb29ef19839d9d03ecd0be4e1e623cad516fb0df803511",
+    "png_sha256": "47a4439a990da6d34ca118d317bca69ed7bbeffa183e729886d2346ec69d555b",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-b2_unit12-a-decision-with-a-review-date.pdf": {
+    "pdf_sha256": "b4897566d888d15a46b0f11ec9bbd192cf416de5dbec589342763e1dc5a499e2",
+    "png_sha256": "541e3247f12e0ab7c8f0c59c925e0a3ffc1f749ceecf55850006b3bb77d3e458",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit01-the-grammar-of-an-apology-teacher.pdf": {
+    "pdf_sha256": "7720af0ea295dd243c645896349e074f851a52de332acb659350bc4bd24688a7",
+    "png_sha256": "1869652f19ebd956ce59856ff68aef8cbd707357ab8bf60f6ad01b59ad96b8d0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit01-the-grammar-of-an-apology.pdf": {
+    "pdf_sha256": "dc1974628a3b2ec1461ac4a837f03b2116538c47172502776de38c25a1f8ed0b",
+    "png_sha256": "abe63076e6c0b855fdd216419441024da176817e288a599a112ee79744418d1c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit02-a-photograph-without-a-date-teacher.pdf": {
+    "pdf_sha256": "a77948e8863226c526ba490fe6291522aee0011ce7066801f956f086e539107d",
+    "png_sha256": "bd409bcc5834708bbe9743be445e68e17750f380e4d22f113fa1f7dc9533180c",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit02-a-photograph-without-a-date.pdf": {
+    "pdf_sha256": "56eb611df9e33c6e2e2e5cdd917402822ac5b407d8e96dacd46621e5592d4fee",
+    "png_sha256": "d2199fad6d783ff101a82111ddc4c88477ceb42ce968fc940937fd4fcc6dfbe1",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit03-a-city-measured-in-windows-teacher.pdf": {
+    "pdf_sha256": "ce0c4795c7ffac71df73b73959769429cc5762ccfd12a19f37e74049a388e1ad",
+    "png_sha256": "8c7e2b549e0c7416b62daf4f03a6bdf89c5fe74960c3e1b8f419557bf0e9af65",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit03-a-city-measured-in-windows.pdf": {
+    "pdf_sha256": "6792381dab0db5df414398c6220cd3913c6ef8b816b90b8e5933b144611f9204",
+    "png_sha256": "00fe1407347b537376397af5d492fc759ba34d81e2a7adf6314eb23396d9c0e9",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit04-the-missing-line-break-teacher.pdf": {
+    "pdf_sha256": "917be49bde0e9e8f0df78c3c5faa34059abf55531ff26734de1181e214e2cb33",
+    "png_sha256": "cbbf44f0ef941802a8a23a9cf22c0b23f8c00382e66b2c2e55b5ca0db6df0b26",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit04-the-missing-line-break.pdf": {
+    "pdf_sha256": "25384e063cadb389ab8aa99fedde0fceaeb398a39e0de823e20ef070c73993c3",
+    "png_sha256": "fea3e7c3727424b790c9c6b066a50ca24243b888a1bdd021a08ee8491a03855a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit05-who-speaks-for-the-harbour-teacher.pdf": {
+    "pdf_sha256": "566ebcd91db4bff25e173625760ca8ca3bd09129736a9591a1d58cb0cb5a003c",
+    "png_sha256": "0d40c90d503fea393f6253575cc495c509f97d8509dc54c1c1dc70836d980ccd",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit05-who-speaks-for-the-harbour.pdf": {
+    "pdf_sha256": "809b30fdff95e480f1093452c2ef48fae3e47c5bbfc5c14d65272a096144820b",
+    "png_sha256": "4bc00af4893b42d2c6a6f74b7d65ae9ed71d5840f07115c52a46e3e0c9746903",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit06-two-sources-or-one-teacher.pdf": {
+    "pdf_sha256": "c8afc0ca7991e0dbd66698ca5036fc1570ab9c26f2c2be7968eb831711039d47",
+    "png_sha256": "199319fdfe85af4348da5301c50c1074d07091de8abca4f3acc0e227c3f8c8e0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit06-two-sources-or-one.pdf": {
+    "pdf_sha256": "28c26d3f653c89b9572b5195e4c3f794699712bdff0a517837c73c71ac9b5b41",
+    "png_sha256": "e432170f74554240e5c5316b7b68c985d965721745292c2fe9a010db826620bf",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit07-an-answer-to-a-different-question-teacher.pdf": {
+    "pdf_sha256": "4de93dd892e41a227290492f2085ca4f0580e2699bc89bcc4401e0f28e8dfa4a",
+    "png_sha256": "9810b0e3418182e9d91f153ff6be53029650cea8f74a7911e017b26caa6b79f7",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit07-an-answer-to-a-different-question.pdf": {
+    "pdf_sha256": "e524f2a3d8297c65f4872ce9bfc059fe677c0c02553e8204bc237a9de62ed5b8",
+    "png_sha256": "f64f13146e3504f8467bde4dce888dd637a01045c096e1d292fd87fd4c3c388d",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit08-what-a-summary-can-afford-to-lose-teacher.pdf": {
+    "pdf_sha256": "dca0faf971debb218580392fbf8403be8b00a8006c89b060cb363b9ce46b8218",
+    "png_sha256": "ea6508d0a9a28ec2ff0743d42a53db8702068c6ff7aa170dc02c2181fb35a53a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit08-what-a-summary-can-afford-to-lose.pdf": {
+    "pdf_sha256": "2b5eeed3c743a559f6983f66d8efcc9d691a58acd768e7f8a77a74959530b6a2",
+    "png_sha256": "d455e54204dd675032c15e6bfe22440f5d220aa12cfca870c1040e48aa7c0247",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit09-the-interpreter-s-dilemma-teacher.pdf": {
+    "pdf_sha256": "d6107e3d0c824850b89422c1b3d0d39c29bc35f1dd9766aa9d0046d52a79fe02",
+    "png_sha256": "e60127ba252c66ff7470b2ae7f9103e29c771c46a186d3fa8e888a2d8831ec21",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit09-the-interpreter-s-dilemma.pdf": {
+    "pdf_sha256": "cd1ea044cb4b8b531ff467e5fb48e49f9fb80f2398b9fdc94a3b766db668e1a1",
+    "png_sha256": "90f1feb11c80d5030c84f9126bd2316c2214a7e3fc72ab254c700f53e8fbeb11",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit10-when-simplification-changes-the-finding-teacher.pdf": {
+    "pdf_sha256": "faf9777b1746549f9fb8f97702147eb707dd5b3f964bca08374629ee49e6ad4c",
+    "png_sha256": "916b1d8e80f2c84af9da16c47005851f6377dd0fe6e4e58f765abcd2d62d680a",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit10-when-simplification-changes-the-finding.pdf": {
+    "pdf_sha256": "914b8082912ff5fd223f00a2297236227ba5857d889b80ea95b6132a24d3bbb7",
+    "png_sha256": "3634127819eb29870e703b36d09efc85938fd82a9643af2dc65edd5e34dcc851",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit11-the-exception-that-tests-a-rule-teacher.pdf": {
+    "pdf_sha256": "2f5e740f8e368a69672e78a1d4333e3c3d89d677e4c09c717df0be12ea60b564",
+    "png_sha256": "f0d5375d52d1336f67e5a74d1198dce9eae010d2f20b2082da736a06588ba918",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit11-the-exception-that-tests-a-rule.pdf": {
+    "pdf_sha256": "4a238f2e6d64904ce1935a7a9e55e96d6735e71165186982baec45364f3cc950",
+    "png_sha256": "97ce9961d87f2e16fef71f2674adb3b091b97ab399320e7e87c3412f9a50e5d3",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit12-the-archive-of-tomorrow-teacher.pdf": {
+    "pdf_sha256": "53520b4d98c5ec8e1364072c90079d001cdc8848ea8d9a0e7c463f1490110ea1",
+    "png_sha256": "ebc930c4ed42ff322f8181500c07703a41b930004bf20696805dc326b53d1cb0",
+    "standard": "1000px",
+    "width": 1000
+  },
+  "static/materials/worksheets/kurs-c1_unit12-the-archive-of-tomorrow.pdf": {
+    "pdf_sha256": "5b996b618182bfb4e0e884815c0f0364418ba582fef1dd0cfb368ee6e4aa891d",
+    "png_sha256": "8c8718ee36c06c3ce3179e2b1e51fe5be2b61b0be61022b7da67df92c49b284e",
+    "standard": "1000px",
+    "width": 1000
+  },
   "static/materials/worksheets/track-e_kl05_unit01-hello-world-teacher.pdf": {
     "pdf_sha256": "5cdf4d66cb4672686a9247c78a8920728543296a66dcee11c0a32a6fefb339a4",
     "png_sha256": "65fbb687c1e8657c06e4ce94d3f7f593f0a3d8b216b24683bc547b7ff51d83e0",
@@ -1368,145 +2448,145 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit01-first-day-back-teacher.pdf": {
-    "pdf_sha256": "4aa9eb5b5f9e70888fc198a9f70232ae75db9cafe980991e5c2896312332e21b",
+    "pdf_sha256": "1ee0675e8604d4b51eaacb0fc4585e32352ed4ff0260fc4004be2bccfb5fb317",
     "png_sha256": "09ce8acd151ff68354a9736277a8ed7892f1769abc31ae09cb746af73e373939",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit01-first-day-back.pdf": {
-    "pdf_sha256": "cabb6beac953c964cfd265a04ee2a8f4ebe88c3a4a07d45798f3d8f0a3f6d739",
+    "pdf_sha256": "dd373d9117b99af6323de8c0736b40e6cd477dd6fa481851d5d0fcb8024a25e9",
     "png_sha256": "6cdbffcbc61937b97a9c00c640c17513b78cb120b54c349060094685a833c01e",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit02-growing-up-teacher.pdf": {
-    "pdf_sha256": "259a4d46abba589702d03e81104449ac3e3855a19e0cb0665d61a617bb1fb3a6",
+    "pdf_sha256": "5fcba14ef9cfe14f7cd7491bcfe6876aab97b988352b5754756307ca51af5f8b",
     "png_sha256": "97f406091eadf2f4092ec553ef76a7fd8be4180f1f013b996477db6d5a8d9239",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit02-growing-up.pdf": {
-    "pdf_sha256": "e64d59e7320661be8a83339b9449a073ab75525dde7ee547242550c1b446cd22",
+    "pdf_sha256": "15eef277e9335977c15bcfc8dbd68b5004b4d4d26b6d87227f6a40cb5584afff",
     "png_sha256": "b4c6d5e63ab8f1baf8f4aa1449f32cd0f2bf8953b37886e91dc0acd5ed3a2a3f",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit03-media-in-our-lives-teacher.pdf": {
-    "pdf_sha256": "2a01f66b8270f800b834c18c3dac0a14baa7cc5137a9e56607aa7d3526047bea",
+    "pdf_sha256": "ac90a938c170e24eeb459087051a6b30fb6979b2ddd0e387582a748ef19d9339",
     "png_sha256": "6c02f2fb3e0478a108c33737ec963efb2ff896f6768d6d368b800070d5db9235",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit03-media-in-our-lives.pdf": {
-    "pdf_sha256": "8d9b7466c7700b9df4700f25445b3a7f0d172520e1f41d234d66ff71dac09d32",
+    "pdf_sha256": "dc9850f4f4e444459007d27c4e90519d15530c14fcb876ff9ceda53e173c8e49",
     "png_sha256": "63aa8b9a3359266289896348f5afc9fd7f5d31bf9446cc6ba5884983fd967e08",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit04-a-trip-to-scotland-teacher.pdf": {
-    "pdf_sha256": "a5bb4b012e541a6f232a7c11daccf6b1813d0d450c295b094a616f3fabf48c08",
+    "pdf_sha256": "db6a9a11ec6fcc2ea3499178386c5b968f419d94421865c8bb82057c9ff5b284",
     "png_sha256": "b94ee54ea5ba8fca6323f076b54665709f534920cdd2a4c94dfdcd5d83a1a80d",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit04-a-trip-to-scotland.pdf": {
-    "pdf_sha256": "d2978cee811c9b897055ba0609f18a0af6e7ba76b6de5dfb02509e33244725b4",
+    "pdf_sha256": "088a862059238a8a7ae0de1be8116a86f4c160922460a30215abd42bf07dc68a",
     "png_sha256": "86c32b1e485a6d94aace32a05220c0625a855120f79b7930ebeeb35b75c33d84",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit05-the-united-states-today-teacher.pdf": {
-    "pdf_sha256": "e30492372797f8507ce48c44544fa04e142403e0aeeb06790aa6080b7b43e797",
+    "pdf_sha256": "f93f1a5e9799fa69b3085a3db0de8ef5b206cadb8d39276c7c32c06ab039fdf6",
     "png_sha256": "6e591038abee2476cef0119cb475f6e21635a58d3b34e434f087a06c27386623",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit05-the-united-states-today.pdf": {
-    "pdf_sha256": "c3055c6bd238e21dabbbfc29e1ccec912aba27d49aa7a96f43a0a54b4143fbfe",
+    "pdf_sha256": "4ddb74c6dad7eac298fe67106923eb5fef279fce8faa437ad86f91e6ac7253d6",
     "png_sha256": "1e6bf6e3b8de0f38012e51f16b33b60d8315b88ac76d53bcfc4caeb1243ab99f",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit06-food-cultures-teacher.pdf": {
-    "pdf_sha256": "6f3fe4bf60a66c0ee46b973a179052bf8fe37cf1c7570f349368bc67c955971b",
+    "pdf_sha256": "ae4bb523616b5e0b40089b97fb3a559eb4446d3e068fb0fa884885ec9140f2ea",
     "png_sha256": "d91fd9ed8a0bb8d0c63ed4d7a585ac0e94bae9b1b14bbbe3afaf51fcf9c5a937",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit06-food-cultures.pdf": {
-    "pdf_sha256": "11495f87b576fee53ace62500aee3c9571310dc1858f944479f004be68bc9795",
+    "pdf_sha256": "d8265b658119e1453e4dbb273966e5a9b97c65c108a69afd4ab11d7e5b27d8e6",
     "png_sha256": "fd42524214da47e6cb9860b9ab3202166e6107648ff35c8452c6f33614726b1f",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit07-being-a-friend-teacher.pdf": {
-    "pdf_sha256": "cc3dd59882662db6995d6bcf63868a8f882b4fd6eea491546abc50de3cf99af6",
+    "pdf_sha256": "fbd57189da37a1a0ffdd87d7c0dc4761e5bdbfaa264993605efe11d082784bb3",
     "png_sha256": "846ea24ceded9dabd67438431407c3fe46ec6a520a58acec5986091dd3062062",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit07-being-a-friend.pdf": {
-    "pdf_sha256": "be1c76582cb4effe766e922b17f4159d04aa72754b6b63a2e7c087a6ebbeb5d9",
+    "pdf_sha256": "2c85f5e9d5e73582561ceb9b8bf47b0fbdfe047fdfa38c06cd274244d0e7fc00",
     "png_sha256": "39ec519068ed60888d483a62f1128f747171a61ec733b51b3669735d5e91efe0",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit08-first-mediation-teacher.pdf": {
-    "pdf_sha256": "57f9596f77e684b403fd58f776cd98fb4e4cc4edb9496d7e4c57ee59703c241e",
+    "pdf_sha256": "e844f2a25437ce2cd6a87f952baefc95e859c7335d95c384362ee3e6dc3eca8a",
     "png_sha256": "1b13405105c6dca3eab9d3bd83ff2c47732e262fb89bd217c05aed2a9fca689d",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit08-first-mediation.pdf": {
-    "pdf_sha256": "7504e6859fcfe6dfadfbaa807c6e9e98f961108aa7364e70739b602f4ee9878d",
+    "pdf_sha256": "fbfc5dc698fd350b698f0733a4c91859b437acf6617fa9c852beb6e5c4b1b359",
     "png_sha256": "43abba680efc94ffd46fbb0639898193c88a1c1218db4a8ff970c32bc8f303b9",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit09-school-rules-and-rights-teacher.pdf": {
-    "pdf_sha256": "6b596319bd153688f4d6ae270266afb29ccdc8a94b598cd94e527a4ead6a797d",
+    "pdf_sha256": "6538413f715209b2082391ca0adf720224cee7899538076a033b70722cd055ba",
     "png_sha256": "20de182c7c64a7a9c3448040ffe209ee08870e5dcad6c003a27ee7b9d8fa2627",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit09-school-rules-and-rights.pdf": {
-    "pdf_sha256": "835ac7fa5e582cd46fb7b0f1a513a7009dfa09acf564ff0be52da6f4a1bd089e",
+    "pdf_sha256": "723d8ad35037d9cc34b4cd7a585f4a00ee2eacf48f2ab7a27de7588821dfe7d1",
     "png_sha256": "e5702b55156c7a4ffefde8365104209fb8e2cfef17723bb43c6d01b1a403396a",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit10-a-short-story-teacher.pdf": {
-    "pdf_sha256": "ba4ac82fcf0d19562d16dc4337e4cf99053243766b43589105c55732d44c5834",
+    "pdf_sha256": "941ee92db4c6b869ff3956aee76d9f9ca2415b966af64b6f71626427ffcd0422",
     "png_sha256": "0ffa3f2ade624d5d765f88dceb435639a8e493937452e5f7b30a5de312213e00",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit10-a-short-story.pdf": {
-    "pdf_sha256": "0ae979332a651748aacc8aa9ccf494f25661d18b59cb1fcac89363d31d1a1ec5",
+    "pdf_sha256": "fe8541f6b13e669a200a5128b9a1db11c7018e37935412ccc1d3c59f3e436e41",
     "png_sha256": "311a2967509462bf9eeee803e05ba313a66919f6e5b2b612114f800b8f8cbfeb",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit11-plans-for-the-summer-teacher.pdf": {
-    "pdf_sha256": "c41e679e2399cfbe57408f5928154e1af750056e9dc60c8bc855e138f6f300ec",
+    "pdf_sha256": "bf4e802a0e4c505420e8b73c8ca5ae4ba948f6fcb5cba98b608c3d9ed43b9e34",
     "png_sha256": "d23645d5635bf1070e0f0c202416aa30f1a9fa4e6a91828383a0df794e14411a",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit11-plans-for-the-summer.pdf": {
-    "pdf_sha256": "61f85483f3268c7bc9dc5257a96cd16996ac91a5b7c815da360989e21edb6248",
+    "pdf_sha256": "667ff5c7f8c2f3967d2b7e8ba363dc1649a82587be12c22e3a7850f9a2b506b8",
     "png_sha256": "8f7c29ca5351acb17780597246e7bab1176c49ed12d2d1cbdcdafd9a0269615d",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit12-year-review-and-podcast-teacher.pdf": {
-    "pdf_sha256": "8f1ee3fa0ca35d510dd83df85fa7adde55e5548b0e5d399fc5e8ee870121047b",
+    "pdf_sha256": "d0e3e3a73238c37958bced00a335bf7205d470d98e3c0600f40d7bfdf6feecb1",
     "png_sha256": "72e40f2642c124c8db27959996b0343c8fd0a76b2eb7f7453b6b4f4b2062235b",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl07_unit12-year-review-and-podcast.pdf": {
-    "pdf_sha256": "76111a33a49151e29041e917b6702995147e99659dd699927b5cf267020d7a47",
+    "pdf_sha256": "e7c1cc52159352eb96be325173c5a25cd13072119ebfc38a50d48e552dca4c13",
     "png_sha256": "74551f7b1630510ae6bc38347f9390f2ba64ffcf056472df1eba9450752e43df",
     "standard": "1000px",
     "width": 1000

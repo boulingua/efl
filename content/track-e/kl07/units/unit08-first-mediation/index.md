@@ -233,6 +233,12 @@ B. 1–c, 2–a, 3–b.
 7. *The teacher is asking if you're coming to homework help today.*
 {{< /callout >}}
 
+### Niveau E — The time nobody gave
+
+Tom has copied “Meet at 7:30” into his calendar. Compare the German notice with the English summary. Write a correction that distinguishes the date, train time and change in meeting time. Explain which exact time still needs checking and ask the office for it.
+
+**Self-check.** Could Tom follow your message without mistaking the train time for a confirmed meeting time?
+
 ## 4. Produce {#apply}
 **mediation ("Mediation") task — *The Forwarded Message*.** Your German cousin
 forwards you a real-looking e-mail (provided on the slide). Your

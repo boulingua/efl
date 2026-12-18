@@ -25,6 +25,7 @@ const TYPE_GLYPH = { article: "●", presentation: "▪", worksheet: "◆" };
 const TYPE_LABEL = { article: "Article", presentation: "Slides", worksheet: "Worksheet" };
 
 const COURSE_LABEL = (id) => {
+  if (id?.startsWith("kurs-")) return "English · " + id.slice(5).toUpperCase();
   const m = (id || "").match(/^track-(e|gm)\/kl(\d{2})$/);
   if (!m) return id;
   return `Track ${m[1] === "gm" ? "G+M" : "E"} · Klasse ${parseInt(m[2], 10)}`;

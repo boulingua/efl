@@ -205,6 +205,12 @@ B–C. Open answers; check three-movement structure and that
 feedback uses one of the three frames.
 {{< /callout >}}
 
+### Niveau E — The editor’s introduction
+
+Create a 40–55 word introduction for a podcast episode. Connect one achievement from Ben, one from Marius and one from Aisha with a single theme. End with a question that invites a new speaker to give a concrete example.
+
+**Self-check.** Does each name lead to a different achievement, and does your last question invite a story rather than a yes or no?
+
 ## 4. Produce {#apply}
 **Class podcast — *What I Learned That Wasn't on the
 Timetable*.** Each student records a **90-second monologue**

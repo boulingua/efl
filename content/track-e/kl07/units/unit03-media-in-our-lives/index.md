@@ -251,6 +251,12 @@ B. 1–b, 2–d, 3–a, 4–c.
 9. … not to read her messages.
 {{< /callout >}}
 
+### Niveau E — An honest update
+
+Ben claims that Aisha has given up her phone completely. Correct his claim in a short recorded update. Report one result in the present perfect and one activity at a specific past time. Finish by asking what happened after the trial.
+
+**Self-check.** Does your update distinguish a one-week evening rule from a permanent change?
+
 ## 4. Produce {#apply}
 **Writing task — *One Week, One Change*.** Write a short text
 proposing one change to your media habits for **one week only**.

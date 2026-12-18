@@ -246,6 +246,12 @@ B. 1–b, 2–a, 3–d, 4–c.
 10. We have a little butter.
 {{< /callout >}}
 
+### Niveau E — A recipe with a memory
+
+An exchange student asks for a recipe card. Write two instructions using a quantity with rice and another with herbs. Add a note explaining what changed when the family moved and why you have left one ingredient unnamed. Mark invented cooking steps as suggestions.
+
+**Self-check.** Have you kept the family’s story separate from your own suggested recipe?
+
 ## 4. Produce {#apply}
 **Pair speaking task — *Family Plate*.** With your partner, take
 turns describing a dish that means something in your family. For

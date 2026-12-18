@@ -199,6 +199,12 @@ D. Open. Look for a mix of *Are you doing …?*, *Are you going to
 …?*, *Will you …?*.
 {{< /callout >}}
 
+### Niveau E — A summer of small steps
+
+Prepare three lines for a summer calendar. Include Ben’s fixed arrangement, his intention for the greenhouse and a prediction about Marius. Add a fourth line beginning with “When” to show how one friend could help the other.
+
+**Self-check.** Have you chosen three different future forms and the present simple after “when”?
+
 ## 4. Produce {#apply}
 **Pair speaking — *Summer Plan Swap*.** With a partner, take
 turns interviewing each other about the summer.

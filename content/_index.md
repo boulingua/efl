@@ -1,6 +1,6 @@
 ---
 page_type: section
-title: "English for Comprehensive School, Grades 5 to 13"
+title: "English · A1 to C1 and Grades 5 to 13"
 author: "S. Le Boulanger"
 toc: false
 aliases:
@@ -9,11 +9,11 @@ aliases:
 
 {{< hero >}}
 {{< kicker >}}
-EFL · TWO-TRACK CURRICULUM
+EFL · ENGLISH BY LEVEL OR SCHOOL YEAR
 {{< /kicker >}}
 
 {{< lead >}}
-English for comprehensive schools, with G+M materials for Grades 5–10
+Study English by [level from A1 to C1](/cefr/) or choose a school year, with G+M materials for Grades 5–10
 and E materials for Grades 5–13. The [regional frameworks](/references/)
 guide the selection of topics. Individual links to learning outcomes
 still need review.
@@ -22,7 +22,7 @@ still need review.
 
 ## How to practise
 
-Each of the 15 courses contains 12 units. Choose a unit, work through the
+The 20 courses offer 240 units, twelve per course. Choose a unit, work through the
 activities and try its practice paper before opening the key. Pick one
 answer to improve and explain the change to a partner.
 
@@ -33,7 +33,37 @@ time, permitted aids and marking criteria for your group. Use fresh items
 for a graded test. The original course materials can be adapted under
 CC BY-SA 4.0, subject to the separate terms of third-party resources.
 
-## The two tracks
+## English by level
+
+{{< card-grid >}}
+{{< card >}}
+### [A1 · Finding your feet](/kurs-a1/)
+
+Start with names, places and prices. Finish by changing a travel plan.
+{{< /card >}}
+{{< card >}}
+### [A2 · Plans and small surprises](/kurs-a2/)
+
+Handle changes to a booking, a job or a shared event. Explain what you need and why.
+{{< /card >}}
+{{< card >}}
+### [B1 · Keeping a community going](/kurs-b1/)
+
+Work with neighbours, resolve a misunderstanding and evaluate a local project.
+{{< /card >}}
+{{< card >}}
+### [B2 · Public choices and evidence](/kurs-b2/)
+
+Compare competing accounts, question conclusions and write a public recommendation.
+{{< /card >}}
+{{< card >}}
+### [C1 · Voice, power and interpretation](/kurs-c1/)
+
+Analyse the choices behind a text, challenge a framing and defend an interpretation.
+{{< /card >}}
+{{< /card-grid >}}
+
+## The two school tracks
 
 {{< card-grid >}}
 {{< card >}}
@@ -56,7 +86,7 @@ examination ("Abitur") — written exam plus oral exam
 {{< /card >}}
 {{< /card-grid >}}
 
-## The fifteen courses
+## The fifteen school courses
 
 {{< card-grid >}}
 {{< card >}}

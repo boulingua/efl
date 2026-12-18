@@ -251,6 +251,12 @@ apart. We use only the past-habit *used to* in this Unit.
 sentence makes sense.
 {{< /callout >}}
 
+### Niveau E — A jacket tells its story
+
+Write 45–60 words from the jacket’s point of view. Describe a change in the sleeves, explain why the pockets used to matter and use one unchanged detail in the house to show that time has passed for Ben.
+
+**Self-check.** Have you used “used to” for the earlier state and a clear comparison for the new one?
+
 ## 4. Produce {#apply}
 **Writing task — *Then and Now*.** Write a short personal text
 comparing yourself in primary school with yourself now. Use *used

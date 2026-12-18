@@ -255,6 +255,12 @@ B. 1–c, 2–a, 3–b.
 7. Open answers; check correct directional vocabulary.
 {{< /callout >}}
 
+### Niveau E — Two travellers at Waverley
+
+A pair of visitors are about to follow the same exit. One is going to the city centre and the other to Inverness. Give each visitor clear directions, then add a sentence about what Frances had expected before she saw the hills.
+
+**Self-check.** Have you separated the exit, platform and departure time and used the past perfect for an earlier expectation?
+
 ## 4. Produce {#apply}
 **Reading-to-speaking.** In pairs, role-play a short conversation
 between Frances and a friendly stranger she meets in Edinburgh on

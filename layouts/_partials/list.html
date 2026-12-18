@@ -27,6 +27,7 @@
     {{- end }}
   </header>
   {{ .Content }}
+  {{- if not .Params.cefr_level }}
   <ul>
     {{ range .Paginator.Pages }}
     <li>
@@ -36,4 +37,5 @@
     {{ end }}
   </ul>
   {{ partial "pagination.html" . }}
+  {{- end }}
 </section>

@@ -8,7 +8,9 @@ aliases:
 
 ## What this site is
 
-EFL is a personal didactic curriculum for English at a comprehensive
+Five [English courses by level](/cefr/) cover A1 to C1 independently of the school tracks. Each includes twelve original units and twelve practice papers.
+
+EFL is also a personal didactic curriculum for English at a comprehensive
 school ("Gesamtschule"). It covers two parallel tracks — G+M
 (grundlegend + mittleres Niveau, Grades 5 to 10) and E (erweitertes
 Niveau, Grade 5 through school-leaving examination ("Abitur") in

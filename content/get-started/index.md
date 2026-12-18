@@ -8,7 +8,9 @@ aliases:
 
 ## Find your course
 
-Open the navbar's Niveau menus and pick a year group ("Klassenstufe"). Each course
+Choose a [level from A1 to C1](/cefr/) for a course independent of school year. Start with one illustrated worksheet and compare your answers with the key after your first attempt. You can also use [boulinguaLab](https://github.com/boulingua/boulinguaLab) to work through the digital forms.
+
+For a school course, pick a track and a year group ("Klassenstufe"). Each course
 landing page introduces the year's recurring cast (the named
 characters who reappear across Units), shows the twelve Units as a
 card grid, and links to the schedule.

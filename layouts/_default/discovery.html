@@ -50,10 +50,11 @@
            Grouped course -> topic -> type so a screen reader walks the
            same hierarchy a sighted user gets from the graph. */ -}}
     <details class="network-fallback"><summary>Browse every unit and download</summary><nav aria-label="All materials">
-      {{- $units := where (where .Site.RegularPages "Section" "in" (slice "track-e" "track-gm")) "Params.page_type" "eq" "unit" -}}
+      {{- $units := where .Site.RegularPages "Params.page_type" "eq" "unit" -}}
       {{- $byCourse := dict -}}
       {{- range $units -}}
-        {{- $key := printf "%s/kl%02d" .Params.track (int .Params.klassenstufe) -}}
+        {{- $key := .Section -}}
+        {{- with .Params.klassenstufe }}{{ $key = printf "%s/kl%02d" $key (int .) }}{{ end -}}
         {{- $list := default slice (index $byCourse $key) -}}
         {{- $byCourse = merge $byCourse (dict $key ($list | append .)) -}}
       {{- end -}}
@@ -61,14 +62,16 @@
       {{- range $k, $_ := $byCourse }}{{ $courseKeys = $courseKeys | append $k }}{{ end -}}
       {{- range $course := sort $courseKeys -}}
         {{- $items := index $byCourse $course -}}
-        {{- $tm := findRE `^track-(e|gm)/kl(\d{2})$` $course 1 -}}
+
         <section aria-labelledby="course-{{ replace $course "/" "-" }}">
           <h2 id="course-{{ replace $course "/" "-" }}">
-            {{- if hasPrefix $course "track-gm" }}Track G+M{{ else }}Track E{{ end }} ·
-            Klasse {{ index (split (index (split $course "/") 1) "kl") 1 }}
+            {{- if hasPrefix $course "kurs-" }}English · {{ upper (strings.TrimPrefix "kurs-" $course) }}
+            {{- else }}{{ if hasPrefix $course "track-gm" }}Track G+M{{ else }}Track E{{ end }} ·
+              Grade {{ int (index $items 0).Params.klassenstufe }}
+            {{- end }}
           </h2>
           <ul>
-          {{- range $items }}
+          {{- range sort $items "Params.unit_nr" }}
             <li>
               <a href="{{ .RelPermalink }}">{{ .Title }}</a>
               <span> — {{ .Params.topic }}</span>
@@ -77,6 +80,9 @@
               {{- end -}}
               {{- if .Params.worksheet -}}
                 · <a href="{{ index .Params.worksheet "file" }}" download>worksheet</a>
+              {{- end -}}
+              {{- with .Params.worksheet_teacher -}}
+                · <a href="{{ .file }}" download>teacher worksheet</a>
               {{- end -}}
             </li>
           {{- end }}

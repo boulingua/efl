@@ -214,6 +214,12 @@ B. 4. The pouch is locked by the teacher.
 10. *All changes are approved by the teachers.*
 {{< /callout >}}
 
+### Niveau E — A rule with an exception
+
+Draft a replacement for the phone rule. Give one obligation, one permitted exception and one sentence in the passive explaining who handles the exception. Then name a sign that would help the headteacher decide whether the new rule works.
+
+**Self-check.** Can students tell what they must do, what they may do and who can authorise it?
+
 ## 4. Produce {#apply}
 **Writing task — *One Rule I Would Change*.** Write 100–120 words
 about **one rule** at your school you would keep and **one** you

@@ -236,6 +236,12 @@ B. 4. the, 5. — , 6. — , 7. the.
 13. — / a / the.
 {{< /callout >}}
 
+### Niveau E — Three days of noise
+
+Write two short voice messages from Maya, one on arrival and one at the end of day three. Include an indoor sound, an outdoor sound and one prediction with “will” that Maya later questions.
+
+**Self-check.** Can a listener hear the change in Maya’s attention without being told that the desert has become quieter?
+
 ## 4. Produce {#apply}
 **Writing task — *A Place I Would Visit*.** Write 100–120 words
 about an English-speaking country or region you would like to

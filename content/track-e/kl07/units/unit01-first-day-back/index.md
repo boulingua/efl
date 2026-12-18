@@ -234,6 +234,12 @@ Rewrite each sentence in the past simple. Keep the meaning.
 6. Ms. Reyes **asked** the class one simple question.
 {{< /callout >}}
 
+### Niveau E — A report from the ramp
+
+Ms Reyes wants a four-sentence item for the class newsletter. Combine Ben’s and Aisha’s accounts, give one success and one difficulty for each and finish with a question you could ask either speaker. Use three different irregular past forms.
+
+**Self-check.** Can a reader match every detail to the right speaker and see exactly when the ramp broke?
+
 ## 4. Produce {#apply}
 **Writing task.** Write a short text titled "One Day in My
 Summer". Tell the reader **one** day, not the whole summer. Use

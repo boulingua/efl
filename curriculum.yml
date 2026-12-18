@@ -18,18 +18,19 @@ language: en
 declared_conformance: full
 conformance_status: in-progress
 
-levels_claimed: [A1, A2, B1, B2]
+levels_claimed: [A1, A2, B1, B2, C1]
 
 # Pages by level, measured from the content rather than declared here.
 pages:
-  A1: 96
-  A2: 144
-  B1: 48
-  B2: 72
+  A1: 120
+  A2: 168
+  B1: 72
+  B2: 96
+  C1: 24
 
 implements:
-  distinct_descriptors: 280
-  proposed: 360
+  distinct_descriptors: 293
+  proposed: 480
   asserted: 0
 
 realizations:
@@ -3638,6 +3639,966 @@ realizations:
     page: track-gm/kl10/units/unit12-year-review-graduation-exam
   - implements_id: B1.PLUR.building-on-pluricultural-repertoire.06
     page: track-gm/kl10/units/unit12-year-review-graduation-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit01-the-green-badge
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit01-the-green-badge
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit01-the-green-badge
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit01-the-green-badge
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit01-the-green-badge-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit01-the-green-badge-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit01-the-green-badge-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit01-the-green-badge-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit02-four-on-the-stairs
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit02-four-on-the-stairs
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit02-four-on-the-stairs
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit02-four-on-the-stairs
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit02-four-on-the-stairs-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit02-four-on-the-stairs-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit02-four-on-the-stairs-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit02-four-on-the-stairs-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit03-a-room-for-jo
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit03-a-room-for-jo
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit03-a-room-for-jo
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit03-a-room-for-jo
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit03-a-room-for-jo-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit03-a-room-for-jo-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit03-a-room-for-jo-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit03-a-room-for-jo-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit04-before-the-first-bus
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit04-before-the-first-bus
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit04-before-the-first-bus
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit04-before-the-first-bus
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit04-before-the-first-bus-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit04-before-the-first-bus-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit04-before-the-first-bus-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit04-before-the-first-bus-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit05-two-trays-for-lunch
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit05-two-trays-for-lunch
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit05-two-trays-for-lunch
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit05-two-trays-for-lunch
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit05-two-trays-for-lunch-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit05-two-trays-for-lunch-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit05-two-trays-for-lunch-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit05-two-trays-for-lunch-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit06-the-last-three-pounds
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit06-the-last-three-pounds
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit06-the-last-three-pounds
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit06-the-last-three-pounds
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit06-the-last-three-pounds-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit06-the-last-three-pounds-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit06-the-last-three-pounds-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit06-the-last-three-pounds-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit07-whose-coat-is-this
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit07-whose-coat-is-this
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit07-whose-coat-is-this
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit07-whose-coat-is-this
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit07-whose-coat-is-this-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit07-whose-coat-is-this-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit07-whose-coat-is-this-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit07-whose-coat-is-this-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit08-turn-after-the-bakery
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit08-turn-after-the-bakery
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit08-turn-after-the-bakery
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit08-turn-after-the-bakery
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit08-turn-after-the-bakery-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit08-turn-after-the-bakery-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit08-turn-after-the-bakery-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit08-turn-after-the-bakery-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit09-the-spare-racket
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit09-the-spare-racket
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit09-the-spare-racket
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit09-the-spare-racket
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit09-the-spare-racket-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit09-the-spare-racket-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit09-the-spare-racket-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit09-the-spare-racket-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit10-rain-on-market-day
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit10-rain-on-market-day
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit10-rain-on-market-day
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit10-rain-on-market-day
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit10-rain-on-market-day-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit10-rain-on-market-day-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit10-rain-on-market-day-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit10-rain-on-market-day-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit11-a-cake-for-ten
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit11-a-cake-for-ten
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit11-a-cake-for-ten
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit11-a-cake-for-ten
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit11-a-cake-for-ten-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit11-a-cake-for-ten-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit11-a-cake-for-ten-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit11-a-cake-for-ten-exam
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit12-see-you-on-platform-two
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit12-see-you-on-platform-two
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit12-see-you-on-platform-two
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit12-see-you-on-platform-two
+  - implements_id: A1.REC.overall-reading-comprehension.01
+    page: kurs-a1/units/unit12-see-you-on-platform-two-exam
+  - implements_id: A1.PROD.overall-written-production.01
+    page: kurs-a1/units/unit12-see-you-on-platform-two-exam
+  - implements_id: A1.PROD.overall-oral-production.01
+    page: kurs-a1/units/unit12-see-you-on-platform-two-exam
+  - implements_id: A1.LING.vocabulary-range.01
+    page: kurs-a1/units/unit12-see-you-on-platform-two-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit01-a-ticket-for-saturday
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit01-a-ticket-for-saturday
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit01-a-ticket-for-saturday
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit01-a-ticket-for-saturday
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit01-a-ticket-for-saturday-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit01-a-ticket-for-saturday-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit01-a-ticket-for-saturday-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit01-a-ticket-for-saturday-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit02-the-borrowed-flat
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit02-the-borrowed-flat
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit02-the-borrowed-flat
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit02-the-borrowed-flat
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit02-the-borrowed-flat-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit02-the-borrowed-flat-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit02-the-borrowed-flat-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit02-the-borrowed-flat-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit03-the-moving-shift
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit03-the-moving-shift
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit03-the-moving-shift
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit03-the-moving-shift
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit03-the-moving-shift-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit03-the-moving-shift-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit03-the-moving-shift-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit03-the-moving-shift-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit04-the-extra-bowl
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit04-the-extra-bowl
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit04-the-extra-bowl
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit04-the-extra-bowl
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit04-the-extra-bowl-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit04-the-extra-bowl-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit04-the-extra-bowl-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit04-the-extra-bowl-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit05-the-photo-in-the-drawer
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit05-the-photo-in-the-drawer
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit05-the-photo-in-the-drawer
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit05-the-photo-in-the-drawer
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit05-the-photo-in-the-drawer-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit05-the-photo-in-the-drawer-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit05-the-photo-in-the-drawer-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit05-the-photo-in-the-drawer-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit06-enough-for-soup
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit06-enough-for-soup
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit06-enough-for-soup
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit06-enough-for-soup
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit06-enough-for-soup-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit06-enough-for-soup-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit06-enough-for-soup-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit06-enough-for-soup-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit07-a-call-across-two-clocks
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit07-a-call-across-two-clocks
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit07-a-call-across-two-clocks
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit07-a-call-across-two-clocks
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit07-a-call-across-two-clocks-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit07-a-call-across-two-clocks-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit07-a-call-across-two-clocks-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit07-a-call-across-two-clocks-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit08-a-wet-weekend-away
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit08-a-wet-weekend-away
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit08-a-wet-weekend-away
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit08-a-wet-weekend-away
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit08-a-wet-weekend-away-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit08-a-wet-weekend-away-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit08-a-wet-weekend-away-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit08-a-wet-weekend-away-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit09-another-way-to-ask
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit09-another-way-to-ask
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit09-another-way-to-ask
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit09-another-way-to-ask
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit09-another-way-to-ask-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit09-another-way-to-ask-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit09-another-way-to-ask-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit09-another-way-to-ask-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit10-two-days-at-the-bookshop
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit10-two-days-at-the-bookshop
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit10-two-days-at-the-bookshop
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit10-two-days-at-the-bookshop
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit10-two-days-at-the-bookshop-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit10-two-days-at-the-bookshop-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit10-two-days-at-the-bookshop-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit10-two-days-at-the-bookshop-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit11-a-club-with-a-quieter-room
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit11-a-club-with-a-quieter-room
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit11-a-club-with-a-quieter-room
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit11-a-club-with-a-quieter-room
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit11-a-club-with-a-quieter-room-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit11-a-club-with-a-quieter-room-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit11-a-club-with-a-quieter-room-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit11-a-club-with-a-quieter-room-exam
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit12-the-shared-supper
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit12-the-shared-supper
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit12-the-shared-supper
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit12-the-shared-supper
+  - implements_id: A2.REC.overall-reading-comprehension.01
+    page: kurs-a2/units/unit12-the-shared-supper-exam
+  - implements_id: A2.PROD.overall-written-production.01
+    page: kurs-a2/units/unit12-the-shared-supper-exam
+  - implements_id: A2.PROD.overall-oral-production.01
+    page: kurs-a2/units/unit12-the-shared-supper-exam
+  - implements_id: A2.LING.vocabulary-range.01
+    page: kurs-a2/units/unit12-the-shared-supper-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit01-the-empty-plot
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit01-the-empty-plot
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit01-the-empty-plot
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit01-the-empty-plot
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit01-the-empty-plot-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit01-the-empty-plot-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit01-the-empty-plot-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit01-the-empty-plot-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit02-a-fair-rota
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit02-a-fair-rota
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit02-a-fair-rota
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit02-a-fair-rota
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit02-a-fair-rota-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit02-a-fair-rota-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit02-a-fair-rota-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit02-a-fair-rota-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit03-the-misleading-invitation
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit03-the-misleading-invitation
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit03-the-misleading-invitation
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit03-the-misleading-invitation
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit03-the-misleading-invitation-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit03-the-misleading-invitation-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit03-the-misleading-invitation-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit03-the-misleading-invitation-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit04-an-inbox-after-the-flood
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit04-an-inbox-after-the-flood
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit04-an-inbox-after-the-flood
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit04-an-inbox-after-the-flood
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit04-an-inbox-after-the-flood-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit04-an-inbox-after-the-flood-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit04-an-inbox-after-the-flood-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit04-an-inbox-after-the-flood-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit05-a-ferry-with-no-return
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit05-a-ferry-with-no-return
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit05-a-ferry-with-no-return
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit05-a-ferry-with-no-return
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit05-a-ferry-with-no-return-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit05-a-ferry-with-no-return-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit05-a-ferry-with-no-return-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit05-a-ferry-with-no-return-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit06-a-minute-on-the-air
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit06-a-minute-on-the-air
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit06-a-minute-on-the-air
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit06-a-minute-on-the-air
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit06-a-minute-on-the-air-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit06-a-minute-on-the-air-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit06-a-minute-on-the-air-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit06-a-minute-on-the-air-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit07-the-quiet-hour
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit07-the-quiet-hour
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit07-the-quiet-hour
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit07-the-quiet-hour
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit07-the-quiet-hour-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit07-the-quiet-hour-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit07-the-quiet-hour-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit07-the-quiet-hour-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit08-the-tool-fund
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit08-the-tool-fund
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit08-the-tool-fund
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit08-the-tool-fund
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit08-the-tool-fund-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit08-the-tool-fund-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit08-the-tool-fund-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit08-the-tool-fund-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit09-routes-back-home
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit09-routes-back-home
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit09-routes-back-home
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit09-routes-back-home
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit09-routes-back-home-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit09-routes-back-home-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit09-routes-back-home-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit09-routes-back-home-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit10-a-name-in-print
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit10-a-name-in-print
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit10-a-name-in-print
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit10-a-name-in-print
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit10-a-name-in-print-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit10-a-name-in-print-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit10-a-name-in-print-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit10-a-name-in-print-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit11-three-minutes-at-the-meeting
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit11-three-minutes-at-the-meeting
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit11-three-minutes-at-the-meeting
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit11-three-minutes-at-the-meeting
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit11-three-minutes-at-the-meeting-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit11-three-minutes-at-the-meeting-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit11-three-minutes-at-the-meeting-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit11-three-minutes-at-the-meeting-exam
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit12-a-trial-worth-keeping
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit12-a-trial-worth-keeping
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit12-a-trial-worth-keeping
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit12-a-trial-worth-keeping
+  - implements_id: B1.REC.overall-reading-comprehension.01
+    page: kurs-b1/units/unit12-a-trial-worth-keeping-exam
+  - implements_id: B1.PROD.overall-written-production.01
+    page: kurs-b1/units/unit12-a-trial-worth-keeping-exam
+  - implements_id: B1.PROD.overall-oral-production.01
+    page: kurs-b1/units/unit12-a-trial-worth-keeping-exam
+  - implements_id: B1.LING.vocabulary-range.01
+    page: kurs-b1/units/unit12-a-trial-worth-keeping-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit01-a-headline-outpaces-the-facts
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit01-a-headline-outpaces-the-facts
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit01-a-headline-outpaces-the-facts
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit01-a-headline-outpaces-the-facts
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit01-a-headline-outpaces-the-facts-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit01-a-headline-outpaces-the-facts-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit01-a-headline-outpaces-the-facts-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit01-a-headline-outpaces-the-facts-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit02-whose-answers-count
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit02-whose-answers-count
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit02-whose-answers-count
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit02-whose-answers-count
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit02-whose-answers-count-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit02-whose-answers-count-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit02-whose-answers-count-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit02-whose-answers-count-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit03-wind-above-the-ridge
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit03-wind-above-the-ridge
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit03-wind-above-the-ridge
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit03-wind-above-the-ridge
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit03-wind-above-the-ridge-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit03-wind-above-the-ridge-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit03-wind-above-the-ridge-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit03-wind-above-the-ridge-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit04-the-second-batch
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit04-the-second-batch
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit04-the-second-batch
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit04-the-second-batch
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit04-the-second-batch-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit04-the-second-batch-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit04-the-second-batch-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit04-the-second-batch-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit05-the-letter-behind-the-quote
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit05-the-letter-behind-the-quote
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit05-the-letter-behind-the-quote
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit05-the-letter-behind-the-quote
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit05-the-letter-behind-the-quote-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit05-the-letter-behind-the-quote-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit05-the-letter-behind-the-quote-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit05-the-letter-behind-the-quote-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit06-a-camera-at-the-gate
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit06-a-camera-at-the-gate
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit06-a-camera-at-the-gate
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit06-a-camera-at-the-gate
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit06-a-camera-at-the-gate-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit06-a-camera-at-the-gate-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit06-a-camera-at-the-gate-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit06-a-camera-at-the-gate-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit07-feedback-that-changes-a-draft
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit07-feedback-that-changes-a-draft
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit07-feedback-that-changes-a-draft
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit07-feedback-that-changes-a-draft
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit07-feedback-that-changes-a-draft-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit07-feedback-that-changes-a-draft-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit07-feedback-that-changes-a-draft-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit07-feedback-that-changes-a-draft-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit08-the-interview-in-two-voices
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit08-the-interview-in-two-voices
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit08-the-interview-in-two-voices
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit08-the-interview-in-two-voices
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit08-the-interview-in-two-voices-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit08-the-interview-in-two-voices-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit08-the-interview-in-two-voices-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit08-the-interview-in-two-voices-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit09-from-minutes-to-a-message
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit09-from-minutes-to-a-message
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit09-from-minutes-to-a-message
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit09-from-minutes-to-a-message
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit09-from-minutes-to-a-message-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit09-from-minutes-to-a-message-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit09-from-minutes-to-a-message-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit09-from-minutes-to-a-message-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit10-two-reviews-of-one-room
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit10-two-reviews-of-one-room
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit10-two-reviews-of-one-room
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit10-two-reviews-of-one-room
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit10-two-reviews-of-one-room-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit10-two-reviews-of-one-room-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit10-two-reviews-of-one-room-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit10-two-reviews-of-one-room-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit11-the-strongest-objection
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit11-the-strongest-objection
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit11-the-strongest-objection
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit11-the-strongest-objection
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit11-the-strongest-objection-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit11-the-strongest-objection-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit11-the-strongest-objection-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit11-the-strongest-objection-exam
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit12-a-decision-with-a-review-date
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit12-a-decision-with-a-review-date
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit12-a-decision-with-a-review-date
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit12-a-decision-with-a-review-date
+  - implements_id: B2.REC.overall-reading-comprehension.01
+    page: kurs-b2/units/unit12-a-decision-with-a-review-date-exam
+  - implements_id: B2.PROD.overall-written-production.01
+    page: kurs-b2/units/unit12-a-decision-with-a-review-date-exam
+  - implements_id: B2.PROD.overall-oral-production.01
+    page: kurs-b2/units/unit12-a-decision-with-a-review-date-exam
+  - implements_id: B2.LING.vocabulary-range.01
+    page: kurs-b2/units/unit12-a-decision-with-a-review-date-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit01-the-grammar-of-an-apology
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit01-the-grammar-of-an-apology
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit01-the-grammar-of-an-apology
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit01-the-grammar-of-an-apology
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit01-the-grammar-of-an-apology-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit01-the-grammar-of-an-apology-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit01-the-grammar-of-an-apology-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit01-the-grammar-of-an-apology-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit02-a-photograph-without-a-date
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit02-a-photograph-without-a-date
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit02-a-photograph-without-a-date
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit02-a-photograph-without-a-date
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit02-a-photograph-without-a-date-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit02-a-photograph-without-a-date-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit02-a-photograph-without-a-date-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit02-a-photograph-without-a-date-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit03-a-city-measured-in-windows
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit03-a-city-measured-in-windows
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit03-a-city-measured-in-windows
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit03-a-city-measured-in-windows
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit03-a-city-measured-in-windows-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit03-a-city-measured-in-windows-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit03-a-city-measured-in-windows-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit03-a-city-measured-in-windows-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit04-the-missing-line-break
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit04-the-missing-line-break
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit04-the-missing-line-break
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit04-the-missing-line-break
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit04-the-missing-line-break-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit04-the-missing-line-break-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit04-the-missing-line-break-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit04-the-missing-line-break-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit05-who-speaks-for-the-harbour
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit05-who-speaks-for-the-harbour
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit05-who-speaks-for-the-harbour
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit05-who-speaks-for-the-harbour
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit05-who-speaks-for-the-harbour-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit05-who-speaks-for-the-harbour-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit05-who-speaks-for-the-harbour-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit05-who-speaks-for-the-harbour-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit06-two-sources-or-one
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit06-two-sources-or-one
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit06-two-sources-or-one
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit06-two-sources-or-one
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit06-two-sources-or-one-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit06-two-sources-or-one-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit06-two-sources-or-one-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit06-two-sources-or-one-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit07-an-answer-to-a-different-question
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit07-an-answer-to-a-different-question
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit07-an-answer-to-a-different-question
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit07-an-answer-to-a-different-question
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit07-an-answer-to-a-different-question-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit07-an-answer-to-a-different-question-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit07-an-answer-to-a-different-question-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit07-an-answer-to-a-different-question-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit08-what-a-summary-can-afford-to-lose
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit08-what-a-summary-can-afford-to-lose
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit08-what-a-summary-can-afford-to-lose
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit08-what-a-summary-can-afford-to-lose
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit08-what-a-summary-can-afford-to-lose-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit08-what-a-summary-can-afford-to-lose-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit08-what-a-summary-can-afford-to-lose-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit08-what-a-summary-can-afford-to-lose-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit09-the-interpreter-s-dilemma
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit09-the-interpreter-s-dilemma
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit09-the-interpreter-s-dilemma
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit09-the-interpreter-s-dilemma
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit09-the-interpreter-s-dilemma-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit09-the-interpreter-s-dilemma-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit09-the-interpreter-s-dilemma-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit09-the-interpreter-s-dilemma-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit10-when-simplification-changes-the-finding
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit10-when-simplification-changes-the-finding
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit10-when-simplification-changes-the-finding
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit10-when-simplification-changes-the-finding
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit10-when-simplification-changes-the-finding-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit10-when-simplification-changes-the-finding-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit10-when-simplification-changes-the-finding-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit10-when-simplification-changes-the-finding-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit11-the-exception-that-tests-a-rule
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit11-the-exception-that-tests-a-rule
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit11-the-exception-that-tests-a-rule
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit11-the-exception-that-tests-a-rule
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit11-the-exception-that-tests-a-rule-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit11-the-exception-that-tests-a-rule-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit11-the-exception-that-tests-a-rule-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit11-the-exception-that-tests-a-rule-exam
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit12-the-archive-of-tomorrow
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit12-the-archive-of-tomorrow
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit12-the-archive-of-tomorrow
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit12-the-archive-of-tomorrow
+  - implements_id: C1.REC.overall-reading-comprehension.01
+    page: kurs-c1/units/unit12-the-archive-of-tomorrow-exam
+  - implements_id: C1.PROD.overall-written-production.01
+    page: kurs-c1/units/unit12-the-archive-of-tomorrow-exam
+  - implements_id: C1.PROD.overall-oral-production.01
+    page: kurs-c1/units/unit12-the-archive-of-tomorrow-exam
+  - implements_id: C1.LING.vocabulary-range.01
+    page: kurs-c1/units/unit12-the-archive-of-tomorrow-exam
 
 gaps: []
 # Not yet computed. A gap is an in-scope catalogue cell this course does not
