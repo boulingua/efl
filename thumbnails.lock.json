@@ -6,8 +6,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-e_kl05_unit02-my-family.pdf": {
-    "pdf_sha256": "942808b9273d7af81f5028ea15a281d60488d7b8af28795226ee68f91d0c3c3e",
-    "png_sha256": "960353cbbdf8279498ac649bc4618d19212cbf3d671473a97608b5b1ea1f6b7e",
+    "pdf_sha256": "ca6a9d7c8a57719e80fa6a53992a428dea4eeaddd89bd951bc768535657ae081",
+    "png_sha256": "f795c213f7a83480846fda9137cc01affe827dec0641a936a153cbc3807affc0",
     "standard": "1000px",
     "width": 1000
   },
@@ -84,8 +84,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-e_kl06_unit03-in-the-city.pdf": {
-    "pdf_sha256": "099ac52216a74b9270a01ae657e117e592a36df9933c897f4ef23ddff914fd43",
-    "png_sha256": "1ea622279c45587fcc4e8e3ef47207014959dfa60c8550ab13cbe403cb6ac33d",
+    "pdf_sha256": "f38dcabaefe97c7ab41bf38a649b083af544e2425d8ee673d7c05757a21a0c4e",
+    "png_sha256": "4fded5aa7fec289964ea09120365124ad149f3c9f8aa0f97f33f8cbaf00e6dc6",
     "standard": "1000px",
     "width": 1000
   },
@@ -276,8 +276,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-e_kl08_unit11-public-speaking.pdf": {
-    "pdf_sha256": "0bb377750a82ff4a6a6ddd3a7b46520a18362cdeb6c17410e07c3b2d14406acd",
-    "png_sha256": "da0703a1949df71441a0e6302d3a104c88ca8e413dce73e3895d30b344998fc1",
+    "pdf_sha256": "4e6aba32d29fcf82b7197f9c55a2de83e19418b8daffb0683f43535059c682dc",
+    "png_sha256": "61295e1064d9dd547b452a0afc537811e889fbcfe8f502e5de2188b2506fa047",
     "standard": "1000px",
     "width": 1000
   },
@@ -324,8 +324,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-e_kl09_unit07-mediation-news-article.pdf": {
-    "pdf_sha256": "d6b858a14314bc6bcc9194a38e676b68ca5cff53f4f03e1e378b13bb53a037c8",
-    "png_sha256": "34d1120fe9eb279a947b00635cd11b2f0ccbc4596219db87b7527275d658ce24",
+    "pdf_sha256": "289fbfb4fe97526922c86e65b97b96b6cb870f639c6d120a0fc52c98b2564c1b",
+    "png_sha256": "3f97adc78ab9ad1fff2a4740c5ed1033cbf87930d2659510b301b8ffe47c5129",
     "standard": "1000px",
     "width": 1000
   },
@@ -408,8 +408,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-e_kl10_unit09-youth-protest-movements.pdf": {
-    "pdf_sha256": "a9c882da5bbeeea1d13a4cc73e8e1f2968f76a1b5b72cb21eec309baf1e6501d",
-    "png_sha256": "d9b41e10aee5b37619a68897d6e2a1d9d39364ca5f81094e33a275b6f2dee28f",
+    "pdf_sha256": "8b0dafd079f170ab9b06d1d64340015debfc0c3081c1c53697a58308ce55c701",
+    "png_sha256": "7914944d731e3a94bdc060f81f2d7896543be28ada55b7d96fb4380e67516a6d",
     "standard": "1000px",
     "width": 1000
   },
@@ -528,8 +528,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-e_kl12_unit05-political-discourse.pdf": {
-    "pdf_sha256": "862f51d24ee1fee47adb54ec45c4eca8e0c8c100b3bc24fd087db97ee88438bc",
-    "png_sha256": "51106091d282ba657b28a54cbbc149a134a36d8818784ba688cd4be59656be7b",
+    "pdf_sha256": "a4fde9293e3b36976b44178604f977b4a2cd0c0b8ff0eea93cf1af7a35f433af",
+    "png_sha256": "5580f53ca35078a24c6a6e627c7cf61221d65d3064d3cee741565cc3be994a60",
     "standard": "1000px",
     "width": 1000
   },
@@ -612,8 +612,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-e_kl13_unit07-the-abitur-essay.pdf": {
-    "pdf_sha256": "6cb82e5494ac8df169d1afdf1e062b66caad7350da2755908cf9c26cc9a31ac0",
-    "png_sha256": "e43d50ae85162e1dafa4adb2e8138c50b5353961dc012b7662835a2d378a5e11",
+    "pdf_sha256": "d2acb64326c8768d20c4b9fe627c1eb64ad8431c1653fb04188da07f267e8d6d",
+    "png_sha256": "4febfecd07cf0a023a8f8b3535e234b79edeed47deb4c385496eba1a6d9116b5",
     "standard": "1000px",
     "width": 1000
   },
@@ -636,14 +636,14 @@
     "width": 1000
   },
   "static/materials/presentations/track-e_kl13_unit11-issue-framed-debate.pdf": {
-    "pdf_sha256": "fda180db6e0d9f96a92912fadaa8f619a0c407917608e07ed68db9071d17fba8",
-    "png_sha256": "ed539320bbe399ae4e869c46bbef22cff1dc970cc7dc38245a99e824fef7111d",
+    "pdf_sha256": "bcaa74bab0577754f8d1e1897e396184c1ee4516c5426c1ed2ebfdb7fc23fc2b",
+    "png_sha256": "663ea7c2579f30c078e5e1cc0a8b88620f45ba3d14c897c6d4c0c098ecca351b",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-e_kl13_unit12-year-review-and-handover.pdf": {
-    "pdf_sha256": "c79862ece753052b4a92a45d316132b26b6d52766214f066f4e0985c092aad6f",
-    "png_sha256": "3674a4c669b8d35dc51a0345cc0f9aaeb0fca1163d919ec14a9dd1b4f750aad9",
+    "pdf_sha256": "621986ef0898006b47c4c54003cd6d538023c2abde6111a51e9be1454c359ca8",
+    "png_sha256": "589f16a7edcbc07c45b3ffaefb5989b5624f392fad50522225d6e300f7789bff",
     "standard": "1000px",
     "width": 1000
   },
@@ -654,8 +654,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm_kl05_unit02-my-family.pdf": {
-    "pdf_sha256": "57116d6dbafb73da8c84da123ae196984f4e7c1c43c1cebae6dfbe9586ccce5f",
-    "png_sha256": "82d6685ac4e65f302ccf9a3fdf729ef48ef5d2841184bcdb1f58d655a0522ca3",
+    "pdf_sha256": "748201e8205e61f0403f93cbdd1a0ad85936ad875edccf109418d6aa3b0b3589",
+    "png_sha256": "882b66042479403dff2e13eef9aea19b3188615971a6d006cf9eb7c9107d30e7",
     "standard": "1000px",
     "width": 1000
   },
@@ -732,8 +732,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm_kl06_unit03-in-the-city.pdf": {
-    "pdf_sha256": "6834263bc4d57b07838686e168ea0dbbd25b8bcfa616671dffde481ae98254c7",
-    "png_sha256": "518f3ad549ec43669e53daef52e9e0d1763f4a2e92a6e57ff44167fd48f42112",
+    "pdf_sha256": "e2d5b13ca0e058ab3edb531c2c0aab59856f3294f8803c1bdec5c6a7968f6830",
+    "png_sha256": "98f6f702a9a97e5d4b11cde4aa5bf6adcd1e0631e317f5b82951ce160601a6be",
     "standard": "1000px",
     "width": 1000
   },
@@ -924,8 +924,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm_kl08_unit11-public-speaking.pdf": {
-    "pdf_sha256": "31c8514e9f6bdfa33f70fa439b4b650b8e61b858694e90d333849f91cbbb8d00",
-    "png_sha256": "5ba1d5b34c5543d3d1cc7a777ae18ba062cfb32a1bbe01c5a257b8107a52b21b",
+    "pdf_sha256": "3e79605148e4444d4ef18e7e68b3b07fcc7daa0d1e67dfb9d55abb6b2aa847b3",
+    "png_sha256": "be9eadb06b445bf11421ddab473b77995c80c548754bf4e845f23b4c425a97f3",
     "standard": "1000px",
     "width": 1000
   },
@@ -972,8 +972,8 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm_kl09_unit07-mediation-news-article.pdf": {
-    "pdf_sha256": "9c47bae94048c98fe3ddc7b449af955c85a88e797483addd08fea15a09f71ddb",
-    "png_sha256": "2305d80381683393744fe6747e3abdc1f52d1343af722a4583af571be4b34107",
+    "pdf_sha256": "f8f84041bf69497e7d7c5a2c147ff087eedd9843ab83619b219c072a083ea2fe",
+    "png_sha256": "d5c6d142bcba14ea2c3c026a26aeb47d6b68c0d18262547602678028381fdac5",
     "standard": "1000px",
     "width": 1000
   },
@@ -1056,14 +1056,14 @@
     "width": 1000
   },
   "static/materials/presentations/track-gm_kl10_unit09-youth-and-the-future.pdf": {
-    "pdf_sha256": "f8c46c1a3ae22ce4e8ba2f552f264fccb666965a69982d4f3aa9456b00fdb7d9",
-    "png_sha256": "1c8fc0a74fbe7dfd8bf5b4354cadfc7d113e255624352075447d4823d68d2170",
+    "pdf_sha256": "4242fdaf341d21f99703c3b5c0e38ce86caa77872d32975bfdbb7ad4d38f485f",
+    "png_sha256": "08b28eed09f7f56f78edd8f3ba6acb9614c8be3a5219a4c9c737e9fd8a2b1faf",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/presentations/track-gm_kl10_unit10-project-and-presentation.pdf": {
-    "pdf_sha256": "97d342d1320510389186ba3080fea301f56cfe8bfed4d3399b3f09b059e6ed6f",
-    "png_sha256": "e11f59894a23848eae747ad8bcc7618ea681b145b5aad64305727bbba4bfac4c",
+    "pdf_sha256": "49d67679f6c9328c08ff52b08239df998f5da2ebae665206c2078db1bcca5bba",
+    "png_sha256": "c04f8e5bed92e66d2bf1d37c89e168cdcf679811f240729d23737308cab5285c",
     "standard": "1000px",
     "width": 1000
   },
@@ -1092,14 +1092,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl05_unit02-my-family-teacher.pdf": {
-    "pdf_sha256": "5166b6198bfa7abbc5a497d0a7b3163446815ee04dbb739f7daf7be200a6e454",
-    "png_sha256": "038452b184c0c09c493e153e5fcd30ee5e095e41b78226e1a1776a739d701b5b",
+    "pdf_sha256": "5cf5612e51a25bd6b53a2000f72c31e45aeca2e1828dc9f2ca8227fb3df11bbb",
+    "png_sha256": "97d42c6e598cd147334741e28d3125ff0a6eaf329947fb00a5d2dfae82f577ba",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl05_unit02-my-family.pdf": {
-    "pdf_sha256": "c8e6a48a29e4e16f490f68167573aa5e6b526383dc312d6bed5508cda27cddec",
-    "png_sha256": "275b88d3d7e5ff4919ef518df48c39025d38386d47824539eb8051fef16307ed",
+    "pdf_sha256": "7c7a56a1430f6f3bbb3da51f597bd43c716428302e749716e616522c393f09a9",
+    "png_sha256": "bb94ff1f4b8e85e58e0c086ac0d54880be36d10548399599cf3a0613df567e20",
     "standard": "1000px",
     "width": 1000
   },
@@ -1248,14 +1248,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl06_unit03-in-the-city-teacher.pdf": {
-    "pdf_sha256": "52d94b6ac135a84aca53d9b155609d8483e1cdd1939469156c2ee449f32b109e",
-    "png_sha256": "4a434ec7a9e77cb5d77de33a9172e834784ef6c2749cd497ddefc16e254544b5",
+    "pdf_sha256": "c7961bb8356c50d9fb3d1d2aa009d12a497b78924fcde2038264c1400f2ba33c",
+    "png_sha256": "e9dea46dc42e86bfedd4ef92053954181a89fade91038043e81bb89f72a62dd6",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl06_unit03-in-the-city.pdf": {
-    "pdf_sha256": "22eadce3126b81ffaa3ef0a91d5feb5c0db3cde8567b9573f6b6d19bc3f4e4ab",
-    "png_sha256": "d8a9ce69c9f9e1a562c862653a2bb892c3d0fe23f568670576664105e64b5b6b",
+    "pdf_sha256": "ce7d507b923e4ada9f29aa892ea811676cc66c3a97063208be137d509e29b949",
+    "png_sha256": "dfff3d083dd465df47ded090402f56da7167d3a7aa493939c3fc005f9b1c5e8f",
     "standard": "1000px",
     "width": 1000
   },
@@ -1632,14 +1632,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl08_unit11-public-speaking-teacher.pdf": {
-    "pdf_sha256": "0f517965599da66335c77f42b0a6c8dec997daab5a0a47450a72c4389372b5f8",
-    "png_sha256": "a62b2e7d7e3c3200068f1925902e7df9db1e3e095fe4b1a558ae0daa8c51590b",
+    "pdf_sha256": "5fb78514a1c23f335d61a8394f5e252b06e132e192ab5dff55a9afb3e2e618e5",
+    "png_sha256": "c0a75947cfa9a0a0baf02024727ad9e6b7786c0813996d7eeb95141461058416",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl08_unit11-public-speaking.pdf": {
-    "pdf_sha256": "55463ef0f3c49f282b02a0124f5c2828c89c8da063c320e0012be5459cedca99",
-    "png_sha256": "283981e69c5f4be085b26fdfe522d6fec4fc730eeb35a01fcce747d1fc1f70f8",
+    "pdf_sha256": "201c5eca93187fff4a75afa6b958bde4bff0808ed1141ed742687114d7167b6b",
+    "png_sha256": "9aa77adc5e095833658f2f34c7315596fba6a18b7353cf32a8abc996421b6cd5",
     "standard": "1000px",
     "width": 1000
   },
@@ -1728,14 +1728,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl09_unit07-mediation-news-article-teacher.pdf": {
-    "pdf_sha256": "7f938437be1fd4ded4ea053e93bf6c82ccf96ae3bb08c48320fe67a81e3f884f",
-    "png_sha256": "380214d55e8d90709f05749e06bd939b6f69607578c7bbd632426ef838636644",
+    "pdf_sha256": "a747ac4bddeb7c547596b8630a6e7072b845068ed4b80541afce9176a7e318d0",
+    "png_sha256": "5236dc0176b3bb854b1b2f1cee8405dd54db2b83ecb92c716eee70b999def76d",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl09_unit07-mediation-news-article.pdf": {
-    "pdf_sha256": "c24fd7211533a82ae1356f4eb70f2b71b9cb9f0fc7c53f94dd535ca2ecbf88c4",
-    "png_sha256": "4b7495c8f574e718391b775ef301fb6bd278eaf41abd45cddd7f4161d43c1bbe",
+    "pdf_sha256": "f4087d656e05f5bcc2629a438ce3888c1bf370fdbbf437d4d5d5bee1190a0c0c",
+    "png_sha256": "223f73a9542a271c7f1fcfa3ec319944f5ddfa1da05272c367552d205f29c703",
     "standard": "1000px",
     "width": 1000
   },
@@ -1896,14 +1896,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl10_unit09-youth-protest-movements-teacher.pdf": {
-    "pdf_sha256": "3f2b33dc2b77a2ec8f4660d5d674b429e3142981fb54525d9267bccbe1562410",
-    "png_sha256": "10979ae9b66b90bbfb6f096ecec3b580eb96da89c79ee54017f58db5c3b55657",
+    "pdf_sha256": "4a0034aa011dc421f2dc183736db45d165070e3f85357caec8230693fd594d3d",
+    "png_sha256": "4a52fb4746078926608775d2e7f3fab9d3638d0be009ff1235e05c865aa45886",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl10_unit09-youth-protest-movements.pdf": {
-    "pdf_sha256": "d537cce4bc6ebeb0d38e340b49ae9b82da7e1be1b7ef489ad6cb74982d780fa7",
-    "png_sha256": "3524d1a3e40f1808db34e8eb168316a1f98e1a1d3d3e51378ead055d79e7d224",
+    "pdf_sha256": "5269f82ac90f5defe0ec6aabae2aec01f57b584c0825bbef2485abadb758dcfd",
+    "png_sha256": "b4b679779d6767d2807dffdd0aece6d90172ce1f477deba63d67a82437ce3374",
     "standard": "1000px",
     "width": 1000
   },
@@ -2136,14 +2136,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl12_unit05-political-discourse-teacher.pdf": {
-    "pdf_sha256": "60438c75f0952fb86d27904866bab6eb72d8ffacc03a59122529d510b09104af",
-    "png_sha256": "6248404d712434af60b12bdeff0c3cbcd935cb18c6f2f98201aca36f84ffda7d",
+    "pdf_sha256": "c7e4ae91e59f60497761ca70cdd054d8b62c5d6dec244b6943b0df09ebc3d8b3",
+    "png_sha256": "aed0f1b61253494627fb6353a878bb050012a4e5914b3753678f4a17c99b996f",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl12_unit05-political-discourse.pdf": {
-    "pdf_sha256": "c638a6f1abd47773e3bc3be130ef7b85123dd630a53a1299855d6a52c85686ad",
-    "png_sha256": "bfd3f473ef454c1b9fd14942f74a289ce6a944f39c3abc9c4ee604772cbe5108",
+    "pdf_sha256": "8d3ed57a9188e7b447a3fde3d455b4c2395eb96670bfe1b9b6bd7cc775a19411",
+    "png_sha256": "235477a298f7aa7a6bcc228e4c297a2921c41ecf872099d88b8829cfdac119c2",
     "standard": "1000px",
     "width": 1000
   },
@@ -2304,14 +2304,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl13_unit07-the-abitur-essay-teacher.pdf": {
-    "pdf_sha256": "29da8c3b7f0aba26e9e8d85ced45054eac4462caef45583ca61abf9fd9a0e46a",
-    "png_sha256": "7fcd18a1f4498477b35aaff986be828a2c45c698d97603187c4c441a6c29ea8f",
+    "pdf_sha256": "4885581781c885b01a98b5d36288d397761956121127d1d3b00cc310ff6c7205",
+    "png_sha256": "216cdf2ee1a7918e8b45a2fe51a3a3d405d539f90c29005cfeb8758dec9fb8f7",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl13_unit07-the-abitur-essay.pdf": {
-    "pdf_sha256": "8b761a8a1fbd6733e9c4fa8c4e231af3414b1414ec05d19143ba8ade4db0bbc7",
-    "png_sha256": "e2dd89f45af32cff30a84bbfc2e158d59b3b9906461bbe7b4f2fefabf6dfa261",
+    "pdf_sha256": "38ab06fb83ee8eadcdbcb6b44e7b21113925a4b56c6685a988244e68f443e2c2",
+    "png_sha256": "4d2db6de2850201d7f4734621292c9ab7ddec0026da152e58ff46ad45f607cb0",
     "standard": "1000px",
     "width": 1000
   },
@@ -2352,26 +2352,26 @@
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl13_unit11-issue-framed-debate-teacher.pdf": {
-    "pdf_sha256": "b8fbc2b58370d05510308580ea2d986ca6900f9e02e139476d6cdf3bec191334",
-    "png_sha256": "6dbefda5d64265c000a393dc0d0d3a869d85950c70b1a8b6bc70b1d63f623abd",
+    "pdf_sha256": "f3b5875a0db6880faf706d895715e6e27c7d9776b2a4e6b76aaa9650e0c097d1",
+    "png_sha256": "d7b77940a51c24e1161261629d0cab5f349256d7e0d882eaf38f07e9ea21a4c7",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl13_unit11-issue-framed-debate.pdf": {
-    "pdf_sha256": "c2e878f7f4b6c187d4c61477c903068d8789e66afd6afc8d12f4fe15f9c96014",
-    "png_sha256": "bae4eba251ff82f1ac26d52c023586851d94453322edc3f5380719521b75ca04",
+    "pdf_sha256": "37c88433781966e72d14d2ae27a25eb69c63475f59e871021063b080d994f48a",
+    "png_sha256": "f7f753f23bc04d204153388b7565b29fbbb9ff0922c712506615f3964f8a5876",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl13_unit12-year-review-and-handover-teacher.pdf": {
-    "pdf_sha256": "4e720a2dea268532cbeb08d50d4b1ebc7250a7c41e4a7d91f6edf678883c17c8",
-    "png_sha256": "d4234393631ab60d54163f2df5d6dc4fc15af1d058d99dbd2d5acdc313a0e960",
+    "pdf_sha256": "09e64b2ca72a7a14e87b0cc9518bb45c938d7e1246575c1beae4ffc9de8c74ab",
+    "png_sha256": "b3c47eb9f60d042fbd74e15430fad1b2ac49745a550c57fd2949869d8215b2ce",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-e_kl13_unit12-year-review-and-handover.pdf": {
-    "pdf_sha256": "f436f8c76d2299fa0c9663e804eb06f501703a4022ab8b2659b5c18f87a8ff84",
-    "png_sha256": "ac1e7aac30b510249eed4874b9874a3a88ec602a39b838aefa0a9ceec568013a",
+    "pdf_sha256": "622fa668b5a7167ea6601f6235bfd5c04da4f0c5b076208c2824552489347039",
+    "png_sha256": "5fc6b17f99178022af6eee22a06dfee793db450576577910c2e533379fe8840c",
     "standard": "1000px",
     "width": 1000
   },
@@ -2388,14 +2388,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl05_unit02-my-family-teacher.pdf": {
-    "pdf_sha256": "9774bf141bc4d7c717bcc544dc915e9d32d1aacf624c94ee784ae071bf3ddc8d",
-    "png_sha256": "241b3ca2acb8922d01199227aea1a4b08557971bf9082e1a50974d6d7a6bc3d9",
+    "pdf_sha256": "b1e293a437f946daffdab3331acd4e73ca28fe281d749c777949df55e4c203a8",
+    "png_sha256": "462b0fb36e64b69f917d276a39f393c23cabf80ca5b0d0314243c9a4fa450485",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl05_unit02-my-family.pdf": {
-    "pdf_sha256": "2b1971663d3df9e6513bd9f156ad7e2ca47de830e3a193435004f5cb125f35fd",
-    "png_sha256": "603a4c77e984bbc9db07059d52fec00b8f27b953908b73388dada315e7298b01",
+    "pdf_sha256": "94fd737e59cec133e3a657c5c93cc21d5c19059756d18030744f9a7588c6f8e0",
+    "png_sha256": "71644c8444088384506b6aea14a4e8d03999b5ea04133696e50848120df90227",
     "standard": "1000px",
     "width": 1000
   },
@@ -2544,14 +2544,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl06_unit03-in-the-city-teacher.pdf": {
-    "pdf_sha256": "a52e622187dae6f3d56d85f96396951132967079c3ad1caf5958d684bdbab87e",
-    "png_sha256": "4c8b01f4cca36578eed854bf7ae7764bcb142df20925e06c2351e72d67bf2558",
+    "pdf_sha256": "5973f30c247599caf3046c302c43ab6733001826a9935c6f3ee61c59bc4d63a1",
+    "png_sha256": "e7232980ce8b4476f16cc34146f4a086455e84a2b88ec92094ab8215c2d28460",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl06_unit03-in-the-city.pdf": {
-    "pdf_sha256": "0c8ebede33a62fa531ccbd969c92d05399fe5bdcc5878ec472b6f5ef29b2434d",
-    "png_sha256": "46976c394e835708b1d3bbcd04c0c0f622626ec4909630c18bf7c46c9db2bb6d",
+    "pdf_sha256": "186ec184d18965fb75919462b9fac59385190bcb1d75b81cf31c579aab2c1627",
+    "png_sha256": "3bccf705b4553f0b55837513088f25025fe77b9ed91a5e093193e4c18bf96fbf",
     "standard": "1000px",
     "width": 1000
   },
@@ -2928,14 +2928,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl08_unit11-public-speaking-teacher.pdf": {
-    "pdf_sha256": "c754e21ee421196a8712f255f358b93f8a7ca8fd2ecb26bf03b33fba6f56f9bf",
-    "png_sha256": "c053ce08cb59fbb1bd7317f83e03bcec5c59044718f047b0c8bc5eb04660d545",
+    "pdf_sha256": "f9c93814c4124e00baf983d5212d3695806f38048e8a3f8a0a0ef5002964e2f6",
+    "png_sha256": "fb8499700ed8dbcb5cb3efa6938cea522325933d495604a1fb76782ac03f80d4",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl08_unit11-public-speaking.pdf": {
-    "pdf_sha256": "fac4b6fea4a45f35bd608a3f682d1544cf615b081bcf0d003f718fd6fe4bd24e",
-    "png_sha256": "b62c5f8cafd8a0c7a5443157e5b5f2f1d01c443a9c0baac3ebd6aded10ba4504",
+    "pdf_sha256": "e8049ccbfd3f66f55475b55eada49b4570e572237ccbf01656a6282726c84ec1",
+    "png_sha256": "384a755b1dd66555bd23649dfa12a4f68bc90e0b7610d7737bd22ff32887ae0d",
     "standard": "1000px",
     "width": 1000
   },
@@ -3024,14 +3024,14 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl09_unit07-mediation-news-article-teacher.pdf": {
-    "pdf_sha256": "a972b9e1f2a401416a8e14fd0af249ed2e691bc8392ce544c51602dffabf0eb7",
-    "png_sha256": "0fd53580e6ecf8ffa537926854dcd65eaaab7b8ab07f6431da8e6944ececf6a1",
+    "pdf_sha256": "84849d8ffee8ec7d97399b1a3c780ef48dc32553d4200b5519602aab0a0eeea2",
+    "png_sha256": "0a7238d0a7ae6adbe27b6083e2a9a40197c8854163765701d16f794ab0443806",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl09_unit07-mediation-news-article.pdf": {
-    "pdf_sha256": "de3c8b9dd035754d055f6041229b583ff8fe3b504e23b1cd2bdfc3e0ab2df738",
-    "png_sha256": "5dc4c2b9595b78526ad0d3d5d3e19721e787dd3bbded61d5a30df0100c17d3f9",
+    "pdf_sha256": "b61fc694fdb797bec302ff29b9b1b027b40c2f0fd55211efc39951d7dc0b9293",
+    "png_sha256": "efd22b170cbe94d0d5522fb690965cbc9b865e8c89663b6989bd2db0d4a6dcb5",
     "standard": "1000px",
     "width": 1000
   },
@@ -3192,26 +3192,26 @@
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl10_unit09-youth-and-the-future-teacher.pdf": {
-    "pdf_sha256": "16b2d68d30c0ba8907993ce62ae84bb70bca5d148c8e73166a31d9d17082307b",
-    "png_sha256": "09e699136dc2f74d0e00df444dd11af2b8a22482a453ba5a681dd94e3702d679",
+    "pdf_sha256": "9f1a6f4bfc4db1ed5c1dec028116bbad6e4b7ab30fd11d2ed5c4f3eaf3201066",
+    "png_sha256": "7a67ce76067695db6aa7cbfd19e9636a3d54accbcccef38b140106a3e08a7e29",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl10_unit09-youth-and-the-future.pdf": {
-    "pdf_sha256": "23a1fd95e170d3b7791c5d27ac26dd18380138986f38ddaa6f52eb908b76710e",
-    "png_sha256": "7bdfe7e6780ce578f0bac59a738365e95b26e12668fc694d4d2006c218ef97d1",
+    "pdf_sha256": "cb8c213690b4905422a14dabbe479498f2c4539838afa24178bcc1dfdff661b4",
+    "png_sha256": "532f05deec4ed117ee8175a17dc4d1184f735a6125388734525663dbdc54b140",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl10_unit10-project-and-presentation-teacher.pdf": {
-    "pdf_sha256": "01409849baa6c60b9f6f8dfbac7020ffb92add1f292e026ca37b1a085268e796",
-    "png_sha256": "1adbe68714266954ac71c2a48b742f8dd83040f57253335f567f133dc977f099",
+    "pdf_sha256": "479af8bd7de6f8e3d14c81b072f259d8efc97d54930f485f56139db1199e002e",
+    "png_sha256": "fdb4ac6de68e760bbc9b3710599d4c7604ba4e93b87ff2dcf46c54cc0db3356f",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/track-gm_kl10_unit10-project-and-presentation.pdf": {
-    "pdf_sha256": "63b70b7193f472bf38c7bc26ac613b403035921d478099d666e29ecce9f6f9e5",
-    "png_sha256": "7978235da5940256a9fb7ec6af3723dba4e21e9b44f1e0cdda2f083d2f5a7579",
+    "pdf_sha256": "5d277af910967870016787193be5b7a5c5dbccdeda57792ea2d62117cf58eac5",
+    "png_sha256": "916cf02bc8f4e03980c43a254067b6794376234a2bf68448b9a075d22c406933",
     "standard": "1000px",
     "width": 1000
   },
