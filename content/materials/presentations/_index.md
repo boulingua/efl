@@ -6,5 +6,5 @@ description: "Per-Unit slide decks across the EFL curriculum."
 material_kind: "presentation"
 ---
 
-Slide decks for every Unit. Filter by track, Klassenstufe, or Niveau,
-or type into the search box to narrow by title.
+Each Unit has a slide deck. Filter by track, Klassenstufe or Niveau.
+To find a specific title, enter it in the search box.

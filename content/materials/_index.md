@@ -9,11 +9,11 @@ outputs:
   - network
 ---
 
-Browse the teaching units and their committed PDF slide decks and worksheets.
-Filter by material type, course or tag, or search for a title. The list works
-on phones; the graph provides an additional view on larger screens.
+Each teaching unit is listed with its published PDF slide deck and worksheet.
+Filter the list by material type, course or tag, or search by title. The list
+is available on phones. Larger screens also display a graph.
 
 [All presentations](presentations/) · [All worksheets](worksheets/)
 
-The files remain under educational review. Their presence does not establish
+Educational review of the files is ongoing. Publication alone does not establish
 curriculum conformance or classroom approval.

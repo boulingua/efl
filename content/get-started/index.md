@@ -8,42 +8,40 @@ aliases:
 
 ## Find your course
 
-Choose a [level from A1 to C1](/cefr/) for a course independent of school year. Start with one illustrated worksheet and compare your answers with the key after your first attempt. You can also use [boulinguaLab](https://github.com/boulingua/boulinguaLab) to work through the digital forms.
+For a course independent of the school year, select a [level from A1 to C1](/cefr/). Complete one illustrated worksheet before comparing your first attempt with the answer key. The digital forms are also available in [boulinguaLab](https://github.com/boulingua/boulinguaLab).
 
-For a school course, pick a track and a year group ("Klassenstufe"). Each course
-landing page introduces the year's recurring cast (the named
-characters who reappear across Units), shows the twelve Units as a
-card grid, and links to the schedule.
+For school courses, select the track and year group ("Klassenstufe"). The
+course page displays the twelve Units as a grid of cards, links to the
+schedule and introduces the characters who recur throughout the year.
 
-- **Track G+M (Kl. 5–10):** grundlegend + mittleres Niveau, two
-  Niveaustufen taught alongside each other. Use the *G* variant for
-  Hauptschul-bound students, *M* for intermediate secondary certificate ("Realschulabschluss")-bound
-  students. Many Units include both stimulus levels in one slide
-  deck so a mixed classroom uses one source.
-- **Track E (Kl. 5–13):** erweitertes Niveau through school-leaving examination ("Abitur"). From
-  Klasse 11 onwards, Units are tagged either *E-BF* ("Basisfach") or
-  *E-LF* ("Leistungsfach").
+- **Track G+M (Kl. 5–10):** The two Niveaustufen (grundlegend and
+  mittleres Niveau) are taught together. Use *G* for pupils working towards
+  the Hauptschulabschluss and *M* for those working towards the intermediate
+  secondary certificate ("Realschulabschluss"). In many Units the same slide
+  deck contains material at both levels for use in mixed classes.
+- **Track E (Kl. 5–13):** The erweitertes Niveau extends to the school-leaving
+  examination ("Abitur"). From Klasse 11 onwards, the Unit labels distinguish
+  *E-BF* ("Basisfach") from *E-LF* ("Leistungsfach").
 
 ## Use a Unit in class
 
-Every Unit follows the same five-step shape:
+Each Unit comprises five steps.
 
-1. **Activate** — warm-up that surfaces prior knowledge.
-2. **Input** — the target text, transcript, grammar focus, or worked
+1. **Activate** — recall what is already known about the topic.
+2. **Input** — examine the target text, transcript, grammar point or worked
    example.
-3. **Practise** — guided exercises with answer key.
-4. **Produce** — open task: speaking prompt, writing, mediation.
-5. **Reflect** — self-assessment against the Unit's Can-do
+3. **Practise** — complete the guided exercises and consult the answer key.
+4. **Produce** — respond to an open speaking, writing or mediation task.
+5. **Reflect** — assess your own progress against the Unit's Can-do
    objectives.
 
-A typical session uses the slide deck (Reveal.js) for delivery and
-the HTML article for follow-up reading. The slides include speaker
-notes with timing estimates, transitions, and Niveau-aware
-differentiation prompts.
+The Reveal.js slides are typically used in class and the HTML article for
+subsequent reading. The speaker notes provide time estimates, transitions
+and suggestions for adapting the tasks to each Niveau.
 
 ## Use the four downloads per Unit
 
-Every Unit's "Downloads" callout links to four artefacts:
+The "Downloads" section of each Unit lists four items.
 
 - **Unit article (HTML)** — the page itself.
 - **Slide deck (HTML)** — the Reveal.js companion.
@@ -54,19 +52,19 @@ Every Unit's "Downloads" callout links to four artefacts:
   (Kl. 11–13) with answer key and rubric, attributed and
   watermarked.
 
-Article and slides are live web pages; worksheet and exam are PDFs
-for offline use and copying.
+The article and slides open as web pages. The worksheet and exam PDFs
+can be used offline and copied.
 
 ## Plan a unit cycle
 
-Each Unit is sized for ~3 weeks (so 12 Units fill ~36 teaching weeks
-of a BW school year). The class test ("Klassenarbeit") at the end is the assessment
-event. For Track E Kl. 11–13, the school-leaving examination ("Abitur")-format task at the end of
-each Unit can be used either as a Klausur or as a low-stakes
-practice run before the actual school-leaving examination ("Abitur").
+Allow ~3 weeks per Unit, corresponding to ~36 teaching weeks for 12 Units
+in a BW school year. The class test ("Klassenarbeit") at the end of the Unit
+serves as the assessment. In Track E Kl. 11–13, the final task follows the
+school-leaving examination ("Abitur") format. It can be used as a Klausur
+or as low-stakes practice for the school-leaving examination ("Abitur").
 
 ## Adapt for your school
 
-Materials are CC-BY 4.0 — fork the repo, adapt the YAML curriculum
-outline, and re-render. The `_resources/` folder holds the structured
-Bildungsplan map; everything else flows from there.
+The materials are licensed under CC-BY 4.0. Fork the repository, adapt the
+YAML curriculum outline and render it again. The structured Bildungsplan
+mapping in `_resources/` provides the basis for the remaining material.
