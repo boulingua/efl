@@ -1,0 +1,7 @@
+overrides:
+  - path: layouts/_partials/head/extensions.html
+    reason: Prevent a second counting request before the page address is checked.
+    destination: Shared kit head partial after the reading-address check is integrated.
+  - path: layouts/_partials/vgwort/pixel.html
+    reason: Share only canonical reading paths and keep the fallback private.
+    destination: Shared kit pixel partial after canonical and query URL tests pass.
