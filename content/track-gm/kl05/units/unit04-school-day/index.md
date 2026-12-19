@@ -194,4 +194,4 @@ links to the next Unit.
 ## Further reading / listening
 
 - BBC Learning English — *Telling the time*. <https://www.bbc.co.uk/learningenglish>
-- LearnEnglish Kids — *School subjects vocabulary*. <https://learnenglishkids.britishcouncil.org>
+- LearnEnglish Kids — *School subjects* word game. <https://learnenglishkids.britishcouncil.org/grammar-vocabulary/word-games/school-subjects>

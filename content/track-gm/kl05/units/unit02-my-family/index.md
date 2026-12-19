@@ -215,5 +215,4 @@ sentences.
 
 - BBC Learning English — *English in a Minute: Family*.
   <https://www.bbc.co.uk/learningenglish>
-- LearnEnglish Kids — *Family Tree*.
-  <https://learnenglishkids.britishcouncil.org>
+- LearnEnglish Kids — *Family* word game. <https://learnenglishkids.britishcouncil.org/grammar-vocabulary/word-games/family>

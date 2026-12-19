@@ -205,4 +205,4 @@ links to the next Unit.
 ## Further reading / listening
 
 - BBC Learning English — *Around the house*. <https://www.bbc.co.uk/learningenglish>
-- LearnEnglish Kids — *My House* song. <https://learnenglishkids.britishcouncil.org>
+- LearnEnglish Kids — *Animal house* song. <https://learnenglishkids.britishcouncil.org/listen-watch/songs/animal-house>

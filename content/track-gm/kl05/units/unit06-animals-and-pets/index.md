@@ -190,4 +190,4 @@ links to the next Unit.
 ## Further reading / listening
 
 - BBC Earth — *Mammal fact files*. <https://www.bbcearth.com/factfiles/animals/mammals>
-- LearnEnglish Kids — *Pets vocabulary*. <https://learnenglishkids.britishcouncil.org>
+- LearnEnglish Kids — *Pets* word game. <https://learnenglishkids.britishcouncil.org/grammar-vocabulary/word-games/pets>

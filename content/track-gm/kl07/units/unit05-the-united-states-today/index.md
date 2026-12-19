@@ -317,7 +317,7 @@ text to push against the temptation to write a generic America.
 
 - BBC News — *US & Canada* section (short articles for
   upper-Niveau-M readers). <https://www.bbc.com/news/world/us_and_canada>
-- The New York Times — *The Daily* podcast extracts.
-  <https://www.nytimes.com/column/the-daily>
+- The New York Times — *The Daily* on Apple Podcasts.
+  <https://podcasts.apple.com/us/podcast/the-daily/id1200361736>
 - VOA Learning English — short news pieces with audio.
   <https://learningenglish.voanews.com>

@@ -20,7 +20,7 @@ along the way.
 - **Scott Thornbury** — for vocabulary, lexical approach, and the
   habit of starting from learner language. <https://scottthornbury.wordpress.com/>
 - **Paul Nation** — for the data behind vocabulary teaching.
-  <https://www.wgtn.ac.nz/lals/about/staff/paul-nation>
+  <https://people.wgtn.ac.nz/paul.nation>
 - **David Crystal** — for keeping language description honest and
   alive. <https://www.davidcrystal.com>
 - **Council of Europe — CEFR Companion Volume** — for the Can-do

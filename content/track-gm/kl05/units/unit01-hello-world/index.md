@@ -231,5 +231,4 @@ brother?*).
 
 - BBC Learning English — *Beginners* introductory videos.
   <https://www.bbc.co.uk/learningenglish>
-- The British Council — *LearnEnglish Kids: Hello*.
-  <https://learnenglishkids.britishcouncil.org>
+- LearnEnglish Kids — *Hello, hello, hello* song. <https://learnenglishkids.britishcouncil.org/listen-watch/songs/hello-hello-hello>

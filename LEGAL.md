@@ -32,7 +32,7 @@ vgwort_pixel: "vg08.met.vgwort.de/na/<32-hex-token>"
 
 ### Workflow
 
-1. Token aus [VG Wort T.O.M.](https://tom.vgwort.de/) ziehen —
+1. Token aus [VG WORT – Urheber und Verlage](https://vgwort.de/portale) ziehen —
    eine Marke pro Werk, nicht wiederverwenden.
 2. Mindestens **1.500 Zeichen** Text (METIS-Standardverfahren).
 3. Token in die Frontmatter eintragen, neu rendern.

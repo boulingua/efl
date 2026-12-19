@@ -201,4 +201,4 @@ Write two short self-introductions in Frida the fox's voice: one for meeting the
 ## Further reading / listening
 
 - BBC Learning English — *Beginners*. <https://www.bbc.co.uk/learningenglish>
-- British Council — *LearnEnglish Kids: Hello*. <https://learnenglishkids.britishcouncil.org>
+- LearnEnglish Kids — *Hello, hello, hello* song. <https://learnenglishkids.britishcouncil.org/listen-watch/songs/hello-hello-hello>

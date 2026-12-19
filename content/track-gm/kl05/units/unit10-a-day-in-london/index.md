@@ -192,4 +192,4 @@ links to the next Unit.
 ## Further reading / listening
 
 - VisitLondon — accessible city overview. <https://www.visitlondon.com>
-- British Museum (free) — <https://www.britishmuseum.org>
+- Visit London — [British Museum visitor information](https://www.visitlondon.com/things-to-do/place/285709-british-museum).

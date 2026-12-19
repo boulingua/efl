@@ -199,4 +199,4 @@ links to the next Unit.
 ## Further reading / listening
 
 - BBC Learning English — *In the cafe*. <https://www.bbc.co.uk/learningenglish>
-- LearnEnglish Kids — *Food and drink* games. <https://learnenglishkids.britishcouncil.org>
+- LearnEnglish Kids — *Food 1* word game. <https://learnenglishkids.britishcouncil.org/grammar-vocabulary/word-games/food-1>
