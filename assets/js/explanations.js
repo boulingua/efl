@@ -2,7 +2,7 @@
 // the lesson markup, answer logic, links and form values intact.
 (() => {
   "use strict";
-  const config = {"source": "en", "course": "en", "version": "b7880dde44", "reference": true, "mixed": false};
+  const config = {"source": "en", "course": "en", "version": "621134521b", "reference": true, "mixed": false};
   const root = new URL("../", document.currentScript.src);
   const preference = "boulingua.explanations.v1";
   const label = {
@@ -99,6 +99,8 @@
     }
     const token = normalize(item.original);
     const value = dictionary && Object.hasOwn(dictionary, token) ? dictionary[token] : null;
+    // Leave the learner's English examples and gap fills intact.
+    if (!key && node.parentElement.closest("article") && /_{3}/.test(token)) return;
     const result = value ? item.original.replace(/\S(?:[\s\S]*\S)?/u, () => value) : item.original;
     if (result !== text) {
       if (key) node.setAttribute(key, result);
