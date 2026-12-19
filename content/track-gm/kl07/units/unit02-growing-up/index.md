@@ -344,10 +344,10 @@ written piece (*"because we moved further from the bakery"*).
 
 ## Further reading / listening
 
-- BBC Learning English — *6 Minute Grammar: Used to*.
-  <https://www.bbc.co.uk/learningenglish/english/features/6-minute-grammar>
+- British Council — *Past habits with used to and would*.
+  <https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2-grammar/past-habits-used-to-would-past-simple>
 - Roald Dahl — *Boy: Tales of Childhood* (extract). A model of
   remembering childhood with concrete detail and gentle humour.
   <https://www.roalddahl.com>
-- BBC Bitesize — *Comparative and superlative adjectives*.
-  <https://www.bbc.co.uk/bitesize/topics/zhfygdm>
+- British Council — *Comparative and superlative adjectives*.
+  <https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/comparative-superlative-adjectives>

@@ -291,10 +291,10 @@ take it offline.
 
 ## Further reading / listening
 
-- BBC Bitesize — *First conditional*.
-  <https://www.bbc.co.uk/bitesize/topics/zhfygdm>
+- British Council — *First conditional*.
+  <https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/conditionals-zero-first-second>
 - Childline (UK) — short articles on friendship and falling-outs.
-  <https://www.childline.org.uk/info-advice/friends-relationships-sex/friends/falling-out-friends>
+  <https://www.childline.org.uk/info-advice/friends-relationships-sex/friends/friendship-problems/>
 - The Guardian — *Dear Mariella* / advice columns at A2/B1
   reading level.
   <https://www.theguardian.com/lifeandstyle>

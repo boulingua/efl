@@ -332,4 +332,4 @@ After the pair task, prepare a two-minute spoken argument responding to the clai
 - Samin Nosrat, *Salt Fat Acid Heat* — accessible chapters; clear
   English. <https://www.saltfatacidheat.com>
 - The Guardian — *Word of Mouth* food blog.
-  <https://www.theguardian.com/lifeandstyle/series/word-of-mouth>
+  <https://www.theguardian.com/lifeandstyle/wordofmouth>

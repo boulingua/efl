@@ -189,5 +189,5 @@ links to the next Unit.
 
 ## Further reading / listening
 
-- BBC Earth — *Animals*. <https://www.bbc.co.uk/programmes/genres/factual/natureandenvironment>
+- BBC Earth — *Mammal fact files*. <https://www.bbcearth.com/factfiles/animals/mammals>
 - LearnEnglish Kids — *Pets vocabulary*. <https://learnenglishkids.britishcouncil.org>

@@ -280,8 +280,8 @@ that schools are democracies. Keep the framing accurate.
 
 ## Further reading / listening
 
-- BBC News — short articles on UK schools and phone rules.
-  <https://www.bbc.com/news/topics/c95yzy7gvyzt/uk-schools>
+- Department for Education — guidance on phones in schools in England.
+  <https://www.gov.uk/government/publications/mobile-phones-in-schools/mobile-phones-in-schools>
 - The Guardian — *Education* opinion pieces.
   <https://www.theguardian.com/education>
 - UNICEF — *Convention on the Rights of the Child*, child-friendly

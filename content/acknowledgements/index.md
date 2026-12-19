@@ -14,7 +14,7 @@ along the way.
 ## Didactics and pedagogy
 
 - **Penny Ur** — for the discipline of staged tasks and
-  classroom-tested rationale. <https://www.cambridge.org/highereducation/books/a-course-in-english-language-teaching/>
+  classroom-tested rationale. <https://doi.org/10.1017/9781009024518>
 - **Jim Scrivener** — for the teacher's-eye view of what really
   happens in the room. <https://www.macmillaneducation.com>
 - **Scott Thornbury** — for vocabulary, lexical approach, and the

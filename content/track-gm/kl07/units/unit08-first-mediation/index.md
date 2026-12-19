@@ -318,7 +318,7 @@ information selection, not word-for-word coverage.
 
 - Goethe-Institut — Beispiel-Aufgaben language mediation (Sprachmittlung) Englisch
   (Sek I). <https://www.goethe.de>
-- BBC Bitesize — *Reported speech*.
-  <https://www.bbc.co.uk/bitesize/topics/zhfygdm>
+- British Council — *Reported speech*.
+  <https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/reported-speech-statements>
 - Landesbildungsserver BW — mediation ("Mediation")-Beispielaufgaben.
   <https://www.schule-bw.de>
