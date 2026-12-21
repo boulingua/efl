@@ -212,6 +212,47 @@ erforderlich sind.
 Weitere Informationen:
 <https://plausible.io/data-policy>
 
+### Technische Prüfung der Zählbilder
+
+Um Ladeprobleme zu erkennen, führen wir auf analytics.hellebo.de eine
+eigene Statistik. Ihr Browser meldet, ob das vorhandene VG-WORT-Zählbild
+geladen wurde, ein Fehler auftrat, der Ladevorgang noch offen war oder
+die Seite kein Zählbild enthielt. Die Prüfung löst keinen weiteren Abruf
+bei VG WORT aus. Ob VG WORT einen Zugriff anerkennt, bleibt dabei offen.
+
+Wir speichern für 400 Tage zusammengefasste Zahlen je Seitenkennung und
+Kalendertag nach Berliner Zeit. Wir unterscheiden erkennbare automatische
+Abrufe, ausdrücklich als KI-Dienste gekennzeichnete Abrufe und sonstige
+Browseraufrufe. Ein möglicher Verweis von einem KI-Dienst wird gesondert
+erfasst. Die Einordnung kann ungenau sein.
+
+Für die Übertragung werden IP-Adresse und Browserkennung technisch
+verarbeitet. Der Zähler speichert beides nicht und verwendet weder Cookies
+noch Nutzerkennungen. Die Meldung enthält keine URL-Suchparameter, keine
+vollständige Verweisadresse und keinen Zählmarkencode. Bei aktiviertem
+Do Not Track, Global Privacy Control oder dem lokalen Ausschluss über
+`plausible_ignore` unterbleibt diese Meldung.
+
+### Checking whether the reading image loads
+
+To identify loading problems, your browser tells analytics.hellebo.de
+whether the existing VG WORT image loaded, failed, was still pending or
+was absent. This check makes no extra request to VG WORT and cannot show
+whether VG WORT credited a visit.
+
+We keep aggregate counts by page key and calendar day (Berlin time) for
+400 days. We distinguish likely automated requests, requests identifying
+themselves as AI services and other browser visits. A possible referral
+from an AI service is recorded separately. These classifications can be
+inaccurate.
+
+The connection requires technical processing of the IP address and
+browser information. The counter stores neither and uses no cookies or
+visitor identifiers. Reports omit query parameters, full referring
+addresses and VG WORT codes. The browser skips this report when Do Not
+Track, Global Privacy Control or the local `plausible_ignore` setting is
+enabled.
+
 ### VG Wort Zählpixel (Standard)
 
 Bei einzelnen Texten lädt Ihr Browser beim Öffnen der Seite automatisch
